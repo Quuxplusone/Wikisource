@@ -1,0 +1,2996 @@
+<html>
+<head>
+<title>Hermann Ranke • The Ancient Egyptian Snake-Game</title>
+
+<link rel="stylesheet" type="text/css" href="hierojax.css" />
+<script type="text/javascript" src="hierojax.js"></script>
+<script type="text/javascript">
+  window.addEventListener("DOMContentLoaded", () => { hierojax.processFragments(); });
+</script>
+
+<!-- TODO:
+  "ỉ" should really be &#xA7BD; LATIN SMALL LETTER GLOTTAL I, but it isn’t in any of my fonts
+  "з" should really be "ꜣ", but it looks ugly in my font
+  "&#x14339;&#xFE02;&#x13430;" should really be "&#x13396;&#x13430;", but
+    the latter is wrongly typeset by HieroJax. Another alternative is "&#x13396;&#x13433;",
+    but it doesn’t look that great either.
+
+  Thanks to Tim Sullivan’s blog post
+  https://timsullivan.cloud/2025/11/08/studying-an-ancient-text-egyptian-hieroglyphs/
+  for some information on the references to Schack and Maspero.
+-->
+
+<style>
+div.spacious {
+  width: 65vw;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 10em;
+  color: #000066 ! important;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  line-height: 1.5;
+}
+sup {
+  line-height: 0; // Prevent <sup> from bumping its line downward
+}
+blockquote {
+  font-size: 200%;
+}
+figure.left {
+  float: left;
+  margin: 0 1.5em 1em -5vw;
+}
+figure.right {
+  float: right;
+  margin: 0 -5vw 1em 1.5em;
+}
+figure {
+  width: 40%;
+  max-width: 400px;
+  text-align: center;
+}
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+figure figcaption {
+  font-size: 0.9em;
+  margin-top: 0.4em;
+}
+p {
+  display: block;
+  margin-block-start: 0.5em;
+  margin-block-end: 0.5em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  text-indent: 3em;
+}
+p.blank {
+  margin-block-start: 1.5em;
+}
+.pagenum {
+  position: absolute;
+  top: auto;
+  right: +1.5em;
+  width: 70px;
+  text-align: right;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-style: normal;
+  font-weight: normal;
+  text-transform: none;
+  font-variant: normal;
+  letter-spacing: normal;
+  font-size: small;
+  color: #ff3300 ! important;
+}
+a {
+  color: inherit;
+  text-decoration:underline;
+  text-decoration-style: dotted;
+}
+a.ref {
+  text-decoration: none;
+  font-family: Verdana, sans-serif;
+  font-style: normal;
+  font-size: 58%;
+  font-weight: bold;
+  font-variant: normal;
+  padding: .2em;
+  text-transform: none;
+  color: #0000ff ! important;
+  vertical-align: super;
+}
+a.seepage {
+  text-decoration: none;
+  font-family: Verdana, sans-serif;
+  font-style: normal;
+  font-size: 80%;
+  font-weight: bold;
+  font-variant: normal;
+  text-transform: none;
+  color: #cc1133 ! important;
+}
+a.seenote {
+  text-decoration: none;
+  font-family: Verdana, sans-serif;
+  font-style: normal;
+  font-size: 80%;
+  font-weight: bold;
+  font-variant: normal;
+  text-transform: none;
+  color: #0000ff ! important;
+}
+a.note {
+  text-decoration: none;
+  font-family: Verdana, sans-serif;
+  font-style: normal;
+  font-size: 58%;
+  font-weight: bold;
+  text-transform: none;
+  color: #0000ff ! important;
+  vertical-align: super;
+}
+span.sc {
+  font-variant-caps: small-caps;
+}
+span.unclear {
+  background-color: #eeeeff;
+}
+span.sic {
+  background-color: #ffeeee;
+}
+.long {
+  display: inline-block;
+  text-indent: 0px;
+  font-size: 250%;
+  transform: scaleY(0.4);
+  transform-origin: 0 0;
+  margin-bottom: -60%;
+  vertical-align: top;
+}
+em {
+  font-style: italic;
+  font-weight: inherit;
+}
+nobr {
+  white-space: nowrap;
+}
+p hiero svg {
+  transform: translate(0,0.25em); // HieroJax positions them too high for some reason
+}
+p img.hiero {
+  transform: translate(0,0.2em);
+}
+</style>
+
+</head>
+<body>
+<div class="spacious">
+
+<center>This is the text of Hermann Ranke’s
+<a href="https://archive.org/details/dasaltgyptisch00rank/"><i>Das altägyptische Schlangenspiel</i></a> (1920),
+translated into English by Arthur O’Dwyer (2026).
+<a href="./de.html">Click here for the text in German.</a>
+<p>Hieroglyphs in the running text were originally drawn by hand;
+in this transcription they are rendered using Unicode and
+<a href="https://nederhof.github.io/hierojax/">HieroJax</a>,
+which is a lossy process.
+In particular, Ranke’s “upside-down-keyhole”-shaped Mehen-board hieroglyph
+is not encoded in Unicode except in the <nobr>form <hiero>&#x143D8;</hiero>;</nobr>
+therefore it is represented here by an <nobr>image
+<img class="hiero" height=16 alt="[mehen board]" src="./glyph-mehen.png"></img></nobr>
+when alone, and sometimes by <nobr>U+133CC (W24, <hiero>&#x133CC;</hiero>)</nobr>
+when in combination with other glyphs.
+Some other glyphs are likely mistranscribed or misinterpreted, too.
+I am not an Egyptologist.
+Consult Ranke’s original text for his original drawings.
+<p>Also note that throughout this page, I deliberately
+encoded glottal I (<i>&#xA7BD;</i>) as <i>ỉ</i>
+and double-alef (<i>ꜣ</i>) as <i>з</i>,
+simply because in this font the latter glyphs look better.
+</center>
+<br><br><hr><br>
+
+<center>
+<h2>The Ancient Egyptian Snake-Game</h2><br>
+By<br>
+Hermann Ranke<br>
+<small>Heidelberg, 12 April 1920</small>
+</center>
+
+<hr width="20%"/><br>
+
+<center>
+<h3>Foreword.</h3>
+</center>
+
+<p>The following study, the main results of which were already available
+in the summer of 1914, grew out of my preliminary work for the new edition
+of <a href="https://en.wikipedia.org/wiki/Adolf_Erman">Erman</a>’s
+<i>Egypt</i> [<i>Ägypten und ägyptisches Leben im Altertum</i>]. —
+To minimize expenses I have, wherever feasible,
+replaced hieroglyphic text with Latin transliterations.
+Only where the characters were indispensable were they drawn by me,
+then mechanically scaled down and interpolated into the text.
+— The drawing in <a href="#fig5">Fig.&nbsp;5</a> incorporates a correction
+to the published version, thanks to a kindly message from Griffith.
+My heartfelt thanks, in addition, to
+<a href="https://de.wikipedia.org/wiki/Heinrich_Sch%C3%A4fer_(%C3%84gyptologe)">H.&nbsp;Schäfer</a>
+for his photograph of the Berlin snake-game-board (<a href="#fig4">Fig.&nbsp;4</a>);
+to <a href="https://en.wikipedia.org/wiki/Kurt_Sethe">K.&nbsp;Sethe</a>
+for reviewing my manuscript and for several stimulating comments;
+and lastly to <a href="https://en.wikipedia.org/wiki/Henni_von_Halle">Mrs.&nbsp;H.&nbsp;von Halle</a>
+and <a href="https://en.wikipedia.org/wiki/Wilhelm_Spiegelberg">W.&nbsp;Spiegelberg</a>
+for their proofreading.
+
+<p><b>H.&nbsp;Ranke</b>.
+
+<br><br><hr width="20%"/><br>
+
+<center>
+<h3>I.</h3>
+</center>
+<a id="p3"><span class="pagenum">p3</span></a>
+
+<p>A Third-Dynasty wall painting from the tomb of Hesy [<i>Ḥsj-Rꜥ</i>]
+at Saqqara, published by
+Quibell,<a class="ref" id="ref3.1" href="#note3.1">1</a>
+depicts three games popular with the Egyptians of the earliest days,
+each consisting of a game-board and a casket with the appropriate “pieces.”
+
+<p>Of these three games only one is known to us in detail: the only
+one that outlasted the Old Kingdom. It is the board-game
+with the square spaces
+[that is, <a href="https://en.wikipedia.org/wiki/Senet">senet</a>],
+ the “Egyptian board-game”<a class="ref" id="ref3.2" href="#note3.2">2</a>
+<i>par excellence</i>, whose image <hiero>&#x133E0;</hiero>
+has even become one of the most common hieroglyphic
+characters.<a class="ref" id="ref3.3" href="#note3.3">3</a>
+
+<p>Of the other two games, one has (as far as I know) been documented
+only once before, namely in Petrie’s <i>Medum</i>,
+<a href="https://archive.org/details/cu31924028670465/page/n88/mode/1up">pl. XIII</a>
+[the tomb of <a href="https://en.wikipedia.org/wiki/Prince_Rahotep">Rahotep</a>]
+(top left), where it appears among the grave goods for the deceased,
+and its image appears as a character after
+<nobr>“<hiero>&#x133E0;</hiero><img class="hiero" height=16 alt="[shaded elongated cup]" src="./glyph-cup.png"></img>”</nobr>
+— apparently the name of the game.
+From the illustration in Quibell, we know only that it was played
+with black and white pegs or stones on a long narrow board
+subdivided crosswise into a multitude of
+spaces.<a class="ref" id="ref3.4" href="#note3.4">4</a>
+
+<figure class="left">
+<a id="fig1"></a><img src="fig1.png">
+<figcaption>Fig.&nbsp;1. Snake-game-board, after a wall-painting
+of the Third Dynasty. (Quibell, <i>Excavations at Saqqara</i>
+vol.&nbsp;5,
+<a href="https://archive.org/details/excavationsatsaq05quib/page/n77/mode/2up">pl.&nbsp;XI</a> and
+<a href="https://archive.org/details/excavationsatsaq05quib/page/n89/mode/2up">XVI</a>.)</figcaption>
+</figure>
+
+<p>About the third game we are somewhat better informed.
+The illustration in Quibell shows a board in the shape of a
+circular disk with a trapezoidal, handle-like
+appendage.<a class="ref" id="ref3.5" href="#note3.5">5</a> The
+<a id="p4"><span class="pagenum">p4</span></a>
+disk itself is inscribed with a drawing of a black-and-yellow-spotted
+snake coiled in seven counterclockwise
+spirals;<a class="ref" id="ref4.1" href="#note4.1">1</a>
+next to the snake’s head in the center of the disk a small circle
+is left empty.<a class="ref" id="ref4.2" href="#note4.2">2</a>
+Two perpendicular red lines divide the disk into four sectors.
+The coils of the snake’s body are crossed by closely spaced
+red lines which converge radially on the center of the disk. — The
+corresponding ebony casket (<a href="#fig2">Fig.&nbsp;2</a>)
+contains figurines of three recumbent lions and the same number of recumbent
+dogs,<a class="ref" id="ref4.3" href="#note4.3">3</a> apparently
+<a id="p5"><span class="pagenum">p5</span></a>
+of ivory, as well as six varicolored sets of six marbles
+each.<a class="ref" id="ref5.1" href="#note5.1">1</a>
+From this one might conclude that up to six people could
+take part in the game simultaneously.
+
+<figure class="right">
+<a id="fig2"></a><img src="fig2.png">
+<figcaption>Fig.&nbsp;2. Casket with figures pertaining
+to the snake-game, after a wall-painting of the Third Dynasty.
+(Quibell, <i>Excavations at Saqqara</i> vol.&nbsp;5,
+<a href="https://archive.org/details/excavationsatsaq05quib/page/n77/mode/2up">pl.&nbsp;XI</a> and
+<a href="https://archive.org/details/excavationsatsaq05quib/page/n89/mode/2up">XVI</a>.)</figcaption>
+</figure>
+
+<p>That such animal-figures and marbles were indeed used to play
+on the snake-board is shown by a relief (<a href="#fig3">Fig.&nbsp;3</a>) in the
+Fifth-Dynasty tomb of <a href="https://en.wikipedia.org/wiki/Rashepses">Rashepses</a>
+[<i>Špśś-Rꜥ</i>], also at Saqqara (<span class="sc">Ld.</span>&nbsp;II,
+<a href="https://archive.org/details/denkmaler-aus-aegypten-und-aethiopien/denkmaeler-3/page/n63/mode/1up">61<sup>a</sup></a>).
+Here, two men sit facing each other on either side of
+a board, depicted wholly in accordance with the painting in the tomb
+of Hesy. They are in the act of placing animal-figures onto the
+snake,<a class="ref" id="ref5.2" href="#note5.2">2</a>
+along whose coils already lie several marbles. Two other men, with
+peculiar arm and hand positions, sit seemingly
+idle<a class="ref" id="ref5.3" href="#note5.3">3</a>
+beside the players. About the manner in which the game was
+played,<a class="ref" id="ref5.4" href="#note5.4">4</a> its goal,
+<a id="p6"><span class="pagenum">p6</span></a>
+and the notions underlying it,<a class="ref" id="ref6.1" href="#note6.1">1</a>
+we learn nothing.
+
+<p>These two depictions of the snake-game, from Saqqara,
+are now supplemented by some original boards — or rather, replicas
+of such boards in more durable materials<a class="ref" id="ref6.2" href="#note6.2">2</a>
+— which all profess to originate from tombs of the Early Dynastic Period.
+As far as I know, only four complete<a class="ref" id="ref6.3" href="#note6.3">3</a>
+boards of this type have been published or mentioned thus far:
+
+<figure class="right">
+<a id="fig3"></a><img src="fig3.png">
+<figcaption>Fig.&nbsp;3. Depiction of the snake-game,
+after a tomb relief of the Fifth Dynasty.
+(<span class="sc">Ld.</span>&nbsp;II,
+<a href="https://archive.org/details/denkmaler-aus-aegypten-und-aethiopien/denkmaeler-3/page/n63/mode/1up">61<sup>a</sup></a>.)</figcaption>
+</figure>
+
+<a id="p7"><span class="pagenum">p7</span></a>
+<ul>
+  <li>A.&emsp; Berlin 13868; <i>Ausführliches Verzeichnis</i>
+      [“Detailed Catalog” of the Royal Museums, Berlin; 2nd ed. 1899]
+      <a href="https://archive.org/details/ausfuhrlichesver00koni/page/40">p.&nbsp;40</a>. —
+      White limestone, largest diameter 30&nbsp;cm. Origin unknown. (<a href="#fig4">Fig.&nbsp;4</a>.)</li>
+  <li>B.&emsp; Oxford, Ashmolean Museum; Petrie and Quibell (1896),
+      <i>Naqada and Ballas</i>,
+      <a href="https://archive.org/details/cu31924028748261/page/n180">pl.&nbsp;43</a>. —
+      White limestone, diameter circa 10&nbsp;cm.
+      At Ballas.<a class="ref" id="ref7.1" href="#note7.1">1</a> (<a href="#fig5">Fig.&nbsp;5</a>.)</li>
+  <li>C.&emsp; London, University College; Petrie (1914), <i>Amulets</i>,
+      <a href="https://archive.org/details/cu31924028748410/page/n164">pl.&nbsp;47</a>. —
+      Limestone. Diameter circa 33.3&nbsp;cm.
+      Origin: “prehistoric.”<a class="ref" id="ref7.2" href="#note7.2">2</a>
+      (<a href="#fig6">Fig.&nbsp;6</a>.)</li>
+  <li>D.&emsp; Cairo, Egyptian Museum; Petrie and Quibell, <i>ibid.</i>,
+      <a href="https://archive.org/details/cu31924028748261/page/42">p.&nbsp;42</a>. —
+      Green faience; dimensions unspecified, but larger than B. Origin unknown.
+      [Petrie and Quibell write merely: “A similar object [to B] in green glaze,
+      and larger, is in the Ghizeh Museum.”]
+      </li>
+</ul>
+
+<p>Game-boards A, B, and C<a class="ref" id="ref7.3" href="#note7.3">3</a>
+share with the two depictions from Saqqara the form of a circular disk on
+which is drawn a snake coiled — sometimes clockwise, sometimes counterclockwise —
+in several spiral coils, whose head forms the inner and whose tail-tip the outer end 
+of the spiral. All three, also, show the snake’s body divided into numerous
+sections by incised crosswise lines that converge on the center of the disk —
+as if intentionally to depict the snake as
+cut in pieces.<a class="ref" id="ref7.4" href="#note7.4">4</a>
+However, while in&nbsp;B a quadrilateral peg, with hole, protrudes
+from the disk near the snake’s tail-tip, the others show (A to the left and C
+to the right of the tail-tip) an unidentifiable but carefully rendered animal head
+on which, or rather behind which, there is likewise a
+hole.<a class="ref" id="ref7.5" href="#note7.5">5</a> Thus, apparently,
+<a id="p8"><span class="pagenum">p8</span></a>
+all three have lost some appendage made of a different material — perhaps wood
+or ivory — which would have corresponded to the “handle-like appendage” shown in
+the relief from the tomb of
+Hesy.<a class="ref" id="ref8.1" href="#note8.1">1</a>
+
+<figure class="right">
+<a id="fig4"></a><img src="fig4.png">
+<figcaption>Fig.&nbsp;4. [Game-board “A.”] Snake-game-board in limestone,
+from a tomb of the Early Dynastic Period.
+(Berlin Inv.&nbsp;13868.)</figcaption>
+</figure>
+
+<p>Such a handle is found not only in the illustration in
+<span class="sc">Ld.</span>&nbsp;II,
+<a href="https://archive.org/details/denkmaler-aus-aegypten-und-aethiopien/denkmaeler-3/page/n63/mode/1up">61<sup>a</sup></a>,<a class="ref" id="ref8.2" href="#note8.2">2</a>
+but also wherever the snake-game-board appears as a hieroglyph.
+First, in Petrie, <i>Medum</i>
+<a href="https://archive.org/details/cu31924028670465/page/n88/mode/1up">pl. XIII</a>,
+in the enumeration of the grave goods for the deceased, as a logogram
+preceded by the phonetic reading
+<hiero>&#x13153;&#x13440;&#x13431;&#x1339B;&#x13430;&#x13216;</hiero>.
+Next, in the caption to the game-playing scene in
+<span class="sc">Ld.</span>&nbsp;II,
+<a href="https://archive.org/details/denkmaler-aus-aegypten-und-aethiopien/denkmaeler-3/page/n63/mode/1up">61<sup>a</sup></a>:
+<hiero>&#x1339B;&#x130A3;&#x130C0;&#x13153;
+&#x1339B;</hiero><img class="hiero" height=16 alt="[mehen board]" src="./glyph-mehen.png"></img>
+(twice); in which the last glyph represents not [Gardiner’s W24,
+<hiero>&#x133CC;</hiero>] <i>nw</i> “pot”<a class="ref" id="ref8.3" href="#note8.3">3</a>
+but rather our game-board. Finally, I am inclined to discover our glyph
+in two rather obscure sections of the Pyramid
+Texts.<a class="ref" id="ref8.4" href="#note8.4">4</a>
+
+<p>The first of these (Sethe,
+<a href="https://books.google.com/books?id=bKlHAQAAMAAJ&pg=PA276">Pyr.&nbsp;541</a>
+[utterance&nbsp;332])
+reads:
+<blockquote>
+<hiero>&#x13379;</hiero><sup>T.</sup><hiero>&#x1337A;</hiero>
+<hiero>
+&#x132AA;
+&#x13171;
+&#x13348;&#x13430;&#x133CC;
+&#x13171;
+&#x13250;&#x13430;&#x1308B;
+&#x13153;
+&#x13153;
+&#x1339B;
+&#x13216;
+</hiero><img height=36 alt="[mehen board]" src="./glyph-mehen.png"></img><br>
+<hiero>&#x13379;</hiero><sup>M.</sup><hiero>&#x1337A;</hiero>
+<hiero>
+&#x132AA;
+&#x13171;
+&#x13348;&#x13430;&#x133CC;
+&#x13171;
+&#x13250;&#x13430;&#x1308B;
+&#x13153;
+&#x1339B;
+&#x13216;
+</hiero><img height=36 alt="[mehen board]" src="./glyph-mehen.png"></img><br>
+<hiero>&#x13379;</hiero><sup>N.</sup><hiero>&#x1337A;</hiero>
+<hiero>
+&#x13349;&#x13430;&#x133CC;
+&#x13171;
+&#x13250;&#x13430;&#x1308B;
+&#x13153;
+&#x1339B;
+&#x13216;
+</hiero><img height=36 alt="[mehen board]" src="./glyph-mehen.png"></img>
+</blockquote>
+[Sethe <a href="https://books.google.com/books?id=bKlHAQAAMAAJ&pg=PP18">p.&nbsp;xii</a>
+explains that "T." is his abbreviation for
+<hiero>&#x13379;&#x1343C;
+&#x133CF;&#x133CF;&#x131CB;
+&#x1343D;&#x1337A;</hiero>, the name of
+<a href="https://en.wikipedia.org/wiki/Teti">Teti</a>;
+"M." means <hiero>&#x13379;&#x1343C;
+&#x131F3;
+&#x13339;
+&#x131CB;&#x131CB;
+&#x1343D;&#x1337A;</hiero>, the name of
+<a href="https://en.wikipedia.org/wiki/Pepi_I_Meryre">Pepi I Meryre</a>;
+and "N." means <hiero>
+&#x13379;&#x1343C;
+&#x132AA;&#x13430;&#x132AA;
+&#x131CB;
+&#x131CB;
+&#x1343D;&#x1337A;
+&#x13379;&#x1343C;
+&#x131F3;
+&#x13124;
+&#x13093;
+&#x1343D;&#x1337A;
+</hiero>, the name of
+<a href="https://en.wikipedia.org/wiki/Pepi_II_Neferkare">Pepi II Neferkare</a>.
+The N. inscription is found in
+<a href="https://en.wikipedia.org/wiki/Gaston_Maspero">Gaston Maspero</a> (1892),
+<i>La pyramide du roi Pepi II</i>,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/rectrav1892/0154/scroll">p.&nbsp;71</a>,
+in the form
+<hiero>
+&#x13193;&#x13433;&#x133AB;
+&#x13379;&#x1343C;
+&#x132AA;&#x13430;&#x132AA;
+&#x131CB;
+&#x131CB;
+&#x1343D;&#x1337A;
+&#x13379;&#x1343C;
+&#x131F3;
+&#x13124;
+&#x13093;
+&#x1343D;&#x1337A;
+&#x13349;&#x13430;&#x133CC;
+&#x13171;
+&#x13216;&#x13430;&#x13250;&#x13430;&#x1308B;
+&#x13153;
+&#x1339B;
+&#x13216;&#x13430;&#x133CC;
+</hiero>.]
+
+The second (Sethe,
+<a href="https://books.google.com/books?id=galHAQAAMAAJ&pg=PA454">Pyr. 1866a</a>
+[utterance&nbsp;659])
+reads:
+<blockquote>
+<hiero>
+&#x13290;
+&#x13216;&#x13430;&#x133A1;
+&#x131CB;
+&#x130C0;
+&#x1339B;
+&#x13111;&#x13430;&#x13111;&#x13430;&#x13111;
+&#x133A1;
+&#x131CB;
+&#x132AA;
+&#x13171;
+&#x1339B;
+&#x13309;
+&#x13171;
+&#x13153;
+&#x1339B;&#x13431;&#x131B0;&#x13430;&#x13216;
+</hiero><img height=36 alt="[mehen board]" src="./glyph-mehen.png"></img><hiero>
+&#x130AA;&#xFE02;
+&#x13171;
+</hiero>
+</blockquote>
+[Sadly Sethe’s 1865abc &amp; 1866a
+do not appear in the expected place in Maspero (1892), <i>La pyramide du roi Pepi II</i>,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/rectrav1892/0154/scroll">p.&nbsp;144</a>.
+Maspero’s §660 <span class="long">=</span> Sethe’s 1862b 1863ab 1864ab;
+Maspero’s §661 <span class="long">=</span> Sethe’s 1866b 1867ab 1868a.]
+<a id="p9"><span class="pagenum">p9</span></a>
+
+<p>These references in the Pyramid Texts — whatever their meaning may
+<nobr>be<a class="ref" id="ref9.1" href="#note9.1">1</a> —</nobr>
+are important for our investigation because they give, indisputably,
+the phonetic reading <i>mḥn</i> for the <nobr>sign
+<img class="hiero" height=16 alt="[mehen board]" src="./glyph-mehen.png"></img>.</nobr>
+That this sign is none other than the one representing our snake-game-board
+becomes evident upon examining the captions from Medum
+and from Rashepses’ tomb, which we have deferred until now.
+At Medum <hiero>&#x13153;&#x13440;&#x13431;&#x1339B;&#x13430;&#x13216;</hiero>
+is certainly to be read as <i>mḥn</i>;<a class="ref" id="ref9.2" href="#note9.2">2</a>
+and similarly the caption in <span class="sc">Ld.</span>&nbsp;II,
+<a href="https://archive.org/details/denkmaler-aus-aegypten-und-aethiopien/denkmaeler-3/page/n63/mode/1up">61<sup>a</sup></a>
+should be corrected to <nobr>* <hiero>&#x1339B;&#x1309D;&#x130C0;&#x13153;&#x1339B;
+&#x13216;&#x13430;&#x133CC;</hiero></nobr>
+and read as <i>ḥꜥb mḥn</i>, that is, “playing
+<i>mḥn</i>.”<a class="ref" id="ref9.3" href="#note9.3">3</a>
+This proves <i>mḥn</i> to be the name of the snake-game, or at least
+of the snake-game-board.
+
+<p>We find a confirmation of this conjecture in the tomb of
+<a href="https://en.wikipedia.org/wiki/Ibi_(Egyptian_noble)">Ibi</a>
+[<i>ʾJb</i>], a ruler of Thebes in the reign of
+<a href="https://en.wikipedia.org/wiki/Psamtik_I">Psamtik I</a>.
+On the south wall of the second chamber of his tomb Ibi is depicted
+twice: first watching various dances, music, and other entertainments
+performed by his subjects, and then observing his craftsmen at work.
+The “entertainments” and the craftsmen’s labors are each organized
+in five vertically stacked rows. The general heading for the first
+scene<a class="ref" id="ref9.4" href="#note9.4">4</a> begins:
+“The prince Ibi views the beautiful things that bring delight;
+he relaxes for a pleasant hour;
+he watches the singing and dancing, anointed
+with<a class="ref" id="ref9.5" href="#note9.5">5</a>
+myrrh and all manner of fine things” — and it continues:
+<hiero>
+&#x1339B;
+&#x1309D
+&#x130C0
+&#x13153;
+&#x1339B;
+&#x13216;&#x13430;&#x133CC;
+&#x13153;
+&#x13283;&#x13430;&#x13200;
+&#x13216;&#x13430;&#x133CF;&#x13430;&#x133E0;
+&#x13153;
+&#x1316E;&#x1316E;&#x1316E;
+</hiero>.<a class="ref" id="ref9.6" href="#note9.6">6</a>
+The fifth row, which depicts people engaged in
+<a id="p10"><span class="pagenum">p10</span></a>
+various games, bears a special heading:
+<hiero>
+&#x132F4;
+&#x1340D
+&#x13153
+&#x1340D;&#x13430;&#x13123;
+&#x13153;
+&#x1339B;
+&#x1309D;
+&#x130C0;
+&#x13153;
+&#x1339B;
+&#x13216;&#x13430;&#x133CC;
+&#x13153;
+&#x13283;&#x13430;&#x13200;&#x13430;&#x13216;
+&#x133CF;&#x13430;&#x133E0;
+&#x13153;
+&#x1316E;&#x1316E;&#x1316E;
+</hiero>.<a class="ref" id="ref10.1" href="#note10.1">1</a>
+Clearly the <i>ḥꜥb mḥn</i> twice occurring above is identical with
+the *<i>ḥꜥb mḥn</i> in Rashepses’ tomb.
+
+<figure class="left">
+<a id="fig5"></a><img src="fig5.png">
+<figcaption>Fig.&nbsp;5. [Game-board “B.”] Snake-game-board in limestone,
+from a tomb of the Early Dynastic Period at Ballas.
+(Oxford, Ashmolean Museum.)</figcaption>
+</figure>
+
+<p>Moreover, the depictions directly confirm this theory. While
+Brugsch and Scheil fail to describe the scenes
+(which they do not reproduce) accompanying this caption,
+<span class="sc">Champollion</span> provides reasonably adequate detail.
+According to him, the fifth row of “pastimes” contains
+three groups of players. The third, preserved only in part,
+shows two men at the game-board with square spaces; the middle group
+shows two pairs sitting opposite each other, each holding one hand open
+and the other balled in a fist; but the first group shows a single
+pair<a class="ref" id="ref10.2" href="#note10.2">2</a><a class="ref" id="ref10.3" href="#note10.3">3</a>
+sitting opposite each other, right and left of a <nobr>large
+<img class="hiero" height=16 alt="[mehen board]" src="./glyph-mehen.png"></img>.</nobr>
+From the preceding discussion there can be no doubt 
+that this is an image of our <i>mḥn</i>-game-board;
+that the <i>ḥꜥb mḥn</i> of both captions refers to this first player-group;
+and that the phrase is thus to be understood as “playing
+<i>mḥn</i>.”<a class="ref" id="ref11.1" href="#note11.1">1</a>
+<a id="p11"><span class="pagenum">p11</span></a>
+Indeed, the number of participants in the game — four in all — also matches
+the depiction in <span class="sc">Ld.</span>&nbsp;II,
+<a href="https://archive.org/details/denkmaler-aus-aegypten-und-aethiopien/denkmaeler-3/page/n63/mode/1up">61<sup>a</sup></a>.<a class="ref" id="ref11.2" href="#note11.2">2</a>
+
+<figure class="right">
+<a id="fig6"></a><img src="fig6.png">
+<figcaption>Fig.&nbsp;6. [Game-board “C.”] Snake-game-board in limestone, from
+a tomb of the Early Dynastic Period. (London, University
+College.)</figcaption>
+</figure>
+
+<p>Two caveats, however, must be observed.
+The first is the fact that the four players in Ibi’s tomb
+do not appear to be paying any attention to the
+<i>mḥn</i>-board at all — at least, they are not depicted as
+placing any figures or marbles upon it. This fact may yet be explained
+by the hypothesis that here is depicted a different phase of the
+<i>mḥn</i>-game than that depicted in the relief of Rashepses’ tomb.
+Whereas the game there
+<a id="p12"><span class="pagenum">p12</span></a>
+is already under way, here it appears as if just about to begin. In each
+pair,<a class="ref" id="ref12.1" href="#note12.1">1</a>
+it appears that one partner hides something within their
+hands laid one atop the other, while the other extends one hand open
+and holds the other closed in a fist, much like the
+men in the middle group. I would surmise that the players
+are holding in their hands their animal-figures or their marbles,
+and that — perhaps by guessing how many pieces the opponent has in
+his hand<a class="ref" id="ref12.2" href="#note12.2">2</a> — they are
+determining which pair will begin the game.
+Sadly, the technical meaning of the captions next to both
+<a id="p13"><span class="pagenum">p13</span></a>
+pairs,<a class="ref" id="ref13.1" href="#note13.1">1</a> which must
+represent their dialogue during gameplay, remains unclear to me.
+
+<figure class="left">
+<a id="fig7"></a><img src="fig7.png">
+<figcaption>Fig.&nbsp;7. Snake-game-boards in blue faience, from a
+royal tomb of the Second Dynasty. Assembled and “completed” from fragments.
+After Amélineau, <i>Nouvelles Fouilles d’Abydos 1897–1898</i>,
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015022379484&seq=441">pl.&nbsp;47</a>.
+(See <a class="seenote" href="#note6.3">6.3</a>.)</figcaption>
+</figure>
+
+<p>The second caveat is historical in nature. I mentioned
+above that the “board-game <i>par excellence</i>,” the one with
+the square spaces, was the only one of the three ancient games from
+Hesy’s tomb to have survived the Old Kingdom — and yet here
+we find people playing the <i>mḥn</i>-game in a tomb-painting
+of the seventh century?!
+This would indeed be a wonder, since the intervening millennium and a half,
+spanning the Middle and New Kingdoms, have left us
+neither any depiction of this game nor any original
+game-board. Even the hieroglyph of the board is not found in
+Egyptian script after the end of the Old Kingdom.
+
+<figure class="right">
+<a id="fig8"></a><img src="fig8.png">
+<figcaption>Fig.&nbsp;8. A small snake-board in lapis lazuli.
+(London, University College.) See the last paragraph
+of&nbsp;<a class="seenote" href="#note6.3">6.3</a>.</figcaption>
+</figure>
+
+<p>But this contradiction is only apparent. We know that
+the prince Ibi instructed the artists who decorated his tomb
+to take their models from the older tombs in the vicinity,
+and that — according with the preference of the Egyptians of
+the “Saïte Period” for the Old Kingdom — they borrowed both their
+images and the accompanying inscriptions
+mainly<a class="ref" id="ref13.2" href="#note13.2">2</a>
+from a Sixth-Dynasty tomb at Deir el Gebrâwi, whose original owner,
+<a href="https://en.wikipedia.org/wiki/Ibi_(nomarch)">Ibi</a> (<i>ʾJbj</i>),
+shared our Ibi’s name and had also been a prince
+of Thebes.<a class="ref" id="ref13.3" href="#note13.3">3</a>
+From this tomb are taken not only the demonstrable majority
+of the scenes of craftsmen, but certainly also the
+just-mentioned three groups of game-players, whose source
+<a id="p14"><span class="pagenum">p14</span></a>
+in the elder Ibi’s tomb is no longer available to
+us,<a class="ref" id="ref14.1" href="#note14.1">1</a>
+but which according to several indications must derive from Old Kingdom
+reliefs.<a class="ref" id="ref14.2" href="#note14.2">2</a>
+I even venture to suggest that, regarding the snake-game-board
+from the elder Ibi’s tomb, by the time of his namesake the board’s
+inner markings were no longer clearly discernable; for evidently the
+mysterious object was understood by the Saïte copyist no better than
+by his 19th-century successors.<a class="ref" id="ref14.3" href="#note14.3">3</a>
+
+<p>Our investigation thus far has shown that the game played
+on the ancient Egyptian snake-board — or perhaps the game-board
+itself — bore the name <i>mḥn</i>. Now arises the
+question of what this name itself means.
+
+<hr width="20%"/><br>
+
+<center>
+<h3>II.</h3>
+</center>
+
+<p>The Egyptian lexicon contains several constructs derived
+from the root <i>mḥn</i>.<a class="ref" id="ref14.4" href="#note14.4">4</a>
+
+<p>Most common is the appearance of various snake-deities
+named <i>Mḥn</i> in religious texts of the New Kingdom, above all
+in the so-called “Amduat” and “Book of Gates,” as well as
+in certain spells from the “Book of the Dead.”
+
+<p><i>Mḥn</i>, in the “Amduat,” is the name of the great
+serpent that at the advent of the seventh hour of the night —
+<i>i.e.</i>, at midnight — appears alongside Isis in the barque of the
+underworld-traversing Sun-God.<a class="ref" id="ref14.5" href="#note14.5">5</a>
+In lieu of the canopy under which he had previously stood,
+<a id="p15"><span class="pagenum">p15</span></a>
+henceforth she encircles the god for the remainder of his
+journey and shields him from danger with her manifold
+coils.<a class="ref" id="ref15.1" href="#note15.1">1</a>
+The Sun-God, consequently, is occasionally referred to
+simply as <i>ỉmj mḥn.f</i> “the one located within his
+<i>Mḥn</i>.”<a class="ref" id="ref15.2" href="#note15.2">2</a>
+
+<figure class="right">
+<a id="fig9"></a><img src="fig9.png">
+<figcaption>Fig.&nbsp;9. The snake-game depicted in a
+tomb relief of the 26th&nbsp;Dynasty. (Wilkinson,
+<i>Manners and Customs of the Ancient Egyptians</i> 2nd&nbsp;ed.,
+vol.&nbsp;2,
+<a href="https://babel.hathitrust.org/cgi/pt?id=nyp.33433081833455&seq=75">p.&nbsp;55</a>.)</figcaption>
+</figure>
+
+<p><i>Mḥn</i> also is the name of a serpent “within which” or “within
+whose coils (<i>ḳзb.w</i>)” certain gods abide, in one of those dim
+regions the Sun-God’s barque traverses at
+night;<a class="ref" id="ref15.3" href="#note15.3">3</a>
+and the serpent that at the seventh hour coils protectively over
+the “flesh of Osiris” and rears up threateningly against his enemies
+is likewise named <i>Mḥn</i> by an accompanying
+inscription.<a class="ref" id="ref15.4" href="#note15.4">4</a>
+<a id="p16"><span class="pagenum">p16</span></a>
+
+<p><i>Mḥn-tз</i> “<i>Mḥn</i> of the Earth”<a class="ref" id="ref16.1" href="#note16.1">1</a>
+is the name of another serpent, which the Sun-God “located
+within his <i>Mḥn</i>” passes in the eighth hour of the
+night;<a class="ref" id="ref16.2" href="#note16.2">2</a>
+it is likely identical with the huge snake <i>Mḥn-tз</i> which
+in the eleventh hour draws the Sun-barque forward, and whose
+many coils twelve men<a class="ref" id="ref16.3" href="#note16.3">3</a>
+carry on their heads.<a class="ref" id="ref16.4" href="#note16.4">4</a>
+
+<p><i>Mḥn</i> is the name, finally, of several “uraeus-snakes,” which sit,
+in two groups of three, atop two bows, and which the <i>Mḥn</i>-protected
+Sun-God encounters in the tenth hour of the night according to the
+“Book of Gates.”<a class="ref" id="ref16.5" href="#note16.5">5</a>
+
+<p>In later periods I know of only one mention of
+another<a class="ref" id="ref16.8" href="#note16.8">8</a>
+snake-deity named <i>Mḥn</i>, namely an inscription of the Ptolemaic era
+in the great temple at Edfu.
+Here<a class="ref" id="ref16.6" href="#note16.6">6</a>
+the king presents to Horus a variety of gods, who bear offerings;
+among them is a god named
+<i>Mḥn</i>,<a class="ref" id="ref16.7" href="#note16.7">7</a> whose name
+in the inscription is represented by the glyph of a tightly coiled snake.
+
+<p>In contrast there also belongs here a curious Middle Kingdom text
+in which is mentioned a deity spelled
+<hiero>&#x13396;&#x13430;&#x13216;&#x131F3;&#x1302D;
+</hiero><a class="ref" id="ref16.9" href="#note16.9">9</a>
+that at first glance seems to have nothing to do with any snake:
+
+<p>On the head of the wooden coffin of one Commander of Soldiers
+Sepi (<i>Spj</i>)<a class="ref" id="ref16.10" href="#note16.10">10</a> in the
+Cairo Museum we find, painted in the lower right corner,
+a wholly unusual image: A male
+<a id="p17"><span class="pagenum">p17</span></a>
+deity — a kind of <a href="https://en.wikipedia.org/wiki/Atef">Atef</a>-crown
+on his head, the symbolic ankh
+(<i>ꜥnḫ</i>, <hiero>&#x132F9;</hiero>) and
+<i>was</i>-scepter (<i>wзś</i>, <hiero>&#x13300;</hiero>) in his hands — sits on a throne
+bearing the inscription
+<nobr>[<hiero>
+&#x131B3;&#x13430;&#x1304F;
+&#x131B3;&#x13430;&#x1304F;
+&#x131B3;&#x13430;&#x1304F;
+</hiero>]</nobr>
+<i>ḥḥ.w nw rnp.w.t</i><a class="ref" id="ref17.1" href="#note17.1">1</a>
+“millions of years.”
+
+<p>The head of the god is drawn not in profile but in full face — one of
+the oldest such depictions known in Egypt.<a class="ref" id="ref17.2" href="#note17.2">2</a>
+The whole is surrounded by an oval formed of nine [<i>sic</i>] black stripes
+separated by smaller red gaps. Outside the ninth black stripe runs a broad
+red [<i>sic</i>] stripe in which — running in opposite directions — two
+inscriptions appear. In both inscriptions, as well as in the vertical
+lines of text framing the whole image and continuing to its left, 
+a deity <i>Mḥn</i> is repeatedly mentioned.
+
+<p>A longer text, found among the aforementioned vertical lines
+(lines&nbsp;23–28), begins with the words:
+<blockquote>
+<hiero>
+&#x131CB;&#x1308B;
+&#x13396;&#x13430;&#x13216;
+&#x131F3;
+&#x1302D;
+&#x132AA;
+&#x13171;
+&#x133CE;
+&#x13216;&#x13430;&#x13216;
+&#x132A8;
+&#x133CF;
+&#x13050;
+&#x13216;
+&#x1316D;
+&#x1302D;
+&#x132F4;
+&#x13143;
+&#x1302D;
+&#x131CB;
+&#x133F6;
+&#x13102;&#x13430;&#x133CF;&#x13431;&#x133E4;
+&#x1329B;
+&#x132F4;
+</hiero><br>
+<hiero>
+&#x1340D;&#x13430;&#x132AA;
+&#x1308B;&#x13430;&#x13216;
+&#x133AB;
+&#x130A7;
+&#x13171;
+&#x133DB;
+&#x132F4;
+&#x13077;&#x13430;&#x1308B;
+&#x13191;
+&#x13153;
+&#x130B8;&#x13430;&#x133E4;&#x13430;&#x133DB;
+&#x1339F;
+&#x13321;&#x13430;&#x133E4;&#x13430;&#x1309D;
+&#x1302D;
+</hiero>
+</blockquote>
+
+<p>“As for that <i>Mḥn</i> whom Isis brought to her son Horus,
+who is in the bow of her barque, this was her speech (or: thus
+did she speak) for him before the Sole
+Lord,”<a class="ref" id="ref17.3" href="#note17.3">3</a>
+and finishes:<a class="ref" id="ref17.4" href="#note17.4">4</a>
+<a id="p18"><span class="pagenum">p18</span></a>
+<blockquote>
+<hiero>
+&#x132F9;
+&#x13216;&#x13430;&#x1340D;
+&#x13191;
+&#x13153;
+&#x132F9;
+&#x13216;&#x13430;&#x1340D;&#x13431;&#x133CF;
+&#x131F3;
+&#x1302D;
+&#x13443;
+&#x13153;
+</hiero>
+<br>
+<hiero>
+&#x132A8;
+&#x133CF;&#x13430;&#x13250;
+&#x131F3;
+&#x133EB;&#x13431;&#x133EB;&#x13430;&#x133EB;
+&#x1302D;
+&#x13283;&#x13430;&#x1316D;
+&#x1313F;
+&#x1313F;
+&#x133CF;&#x13430;&#x133DB;
+&#x132F4;
+&#x130C0;
+&#x131FC;
+&#x13250;&#x13431;&#x133E4;&#x13430;&#x133E5;
+&#x131CB;
+&#x132AA;&#x13430;&#x13216;
+&#x13153;
+&#x1304F;
+&#x13153;
+&#x1341F;&#x13440;&#x13430;&#x133E4;
+&#x1304F;
+</hiero>
+</blockquote>
+“He<a class="ref" id="ref18.1" href="#note18.1">1</a> lives on that on which
+Rêꜥ lives,
+(at?)<a class="ref" id="ref18.2" href="#note18.2">2</a> the place of the
+.&nbsp;.&nbsp;.&nbsp;.<a class="ref" id="ref18.3" href="#note18.3">3</a>,
+which watches those gates for millions upon millions
+(of years).”<a class="ref" id="ref18.4" href="#note18.4">4</a>
+
+<p>Some doubt may yet remain as to who or what is identified by
+the name <i>Mḥn</i> here; but the inscriptions around the outermost
+oval stripe provide an unambiguous answer. In fact they contain pieces
+of the 131st spell of the Book of the Dead, and the <i>Mḥn</i>
+(likewise written
+<hiero>&#x13396;&#x13430;&#x13216;&#x131F3;&#x1302D;</hiero>)
+mentioned in them can therefore be none other than the
+snake who protects the Sun-God on his
+night journey,<a class="ref" id="ref18.5" href="#note18.5">5</a>
+whom we till now have encountered only in the New Kingdom.
+This also clarifies the meaning of the just-quoted opening phrase.
+If — as we saw above — in depictions of the “Amduat” Isis and the
+<i>mḥn</i>-snake appear together in the Sun-God’s barque; and if on the
+other hand this text from the Middle Kingdom mentions a
+<i>Mḥn</i>-god whom Isis “has brought to her son Horus, who is in
+the bow of her barque” — then there is certainly a connection between
+these two. It seems to me that the same thing is said here of Horus
+the son of Isis that, many centuries later, would be written of the
+ram-headed Theban god in the Theban-priest-written “Amduat”: namely,
+that to the
+<a id="p19"><span class="pagenum">p19</span></a>
+god menaced on his journey (by a hostile snake) the magic-wielding
+Isis brought the <i>mḥn</i>-snake as a powerful
+helper.<a class="ref" id="ref19.1" href="#note19.1">1</a>
+
+<p>Incidentally, it remains to consider the identity of the
+curious deity depicted <i>en face</i> on Sepi’s coffin.
+“Osiris,” as Lacau suggests, seems to me highly improbable;
+he is never depicted thus. The same goes for the Sun-God,
+of whom one might think in this context.
+It seems to me that it is rather the deity <i>Mḥn</i> himself who
+has here assumed anthropomorphic form. The serpentiform
+side-pieces of his crown and the double snake lying on the ram’s
+horns support this proposition, as does the inscription on the
+front of the throne which ascribes to him the span of “millions
+of years,” just as in the 131st spell of the Book of the Dead
+<i>Mḥn</i> is ascribed the span of “millions, indeed two millions
+of years.”<a class="ref" id="ref19.2" href="#note19.2">2</a>
+
+<p>Apart from this last Middle Kingdom example, it is
+characteristic of all the <i>mḥn</i>-snakes mentioned so far
+that their representations have several — sometimes very many —
+coils. In writing, after their phonetically spelled name
+sometimes appears the hieroglyphic character
+<hiero>&#x13199;</hiero>,<a class="ref" id="ref19.3" href="#note19.3">3</a>
+but most often a glyph that represents the coils found in
+these snakes’ depictions, and which
+sometimes<a class="ref" id="ref19.4" href="#note19.4">4</a>
+comes very close to a spiral.
+
+<p>The thought occurs that the pronounced coiling shared by all
+these snakes is somehow connected to their shared name <i>mḥn</i>. And
+<a id="p20"><span class="pagenum">p20</span></a>
+in fact one finds for the stem <i>mḥn</i>
+in Egyptian the meaning “to coil” [“<i>sich ringeln</i>”]<a class="ref" id="ref20.1" href="#note20.1">1</a>
+— and no other meaning,<a class="ref" id="ref20.2" href="#note20.2">2</a>
+according to <span class="sc">Wb.</span>
+
+<p>The verb is construed with <i>n</i> in the New Kingdom.
+Cf. Nina Davies and Alan Gardiner (1915), <i>The Tomb of Amenemhêt</i>,
+<a href="https://archive.org/details/tombofamenemhtno00davi/page/n210/mode/1up">plate&nbsp;30</a>,
+north passage: “Hathor&#x202F;(?) <i>mḥn wзḏ.tj n ḥr.ś</i>”
+<nobr>[<hiero>
+&#x14339;&#xFE02;&#x13430;&#x13216;
+&#x133CC;
+&#x131C5;&#x13431;&#x13437; &#x133CF;&#x13430;&#x133EE; &#x13438;
+&#x13D7D;&#x13430;&#x1339F;
+&#x13216;
+&#x13437; &#x13123;&#x13430;&#x133E4; &#x13438;&#x13431;&#x132F4;
+</hiero>];</nobr> and
+Eugène Grébaut (1874), <i>Hymne à Ammon-Ra des papyrus égyptiens du Musée de Boulaq</i>,
+<a href="https://archive.org/details/hymneammonrades00grgoog/page/n54/mode/1up">planche III,
+§3</a>: “Amon .&nbsp;.&nbsp;.
+<i>mḥn<a class="ref" id="ref20.3" href="#note20.3">3</a> wзḏ.tj
+nз<a class="ref" id="ref20.4" href="#note20.4">4</a> ḥr.f</i>”
+<nobr>[<hiero>
+&#x14339;&#xFE02;&#x13430;&#x13216;
+&#x133CC;&#x13430;&#x133F2;
+&#x13D79;
+&#x131C6;
+&#x133CF;&#x13430;&#x133ED;
+&#x13D7D;
+&#x13216;&#x13430;&#x1313F;
+&#x13123;&#x13430;&#x133E4;
+&#x1302D;
+&#x1340D;&#x13430;&#x13191;
+</hiero>];</nobr> that is, “Amon
+(or Hathor&#x202F;(?)), upon whose countenance the two uraeus-snakes coil.” In the
+Hellenistic period — the only other era in which the verb is attested — it appears
+either with <i>ḥr</i> (<span class="sc">Edfu</span> I,
+<a href="https://books.google.com/books?id=zWZZOik1BZEC&pg=PA33">p.&nbsp;33</a>,
+words of Hathor to the king: <i>mḥn.j ḥr ḏзḏз.k</i>
+<nobr>[§8: <hiero>
+&#x13396;&#x13430;&#x13216;
+&#x13D79;
+&#x13065;
+&#x13077;&#x13431;&#x13076;&#x13430;&#x133A1;
+</hiero>]</nobr>
+“I coil myself on your head”; volume&nbsp;I,
+<a href="https://books.google.com/books?id=zWZZOik1BZEC&pg=PA574">p.&nbsp;574</a>,
+words of Mḥ.t daughter of Rêꜥ in Edfu: <i>mḥn.j ḥr ḏзḏз n ỉзḫw.tj</i>
+<nobr>[§238: <hiero>
+&#x13193;&#x13433;&#x13437; &#x133AB;&#x13431;&#x131CB; &#x13438;&#x13430;&#x13216;
+&#x13396;&#x13433;&#x133DA;&#xFE06;&#x13430;&#x133CF;&#x13431;&#x13187;
+&#x1316D;
+&#x133CF;&#x13430;&#x133CF;
+&#x131F4;&#x13430;&#x133E4;
+&#x13077;&#x13430;&#x13123;
+&#x13111;&#x13430;&#x130A7;&#x13430;&#x133CF;&#x13431;&#x13296;
+&#x13D9A;
+&#x13077;&#x13431;&#x133E4;&#x13430;&#x13076;
+&#x133CC;
+&#x1320C;&#x13430;&#x133CF;&#x13431;&#x133ED;
+&#x132B9;
+</hiero>]</nobr>
+“I coil myself on the head of the horizon”) or with the
+accusative (Johannes Dümichen (1885), <i>Geographische Inschriften altägypten Denkmaler</i>,
+volume&nbsp;IV, <a href="https://digi.ub.uni-heidelberg.de/diglit/brugsch1885tafeln4/0038/image">page&nbsp;118</a>,
+inscription to Tfnw.t daughter of Rêꜥ:
+<i>mḥn.t mḥn.ś ḥз.t.f</i>
+<nobr>[rightmost column: <hiero>
+&#x133E4;&#x13431;&#x133CF;&#x13430;&#x13191;&#x13440;
+&#x141BF;&#x13440;&#x13430;&#x13102;&#x13440;
+&#x14339;&#xFE02;&#x13440;&#x13430;&#x13111;&#x13440;&#x13430;&#x13216;
+&#x13D79;&#x13440;&#x13431;&#x13437; &#x133CF;&#x13430;&#x13187;&#x13440; &#x13438;
+&#x14339;&#xFE02;&#x13440;&#x13430;&#x13111;&#x13440;&#x13430;&#x13216;
+</hiero>]</nobr>
+“the coiled snake encircles his
+forehead”).<a class="ref" id="ref20.5" href="#note20.5">5</a>
+
+<p>From this verb <i>mḥn</i>, apparently, is derived the word for “snake,”
+<i>mḥn</i>.<a class="ref" id="ref20.6" href="#note20.6">6</a>
+It thus identifies these snakes as
+<a id="p21"><span class="pagenum">p21</span></a>
+“coilers” — just as in German
+we call the grass snake <i>Ringelnatter</i>, “coil-snake.”
+
+<p>It should come as no surprise that the <i>mḥn</i>-snake of the
+“Amduat” — always taken for male — has since the 22nd Dynasty often
+been written <i>mḥn.t</i> (for example in <span class="sc">Pap. Berl.</span> 3049 7,4;
+and in the Saïte Book of the Dead 131,7). <!-- xxxx where is this?
+Apparently not Budge’s
+https://archive.org/details/india.history.resource.100526/page/n153/mode/1up
+https://archive.org/details/bookofdeadenglis0002unse/page/398/mode/1up
+as those are not the Saïte recension.
+-->
+The <i>t</i> here belongs to the logogram for “snake” and
+apparently has only logographic significance.<a class="ref" id="ref21.1" href="#note21.1">1</a>
+
+<p>The case is otherwise with the clearly feminine word <i>mḥn.t</i>, which
+is also written with the logogram of a many-coiled snake.
+This word is attested since the New Kingdom,<a class="ref" id="ref21.2" href="#note21.2">2</a>
+but especially since Ptolemaic times,<a class="ref" id="ref21.3" href="#note21.3">3</a>
+as one of the many names of the uraeus-snake; and since — as we have seen —
+in texts of both the 18th Dynasty and the Ptolemaic period, the word <i>mḥn</i>
+is used specially in reference to the uraeus-snake, the derivation
+of this word from the verb <i>mḥn</i> “coil oneself, coil up”
+is all but certain. It is peculiarly characteristic of the uraeus-snake
+that its many-coiled body winds about the head-band
+of the Sun-God and about that of his earthly offspring, the king.
+
+<p>The Egyptians of the Ptolemaic period, with their penchant
+for wordplay, freely linked the name of this <i>Mḥn.t</i> with other
+similar words. For example, the passage
+<a id="p22"><span class="pagenum">p22</span></a>
+from <span class="sc">Edfu</span>&nbsp;I,
+<a href="https://archive.org/details/MMAF10-11-combined/page/574">p.&nbsp;574</a>, cited on
+<a class="seepage" href="#p20">p20</a>
+contains a play on Mḥ.t’s name; likewise Johannes Dümichen,
+<i>Geographische Inschriften altägypten Denkmaler</i>, volume&nbsp;III,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/brugsch1885tafeln3/0092/image">p.&nbsp;70</a>,
+which contains a wordplay on the verb <i>mḥ</i> “to
+fill”;<a class="ref" id="ref22.1" href="#note22.1">1</a>
+but as to determining the true origin of the name <i>Mḥn.t</i>,
+such passages should not be considered.
+Curiously lacking — <a href="https://en.wikipedia.org/wiki/Hermann_Junker">Junker</a>
+informs me — is any evidence of wordplay with
+<i>mḥj</i> “Lower Egypt”; which we would expect all the more since the two
+uraei on the king’s head-band<a class="ref" id="ref22.2" href="#note22.2">2</a>
+have been interpreted as representations of Upper and Lower Egypt.
+Thus we must abandon the hypothesis, previously defended by
+Sethe,<a class="ref" id="ref22.3" href="#note22.3">3</a>
+that the name <i>Mḥn.t</i> is derived from <i>mḥj</i> “Lower Egypt” or
+from <i>mḥj.t</i> “North.” Rather,
+the “Lower-Egyptian” uraeus-snake is called <i>ỉꜥr.t mḥj.t</i>, in contrast to
+the “Upper-Egyptian” uraeus-snake
+<i>ỉꜥr.t šmꜥj.t</i>.<a class="ref" id="ref22.4" href="#note22.4">4</a>
+
+<p>It is otherwise with the name <i>mḥn.t</i> borne by a locality
+— later personified as a goddess<a class="ref" id="ref22.5" href="#note22.5">5</a>
+— in Saïs associated with Neith in her capacity as
+weaving-goddess.<a class="ref" id="ref22.6" href="#note22.6">6</a> This word
+certainly designates the place in question as “northern” and is
+derived<a class="ref" id="ref22.7" href="#note22.7">7</a> from the word <i>mḥj.tj</i>
+“north” by the suffix <nobr><i>-n</i>,<a class="ref" id="ref22.8" href="#note22.8">8</a></nobr>
+just as the corresponding word <i>rśn.t</i> “the southerly” is
+derived<a class="ref" id="ref22.7" href="#note22.7">7</a> from the word <i>rś.j</i>
+“south.” This <i>mḥn.t</i> has nothing to do with the word <i>mḥn</i>
+“to coil.”<a class="ref" id="ref22.9" href="#note22.9">9</a>
+<a id="p23"><span class="pagenum">p23</span></a>
+
+<hr width="20%"/><br>
+
+<center>
+<h3>III.</h3>
+</center>
+
+<p>Returning after this digression to the ancient Egyptian
+snake-game, one thing has certainly become clear from what has been said:
+the game received its name <i>mḥn</i> from having depicted on its board
+the spirally coiled snake which bore precisely this name: <i>mḥn</i>,
+“coiler.”<a class="ref" id="ref23.1" href="#note23.1">1</a>
+
+<p>This sheds a new light on the two aforementioned
+Pyramid Texts containing the word <i>mḥn</i>.
+They, also, must by <i>mḥn</i> mean a snake.
+Pyr.&nbsp;541, where it is said of the deceased king that he
+“came forth (<i>prj</i>) as&#x202F;(?)
+<i>mḥn</i>”<a class="ref" id="ref23.2" href="#note23.2">2</a>
+(cf. <a class="seenote" href="#note9.1">9.1</a>), could then
+<a id="p24"><span class="pagenum">p24</span></a>
+indicate an identification of the king with the snake. And
+when Pyr.&nbsp;1866 mentions “these white teeth” which the king is to “welcome” —
+adding <i>mḥn nw</i>&#x202F;(?) “(those of?) <i>Mḥn</i> they
+are&#x202F;(?)”<a class="ref" id="ref24.1" href="#note24.1">1</a> —
+it may very well refer to snake-teeth. We
+possess also a number of texts that mention a snake 
+<i>mḥn</i> in connection with a game, and of these mentions
+one is clearly connected with the latter Pyramid Text.
+
+<p>The 172nd spell from the Book of the
+Dead,<a class="ref" id="ref24.2" href="#note24.2">2</a>
+which intends to guarantee to the deceased the use of their
+limbs in the afterlife, includes among other things a list
+of the parts of the deceased’s head. Here, after forehead,
+nose, and eyes, we read:
+<blockquote>
+<hiero>
+&#x131CB;
+&#x130C0;
+&#x130D4;
+&#x1339B;
+&#x13171;
+&#x13111;&#x13430;&#x133A2;
+&#x13076;&#x13431;&#x133ED;&#x13430;&#x13446;
+&#x133CC;&#x13431;&#x133E4;&#x13430;&#x14339;&#xFE02;&#x13430;&#x13216;
+&#x1319A;<!-- Ranke’s glyph is drawn oddly; see note -->
+</hiero><br>
+<hiero>
+&#x1339B;
+&#x130C0;
+&#x1309D;
+&#x13319;&#x13319;
+&#x133DB;&#x13430;&#x13216;
+&#x13143;
+&#x133ED;
+&#x13171;
+&#x1302D;
+&#x1302D;
+&#x131CB;
+&#x13153;
+</hiero>
+</blockquote>
+
+“Your teeth<a class="ref" id="ref24.3" href="#note24.3">3</a> are the
+<i>tpj.w</i>&#x202F;(?) of <i>Mḥn</i>, with&#x202F;(?) whom Horus and
+Set<a class="ref" id="ref24.4" href="#note24.4">4</a> have played.”
+
+<p>A connection between this <i>mḥn</i>-deity from the Book of the Dead
+— here too written alongside the logogram of a coiled snake (cf.
+<a class="seenote" href="#note23.1">23.1</a>) — and the <i>mḥn</i>-game
+of the Old Kingdom is wholly inevitable.
+
+<p>First, the text here refers to the teeth of <i>mḥn</i>. This
+already makes probable the identification of the <i>tpj-w</i>&#x202F;(?)
+of <i>mḥn</i> with the teeth of the deceased; the untranslated word
+[<i>tpj-w</i>] seems to designate the
+teeth,<a class="ref" id="ref24.5" href="#note24.5">5</a> and
+<a id="p25"><span class="pagenum">p25</span></a>
+thus evidently connects this passage in the Book of the Dead with
+Pyr.&nbsp;1866. The “white teeth” that the deceased king
+is to “welcome” and which are modified by
+<i>mḥn nw</i>&#x202F;(?)<a class="ref" id="ref25.1" href="#note25.1">1</a>
+(<i>mḥn</i> written with the logogram of the snake-game-board!) —
+and the <i>tpj.w</i>&#x202F;(?) of the <i>mḥn</i>-snake with which the teeth
+of the deceased man Nebseni [<i>Nb-śnj</i>] are identified, <em>must</em> refer
+back to one and the same idea: that for the deceased Egyptian the teeth
+of a coiled snake named <i>mḥn</i> hold some importance.
+
+<p>But also, then, we are dealing here with a game, and an
+ancient game at that! If according to a representation
+in the Book of the Dead the divine brothers once “played”
+with&#x202F;(?) the teeth of a snake named <i>mḥn</i>, and if
+on the other hand we know of a game-board attested from the
+earliest Egyptian age that (due to the coiled snake depicted
+on it) bore the name of <i>mḥn</i> — then there can be no doubt that
+in both cases the same game is meant: that it was our very “snake-game”
+that Horus and Set were said once to have played with each other.
+
+<p>We have thus taken a positive step in our understanding
+of this game: it was, according to the Egyptian conception, played
+with&#x202F;(?) the teeth of the <i>mḥn</i>-snake. This new understanding,
+however, presents us with new enigmas.
+
+<p>We observed above that the ancient <i>mḥn</i>-game was played
+with animal-figurines and with marbles — but neither of these seems
+even passably a match for the term “teeth.” I need not elaborate
+as to the lion- and dog-figurines; as for the marbles, not only
+is their overall shape poorly compatible with the idea of teeth,
+but their coloration (cf. <a class="seenote" href="#note5.1">5.1</a>)
+corresponds not at all with Pyr.&nbsp;1866’s snake-teeth, which —
+in accordance with nature — are described expressly as
+“white.”<a class="ref" id="ref25.2" href="#note25.2">2</a>
+
+<a id="p26"><span class="pagenum">p26</span></a>
+
+<p>Nonetheless, this difficulty might be overcome
+if the end of the above passage were to be translated somewhat differently
+than it has been above. Instead of the teeth “<em>with</em> which
+Horus and Set played,” we might let it refer to the teeth “<em>for</em> which
+Horus and Set played.”<a class="ref" id="ref26.1" href="#note26.1">1</a> The snake-teeth
+would then take the role of the prize for which the game was played,
+shedding an unexpected light on the intent and meaning of the game
+as a whole.
+
+<p>When we recall the fear of venomous snakes that gripped
+the Egyptians in every age, and especially when we
+think of their defenseless dead exposed to
+the bites of these fearful animals,
+no method they essayed to protect their
+dead from this danger will surprise us. What if our “snake-game”
+had been such a method? What if the deceased, by his
+victory in this game, could rob the dreaded snake
+of its teeth?<a class="ref" id="ref26.2" href="#note26.2">2</a>
+
+<p>We would then naturally expect to find not two men
+— or gods — playing against each other, but rather that
+one of the players was the <i>mḥn</i> whose teeth were
+to be stolen.<a class="ref" id="ref26.3" href="#note26.3">3</a>
+
+<p>In this context renewed interest attaches to two
+New Kingdom texts dealing with the board-game with the square spaces.
+The first is found in a papyrus of the 22nd Dynasty in the Cairo
+Museum;<a class="ref" id="ref26.4" href="#note26.4">4</a>
+the other — sadly published only in part —
+<a id="p27"><span class="pagenum">p27</span></a>
+was found in hieroglyphic script on the wall of the tomb
+of an official under
+Ramses&nbsp;IV.<a class="ref" id="ref27.1" href="#note27.1">1</a>
+
+<p>In these texts a number of deities
+are first petitioned that they might permit the owner
+of the tomb (or of the papyrus) “to enter the tent of
+the thirty.”<a class="ref" id="ref27.2" href="#note27.2">2</a>
+And now&nbsp;(1,2) the dead man himself
+speaks:<a class="ref" id="ref27.3" href="#note27.3">3</a>
+<blockquote>
+<hiero>
+&#x131A3;&#x13430;&#x1308B;
+&#x13000;
+&#x1308B;
+&#x132B9;
+&#x1302D;
+&#x13153;
+&#x13386;&#x13430;&#x1338F;
+&#x133E4;
+</hiero>&nbsp;<a class="ref" id="ref27.4" href="#note27.4">4</a>
+<hiero>
+&#x133CF;&#x13430;&#x133A1;
+&#x13216;&#x13430;&#x130BB;
+&#x13000;
+&#x13396;&#x13430;&#x13216;
+&#x1319A;<!-- Ranke’s glyph is drawn oddly; see note -->
+</hiero>&nbsp;<a class="ref" id="ref27.5" href="#note27.5">5</a><br>
+<hiero>
+&#x13191;
+&#x1313F;
+&#x131CB;
+&#x131CB;
+&#x1300B;
+&#x13000;
+&#x13216;&#x13430;&#x13191;
+&#x131CB;
+&#x130C0;
+&#x130D4;
+&#x133E1;
+&#x133EA;
+&#x1339D;
+&#x1339B;
+&#x133DB;&#x13430;&#x13000;
+&#x1308B;
+&#x132A8;
+&#x133CF;&#x13430;&#x13250;
+&#x13123;&#x13430;&#x133E4;
+&#x13000;
+</hiero>
+</blockquote>
+<p>“I will become as&#x202F;(?) a god in 31 (as 31?); I approach the
+<i>mḥn</i>, I take up his game-pieces and place (them) where I
+will.” A match is then described in detail, in which the
+player seems to occupy the 30&nbsp;square spaces of the board one
+after the other.<a class="ref" id="ref27.6" href="#note27.6">6</a>
+The text teems throughout with incomprehensibilities. Toward the end&nbsp;(3,2)
+it is written:
+<i>mtr.n wj mḥn</i> “the <i>mḥn</i> witnesseth&#x202F;(?)
+me,”<a class="ref" id="ref27.7" href="#note27.7">7</a> and later:
+“he gives bread in the house of bread, cool drink in the house of
+alms;<a class="ref" id="ref27.8" href="#note27.8">8</a> my
+game-pieces stand fast in a good house&nbsp;.&nbsp;.&nbsp;.&nbsp;,” and finally:
+“I take away his game-pieces; I throw him into the water, and he
+drowns along with his pieces.”
+
+<p>From all this we may infer with certainty at least this much:
+that a snake called <i>mḥn</i> appears in this game as the deceased’s
+opponent, and after a long struggle is defeated by him. There also
+can be no doubt that this game was intended to give the deceased
+<a id="p28"><span class="pagenum">p28</span></a>
+the chance to defend himself in the afterlife against
+a fearsome and venomous snake by the name of <i>Mḥn</i>.
+This <i>Mḥn</i>, however, is not only defeated
+but also slain; and of its teeth, perhaps the stake in the
+game, there is no mention whatsoever.
+
+<p>Nonetheless, we ought not to sever the <i>Mḥn</i>-snake
+of these New Kingdom board-game-texts from the <i>mḥn</i>-snake
+of the ancient snake-game-boards. They must stand in some historical
+relation to each other.
+
+<p>One could — with all due caution — imagine this relation to be
+something like this: The ancient <i>mḥn</i>-game revolved around
+the poison-fangs of the <i>mḥn</i>, which the dead man sought
+to wrest from the dreaded snake. Victorious, he was safe against
+its bite; thus it was made harmless. In a later period, however,
+this solution did not suffice. Even having removed the teeth
+from the <i>mḥn</i>, as long as it lived it might grow new teeth.
+Therefore it seemed more reasonable to kill the <i>mḥn</i>
+entirely<a class="ref" id="ref28.1" href="#note28.1">1</a> —
+and this became the goal of the game, when in a
+later period<a class="ref" id="ref28.2" href="#note28.2">2</a>
+it was translated from the disused snake-board
+to the board with the thirty square spaces.
+
+<p>A <i>mḥn ỉmj sn.t</i>, that is, a “<i>mḥn</i>-snake found
+on the game-board (with the square spaces)” is mentioned in
+an inscription known only from an unpublished copy in the British
+Museum;<a class="ref" id="ref28.3" href="#note28.3">3</a>
+I must thank the kindness of
+<a href="https://en.wikipedia.org/wiki/Wilhelm_Spiegelberg">Wilhelm Spiegelberg</a>
+for this information. It comes from a fragment
+of a board-game-casket (?&nbsp;“part of a box”) and reads:
+<blockquote>
+<hiero>
+&#x131D3;
+&#x133D9;
+&#x132B5;&#x13430;&#x133CF;&#x13431;&#x132AA;
+&#x13143;
+&#x1320C;&#x13430;&#x133CF;&#x13431;&#x133ED;
+&#x13396;&#x13430;&#x13216;&#x13430;&#x13199;
+&#x1303D;
+&#x133F6;
+&#x13283;&#x13430;&#x13216;&#x13430;&#x133CF;&#x13430;&#x133D5;
+</hiero>
+</blockquote>
+“a sacrifice that Horus-of-the-Horizon gives, and the lordly
+(?&nbsp;<i>špśj</i>&#x202F;?) <i>Mḥn</i> on the
+game-board.”<a class="ref" id="ref28.4" href="#note28.4">4</a>
+<a id="p29"><span class="pagenum">p29</span></a>
+
+<p>In summary we may say the following: The Egyptians
+of the earliest period knew a game they called by the name
+<i>mḥn</i>, that is, “coiled-snake.” It was played on a
+circular board, usually provided with a handle,
+whose face was filled with the representation of a spirally
+coiled, apparently dismembered snake — the <i>mḥn</i> itself.
+Originals of these game-boards have survived in graves of
+the Early Dynastic Period. The snake-game was played
+with figurines of lions and dogs which were placed upon
+the snake-board, along with small, varicolored marbles, likely
+of stone. Both the surviving depictions of
+the game — one of which survives only in a copy from the
+Saïte period — seem to depict four men simultaneously taking
+part in the game. In one phase of the game, all four players
+hold their figurines (or marbles) concealed in hand — perhaps
+determining the start of the game by lot. In another phase
+of the game, two players have placed their animal-figures on the board,
+while the other two conceal their figurines (?&nbsp;or&nbsp;marbles&#x202F;?)
+in their hands. But it seems from yet another depiction,
+laying out a complete set of game-pieces and -marbles, that up to six
+players could take part in the snake-game. As to the goal
+or meaning of the game, these depictions and original boards
+offer no clue. Both disappear with the end of the
+Old Kingdom (before 2000&nbsp;BC).
+
+<p>This snake-game is certainly inseparably entwined with a
+game that — according to a religious text of the 18th Dynasty,
+undoubtedly originating earlier — was said to have
+been played in the first age by the two imperial gods [<i>Reichsgöttern</i>]
+Horus and Set for the teeth (?&nbsp;or&nbsp;with the teeth&#x202F;?)
+of a snake called <i>mḥn</i>. Yet there arise in the details of this
+identification difficulties that cannot be resolved with today’s methods.
+Here, again, as to the goal and meaning of the game we learn nothing.
+
+<p>Lastly, there belongs to this study a third game,
+the goal of which is described to us in several texts of
+the New Kingdom entombed with the dead. It was
+played on the board with the 30 square spaces, and was
+played by the deceased himself against a snake by the
+name of <i>Mḥn</i>. The deceased manages to occupy one square
+of the board after another; from his opponent — after subjugating
+<a id="p30"><span class="pagenum">p30</span></a>
+him — to “strip away” his opponent’s game-pieces; and to throw
+<i>Mḥn</i> himself into the water, thus killing him. The meaning
+of this last game may have been to arm the deceased
+against the bite of venomous snakes.
+— It is possible that the ancient game, the one played on the
+round board, had already that same purpose. It may have been played
+for the teeth of the snake, the loss of which was meant to render
+harmless that fearsome reptile. A later age, perhaps,
+insisted on the snake’s death in place of its mere defanging,
+and translated the game to the board with the square spaces —
+but here we find ourselves in a veritable Eden of hypotheses,
+from which a cruel sword may soon again expel us.
+
+<a id="footnotes"></a>
+<hr width="20%" style="margin-top: 5em;">
+<center>
+<h2>[Footnotes]</h2>
+</center>
+<div class="footnotes">
+
+<p><a class="note" id="note3.1" href="#ref3.1">3.1</a>)&nbsp;
+<span class="pagenum">p3</span>
+James Edward Quibell, <i>Excavations at Saqqara</i> volume 5
+[<i>The Tomb of Hesy</i>] (1913),
+<a href="https://archive.org/details/excavationsatsaq05quib/page/n77/mode/2up">pl.&nbsp;XI</a> and
+<a href="https://archive.org/details/excavationsatsaq05quib/page/n89/mode/2up">XVI</a>.
+
+<p><a class="note" id="note3.2" href="#ref3.2">3.2</a>)&nbsp;
+See Alfred Wiedemann, “Das Brettspiel bei den alten Ägyptern,”
+in the <i>Actes du Dixième Congrès International des Orientalistes</i> (1894), part&nbsp;4,
+<a href="https://books.google.com/books?id=L8lgGc5Weg4C&pg=PA37">p.&nbsp;37&nbsp;ff.</a>;
+and Max Pieper,
+“<a href="https://digital.ulb.hhu.de/ulbdsp/periodical/zoom/4277001">Das Brettspiel der alten Ägypter</a>”
+(Berlin, 1909).
+
+<p><a class="note" id="note3.3" href="#ref3.3">3.3</a>)&nbsp;
+The Egyptian name of this board is <i>sn.t</i>; see for example
+W.&nbsp;M. Flinders Petrie, <i>Medum</i>, <a href="https://archive.org/details/cu31924028670465/page/n88/mode/1up">pl.&nbsp;XIII</a>;
+how its glyph acquired the phonetic value <i>mn</i> is to my knowledge unknown.
+
+<p><a class="note" id="note3.4" href="#ref3.4">3.4</a>)&nbsp;
+At Saqqara the board is drawn in yellow, so it is probably meant to
+be made of light-colored (i.e. cedar?) wood. In the Medum hieroglyph
+it is white with green cross-lines.
+
+<p><a class="note" id="note3.5" href="#ref3.5">3.5</a>)&nbsp;
+It remains unclear to me what Quibell (<a href="https://archive.org/details/excavationsatsaq05quib/page/19">p.&nbsp;19</a>) means by “stand.”
+[Quibell writes: “The projection to the right of the circle represents the stand
+of the board .&nbsp;.&nbsp;. in Rashepses the two players are sitting close to the board
+and the stand is placed between them, projecting above it.”]
+
+<p><a class="note" id="note4.1" href="#ref4.1">4.1</a>)&nbsp;
+<span class="pagenum">p4</span>
+For the depiction, otherwise rare in Egypt, of a spirally coiled
+snake, see a New Kingdom stela in London
+dedicated to just such a snake — the <i>Mr.t-śgr</i>&hairsp;? —
+in <i>Hieroglyphic Texts from Egyptian Stelae, &c., in the British Museum</i>,
+Part V (1914), <a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015035028854&seq=581">plate&nbsp;42</a>.
+[“No.&nbsp;490. Lower part of a limestone stele, on which is shewn the Chief of the Workmen
+of the Necropolis, Paneb, with his three sons, adoring the Snake-goddess of Western Thebes,
+Merseker. Late 18th dynasty. <i>Belmore Collection</i>. Height 7.5 inches.”]
+See also <a class="seepage" href="#p19">p19</a>
+and <a class="seenote" href="#note19.4">19.4</a>.
+
+<p><a class="note" id="note4.2" href="#ref4.2">4.2</a>)&nbsp;
+Handle and inner disk are — like the boards of the other two
+games — drawn in light yellow, suggesting cedar wood. The
+snake (that is, the head and tail thereof) is the same color
+as the three caskets with the game-pieces, which appear to be
+of ebony. Whether this represents an inlay of ebony or merely
+paint of that color — which could reflect the natural coloration
+of the snake — remains impossible to determine.
+
+<p><a class="note" id="note4.3" href="#ref4.3">4.3</a>)&nbsp;
+I cannot believe in Quibell’s “lionesses,” especially as it
+appears these animals do indeed wear collars. These must then be figures of
+dogs, like the ivory dog-figurines found in the royal tomb at Naqada
+(<a href="https://en.wikipedia.org/wiki/Jacques_de_Morgan">Jacques de Morgan</a>,
+<i>Recherches sur les origines de l’Égypte</i> (1897),
+vol.&nbsp;II “Tombeau Royal de Négadah,”
+<a href="https://archive.org/details/recherchessurles02morg/page/192">p.&nbsp;192</a>),
+which, like the lion-figurines also found there, will have belonged
+to a snake-game-board. — How uncertain the “lionesses” are, by the way,
+becomes clear when we compare Quibell’s color reproduction
+(<a href="https://archive.org/details/excavationsatsaq05quib/page/n77/mode/2up">plate&nbsp;XI</a>)
+with the smaller drawing on
+<a href="https://archive.org/details/excavationsatsaq05quib/page/20">page&nbsp;20</a>!
+In my Figure&nbsp;2, therefore, the
+contours of the heads have been left indefinite.
+
+<p><a class="note" id="note5.1" href="#ref5.1">5.1</a>)&nbsp;
+<span class="pagenum">p5</span>
+The colors are preserved in only two of the six sets: black
+and red (Quibell <a href="https://archive.org/details/excavationsatsaq05quib/page/20">p.&nbsp;20</a>).
+One assumes the marbles were, as surviving examples (e.g. in the Berlin collection,
+<i>Ausführliches Verzeichnis</i>
+<a href="https://archive.org/details/ausfuhrlichesver00koni/page/40">p.&nbsp;40</a>)
+suggest, of stone. See also Hermann Junker (1919),
+“Friedhöfen von El-Kubanieh–Süd, Winter 1910–1911,” in
+<i>Denkschriften der Akademie der Wissenschaften in Wien</i>
+<b>62</b>(3),
+<a href="https://babel.hathitrust.org/cgi/pt?id=osu.32435064527476&seq=303">p.&nbsp;119</a>.
+However, to my knowledge, these stone marbles carry no traces of color.
+— The “spherules of ironstone” shown in Petrie and Quibell, <i>Naqada and Ballas</i> (1896),
+<a href="https://archive.org/details/cu31924028748261/page/n108">plate&nbsp;VII</a> and
+<a href="https://archive.org/details/cu31924028748261/page/35">p.&nbsp;35</a>,
+seem to belong to a different game, which was played with one hare-figurine
+and four lion-figurines.
+
+<p><a class="note" id="note5.2" href="#ref5.2">5.2</a>)&nbsp;
+This according to Quibell’s (or rather, Lacau’s)
+correction of Weidenbach’s drawing (Quibell
+<a href="https://archive.org/details/excavationsatsaq05quib/page/19">p.&nbsp;19</a>).
+Whether the marbles on the board in <span class="sc">Ld.</span>&nbsp;II,
+<a href="https://archive.org/details/denkmaler-aus-aegypten-und-aethiopien/denkmaeler-3/page/n63/mode/1up">61<sup>a</sup></a> are depicted
+accurately is, sadly, not stated explicitly. The lack of any
+photographic reproduction of this one-of-a-kind image is quite regrettable.
+
+<p><a class="note" id="note5.3" href="#ref5.3">5.3</a>)&nbsp;
+See also <a class="seepage" href="#p11">p11</a> and
+<a class="seenote" href="#note11.2">11.2</a>.
+
+<p><a class="note" id="note5.4" href="#ref5.4">5.4</a>)&nbsp;
+Quibell (<i>op. cit.</i>,
+<a href="https://archive.org/details/excavationsatsaq05quib/page/20">p.&nbsp;20</a>)
+says that one player took a lion and the other a lioness.
+Each of them then had to guess how many marbles — and how many of each color —
+his opponent held in hand, and according to the success of this guess
+was allowed to move his figurine forward along the snake’s coils
+“by so many points as he won.”
+
+<p><a class="note" id="note6.1" href="#ref6.1">6.1</a>)&nbsp;
+<span class="pagenum">p6</span>
+One might think of a lion-hunt — albeit the body
+of a snake is rather a strange hunting-ground!
+
+<p><a class="note" id="note6.2" href="#ref6.2">6.2</a>)&nbsp;
+Since they were given to the deceased for use in the afterlife.
+
+<p><a class="note" id="note6.3" href="#ref6.3">6.3</a>)&nbsp;
+Numerous fragments of other snake-boards, in blue faience,
+were found by Amélineau in the grave-chambers of the Second-Dynasty king
+<a href="https://en.wikipedia.org/wiki/Seth-Peribsen">Peribsen</a> [<i>Prj-ỉb-śn</i>]
+at Abydos (Émile Amélineau, <i>Les Nouvelles Fouilles d’Abydos 1897–1898</i>, vol.&nbsp;II (Paris 1905),
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015022379484&seq=156">p.&nbsp;494</a>&nbsp;ff.)
+[Amélineau writes: “.&nbsp;.&nbsp;.&nbsp;. tables de jeu, rondes et qui servaient de support à
+une bille ou autre objet semblable destiné à marquer le progrès des
+joueurs vers le but final. Toutes ces tables ont été trouvées à l’état
+fragmentaire dans les diverses chambres du tombeau de Perabsen .&nbsp;.&nbsp;.&nbsp;.”]
+Sadly these fragments (cf. numbers 8–11 of Amélineau’s
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015022379484&seq=441">pl.&nbsp;47</a>)
+were conglomerated and “completed” so haphazardly that the game-boards
+(<a href="#fig7">Fig.&nbsp;7</a>) resulting from this reconstruction cannot —
+even by Amélineau’s
+own accounting — be considered reliable in their details.
+Nonetheless, we may observe the following points: (1.)&nbsp;The arrangement of the snake
+— tail-tip outward, head at center of the spiral — is the same as in boards A
+and&nbsp;B. But the number of spiral coils is greater; it is conceivable
+that all three boards bore seven such coils. (2.)&nbsp;We see here as well the recessed
+cross-lines which converge on the center of the disk.
+(3.)&nbsp;Traces of a handle can be seen only on Amélineau’s number&nbsp;8, where I
+think I see a bore-hole on the fourth coil (counting from the edge).
+(4.)&nbsp;Only number&nbsp;10 seems to preserve the center in its original condition.
+It shows a small empty space, next to which appears an odd curved caterpillar-like
+shape. The diameter of the reconstructed boards is (per
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015022379484&seq=401">p.&nbsp;739</a>,
+correcting an obvious mistake) 20.3&nbsp;cm.
+[Amélineau indicates that his 10 and 11 have been reduced “de 20.3 à 4.5,”
+presumably centimeters (original size and size of printed image, respectively).
+Other than the omission of “cm” I’m not sure to what <i>offenbaren Versehens</i>
+Ranke was referring.]
+<p>A kind of small snake-board (<a href="#fig8">Fig.&nbsp;8</a>)
+in lapis lazuli (diameter about 5.2&nbsp;cm),
+currently housed at University College London, is published in
+W.&nbsp;M. Flinders Petrie, <i>Amulets</i> (1914),
+<a href="https://archive.org/details/cu31924028748410/page/n94">pl.&nbsp;XII</a>
+number&nbsp;96e and
+<a href="https://archive.org/details/cu31924028748410/page/n38">p.&nbsp;25</a>.
+It depicts a snake coiled four times (counter-clockwise) [actually the snake is
+turning to its right], in the same arrangement as the real game-boards, albeit
+without cross-lines, and with a bore-hole in the second coil. It too dates, according
+to Petrie, from the Early Dynastic Period (he writes merely “prehistoric”).
+
+<p><a class="note" id="note7.1" href="#ref7.1">7.1</a>)&nbsp;
+<span class="pagenum">p7</span>
+It was found “on the mouth of a pot.”
+See Petrie and Quibell (1896), <i>Naqada and Ballas</i>,
+<a href="https://archive.org/details/cu31924028748261/page/n179">pl.&nbsp;43</a>.
+
+<p><a class="note" id="note7.2" href="#ref7.2">7.2</a>)&nbsp;
+Certainly no amulet! — For the reference to Petrie’s <i>Amulets</i> and
+for the reference in <a class="seenote" href="#note6.3">6.3</a> to
+Amélineau’s <i>Fouilles d’Abydos 1897–1898</i>, neither of which was
+accessible to me in Heidelberg, I must thank
+<a href="https://en.wikipedia.org/wiki/Georg_M%C3%B6ller">Georg Möller</a>.
+[Petrie, <i>Amulets</i>,
+<a href="https://archive.org/details/cu31924028748410/page/n38">p.&nbsp;25</a>:
+“<b>96</b>f (<a href="https://archive.org/details/cu31924028748410/page/n164">pl.&nbsp;xlvii</a>),
+limestone, prehistoric, large amulet to hang in house.”]
+
+<p><a class="note" id="note7.3" href="#ref7.3">7.3</a>)&nbsp;
+Detailed information on D is lacking.
+
+<p><a class="note" id="note7.4" href="#ref7.4">7.4</a>)&nbsp;
+One involuntarily thinks of the depictions of the Apophis-snake
+sliced through with many knives; e.g. <span class="sc">Sethosgrab</span> IV,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0166/image">plate&nbsp;43</a>.
+
+<p><a class="note" id="note7.5" href="#ref7.5">7.5</a>)&nbsp;
+Next to the head of the snake in&nbsp;A there is visible the figure of a bird(?);
+this is absent from B and&nbsp;C.
+
+<p><a class="note" id="note8.1" href="#ref8.1">8.1</a>)&nbsp;
+<span class="pagenum">p8</span>
+In&nbsp;B the unpolished tang was evidently fitted into this handle;
+in A and&nbsp;C the handle must have extended somewhat further under the body
+of the snake and then been fastened with a pin through the borehole.
+
+<p><a class="note" id="note8.2" href="#ref8.2">8.2</a>)&nbsp;
+Formerly it was taken for a vessel, standing beside the game-board,
+for which the game was played; thus recently in
+Adolf Erman, <i>Ägypten und Ägyptisches Leben im Altertum</i> (1885),
+<a href="https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.60.1.197069619/page/349">p.&nbsp;349</a>.
+<p>[Erman’s book was translated by Helen Mary Tirard as <i>Life in Ancient Egypt</i> (1894); see
+<a href="https://archive.org/details/lifeinancientegy00ermauoft/page/258">p.&nbsp;258</a>.
+Erman writes: “Man spielte es um einen Topf und ganz denselben Einsatz
+finden wir bei einem andern alten Spiel, bei dem konzentrische Kreise
+auf den Boden gezeichnet wurden.” “It [<i>mora</i>] was played for a vessel,
+and we find the same stake in another ancient game in which concentric circles
+were drawn on the ground.” Erman himself cites Samuel Birch’s note in
+J.&nbsp;G. Wilkinson, <i>Manners and Customs of the Ancient Egyptians</i> (2nd ed. 1878),
+volume&nbsp;2,
+<a href="https://babel.hathitrust.org/cgi/pt?id=nyp.33433081833455&seq=78">p.&nbsp;58</a>:
+“In the tomb of <i>Ra séps</i> [Rashepses] .&nbsp;.&nbsp;. is represented
+another kind of game, called <hiero>
+&#x1339B;
+&#x1309D;
+&#x130C0;
+&#x13153;
+&#x1339B;
+&#x133CC;
+</hiero> <i>hāb em han</i>, the game of the vase. .&nbsp;.&nbsp;. The vase is
+represented above the board, which was of large dimensions.”]
+
+<p><a class="note" id="note8.3" href="#ref8.3">8.3</a>)&nbsp;
+Higher on the same wall — among the inscriptions pertaining to the
+scenes of scribes and gardens — this glyph has an entirely different form.
+
+<p><a class="note" id="note8.4" href="#ref8.4">8.4</a>)&nbsp;
+I thank Sethe himself for these references.
+
+<p><a class="note" id="note9.1" href="#ref9.1">9.1</a>)&nbsp;
+<span class="pagenum">p9</span>
+In the first, the deceased king is described as “emerging as
+(?&nbsp;or:&nbsp;within&nbsp;the? from&nbsp;the?)
+<i>mḥn</i>.” Thus at least in&nbsp;T; the
+variant in&nbsp;N is incomprehensible to me. In the second, it is written of the king:
+“you receive (or: receive thou) these your white teeth! They are
+(of the?) <i>mḥn</i>.” See also <a class="seepage" href="#p23">p23&nbsp;ff</a>.
+
+<p><a class="note" id="note9.2" href="#ref9.2">9.2</a>)&nbsp;
+With the <hiero>&#x1339B;</hiero> placed before the bird-hieroglyph,
+but to be read as if following it;
+cf. Pierre Lacau, “Métathèses Apparentes en Égyptien” (<i>Recueil de travaux
+relatifs a la philologie et a l’archéologie</i> <b>25</b>),
+<a href="https://archive.org/details/recueildetravau00maspgoog/page/n170">p.&nbsp;149 ff</a>
+[“<hiero>&#x1339B;</hiero> placé devant l’oiseau qui le précède”].
+(I see belatedly that Lacau has already, on
+<a href="https://archive.org/details/recueildetravau00maspgoog/page/n171">p.&nbsp;150</a>,
+tentatively identified the two words [Petrie’s <hiero>
+&#x1339B;&#x13431;&#x13153;&#x13430;&#x13216;
+&#x133CC;
+</hiero> and Lepsius’s <hiero>
+&#x13153;
+&#x1339B;
+&#x133CC;
+</hiero>].)
+
+<p><a class="note" id="note9.3" href="#ref9.3">9.3</a>)&nbsp;
+Cf. the common expression
+<nobr>[<hiero>
+&#x1340D;&#x13431;&#x133CF;&#x13430;&#x130BB;
+&#x133E0;
+</hiero>]</nobr>
+<i>ḥꜥb sn.t.</i> “game-playing,” e.g. in
+<span class="sc">Totb.</span>
+<a href="https://archive.org/details/das-aegyptische-todtenbuch-der-xviii-bis/page/n74">17,2</a>.
+
+<p><a class="note" id="note9.4" href="#ref9.4">9.4</a>)&nbsp;
+Excerpts in <span class="sc">Champollion</span>, volume&nbsp;I,
+<a href="https://babel.hathitrust.org/cgi/pt?id=chi.19979927&seq=571">pp.&nbsp;555 ff</a>.
+The inscriptions are also in Brugsch’s <i>Recueil de Monuments Égyptiens</i> vol.&nbsp;II,
+<a href="https://archive.org/details/bub_gb_HxOLOO1XJegC/page/n85">pl.&nbsp;68</a>,
+and in
+<a href="https://en.wikipedia.org/wiki/Jean-Vincent_Scheil">Jean-Vincent Scheil</a>,
+“Le Tombeau d’Aba,” in <i>Mémoires de la Mission Archéologique Française</i> vol.&nbsp;V,
+<a href="https://archive.org/details/MMAF5.4/page/n123">p.&nbsp;633&nbsp;ff.</a>, which
+when compared against Champollion yield the text I showed. Champollion and Scheil
+give after <i>mḥn</i> the round pot; Brugsch gives the tall vase.
+[Similar to Gardiner <nobr>W24 <hiero>&#x133CC;</hiero></nobr> and
+<nobr>W14 <hiero>&#x133BF;</hiero>,</nobr> respectively.]
+
+<p><a class="note" id="note9.5" href="#ref9.5">9.5</a>)&nbsp;
+For <i>ś</i> (that both Brugsch and Scheil have!), we must surely read <i>m</i>.
+[That is, for Brugsch
+<a href="https://archive.org/details/bub_gb_HxOLOO1XJegC/page/n85">pl. 68</a>
+section f3’s <hiero>
+&#x13169;&#x13430;&#x1308B;
+&#x1339B;
+&#x132F4;
+&#x133AF;
+</hiero>
+<i>wrḥ ś mrḥt</i>, we should read
+<hiero>
+&#x13169;&#x13430;&#x1308B;
+&#x1339B;
+&#x13153;
+&#x133AF;
+</hiero>
+<i>wrḥ m mrḥt</i>.]
+
+<p><a class="note" id="note9.6" href="#ref9.6">9.6</a>)&nbsp;
+[Reproduced in Brugsch’s <i>Recueil de Monuments Égyptiens</i> vol.&nbsp;II,
+<a href="https://archive.org/details/bub_gb_HxOLOO1XJegC/page/n85">pl.&nbsp;68</a>,
+lines f4 through f6.]
+Apparently dependent on the second <i>mзз</i>: “he observes the game-playing, etc.”
+For the translation see <a class="seenote" href="#note11.1">11.1</a>.
+
+<p><a class="note" id="note10.1" href="#ref10.1">10.1</a>)&nbsp;
+<span class="pagenum">p10</span>
+For the translation see <a class="seenote" href="#note11.1">11.1</a>.
+
+<p><a class="note" id="note10.2" href="#ref10.2">10.2</a>)&nbsp;
+Both pairs are illustrated in J.&nbsp;G. Wilkinson,
+<i>Manners and Customs of the Ancient Egyptians</i> (2nd ed. 1878), volume&nbsp;2,
+<a href="https://babel.hathitrust.org/cgi/pt?id=nyp.33433081833455&seq=78">p.&nbsp;55</a>.
+Wilkinson’s identification of this game with the Italian <i>mora</i>-game —
+see also Adolf Erman, <i>Ägypten und Ägyptisches Leben im Altertum</i> (1885),
+<a href="https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.60.1.197069619/page/349">p.&nbsp;349</a>
+and footnote&nbsp;5 — is, naturally, untenable.
+
+<p>[Erman’s footnote 5 says: “Old Kingdom: perhaps Brugsch
+Gr[osses] W[örterbuch] <a href="https://archive.org/details/bub_gb_yLdHtWI6ob4C/page/n156">137</a>;
+New Kingdom: Wilkinson II,55 [played] for a pot.” I don’t understand why Erman cited Brugsch.
+But presumably Ranke simply wants to indicate that Erman cited Wilkinson.]
+
+<p><a class="note" id="note10.3" href="#ref10.3">10.3</a>)&nbsp;
+There were thus in total ten people depicted, engaged in the various games.
+Scheil (<a href="https://archive.org/details/MMAF5.4/page/n123">p.&nbsp;634–635</a>)
+describes only the first and third groups. Clearly Brugsch’s phrase “two men close
+by a number of vases”
+(<a href="https://archive.org/details/bub_gb_HxOLOO1XJegC/page/n23">p.&nbsp;78</a>)
+is wholly inaccurate.
+
+<p><a class="note" id="note11.1" href="#ref11.1">11.1</a>)&nbsp;
+<span class="pagenum">p11</span>
+The caption of the fifth row is to be read <i>śḫmḫ ỉb m ḥꜥb mḥn, m sn.t, m t̰з.w</i>
+and understood as “taking pleasure in the <i>mḥn</i>-game, the board-game, and the
+marbles.” The connection of the “board-game” with the third group is clear enough.
+“Taking pleasure in the marbles” would then be left for the two pairs in the
+middle group, who are perhaps engaged each in guessing the number of marbles held
+in the hand of his partner. The translation of the final part of the whole scene’s
+caption (<a class="seepage" href="#p9">p9</a>) is more difficult.
+Here it seems that <i>m sn.t m t̰з.w</i>,
+which in the former caption depended on <i>śḫmḫ ỉb</i>, is left hanging.
+Or did the scribe rather intend <i>ḥꜥb mḥn</i>, <i>ḥꜥb m sn.t</i>
+(which in the later New Kingdom is the rule), and <i>ḥꜥb m t̰з.w</i>? Finally,
+it is also possible that he no longer understood the meaning of <i>mḥn</i>
+at all and instead read <i>ḥꜥb m ḥnw</i> (“playing for(?) a pot”); cf.
+<a class="seenote" href="#note14.3">14.3</a>. — The old translation of
+<i>t̰з.w</i> as “brigand” and the comparison of this game with the Roman
+<a href="https://en.wikipedia.org/wiki/Ludus_latrunculorum"><i>ludus latrunculorum</i></a>
+(e.g. Samuel Birch, “Adversaria Aegyptiaca,” in
+<i>Zeitschrift für Ägyptische Sprache und Altertumskunde</i>&nbsp;<b>4</b>
+(1866), <a href="https://archive.org/details/zeitschriftfr04brug/page/99">p.&nbsp;99</a>;
+see also J.&nbsp;G. Wilkinson, <i>Manners and Customs of the Ancient Egyptians</i>
+(2nd ed. 1878), volume&nbsp;2,
+<a href="https://babel.hathitrust.org/cgi/pt?id=nyp.33433081833455&seq=78">p.&nbsp;58,
+footnote&nbsp;8</a>) is no longer tenable.
+
+<p>[Birch glosses Champollion’s inscription from
+<a class="seepage" href="#p9">p9</a> as
+<i>sχχm m hab m han m stn-t m ťau ȧn rpa ha</i>
+“delectatus in ludendo in ludo vasis in abaco in latrunculis fuit dux princeps”
+(“The royal prince was delighted in playing at the vase-game, at the game-board,
+at brigands”). Birch rejects Champollion’s <hiero>&#x13200;</hiero> and
+agrees with Brugsch’s substitution of <hiero>&#x1337F;</hiero>.]
+
+<p>[The footnote in Wilkinson, written by Samuel Birch, pertains to
+“the game of draughts, or, as it has been erroneously called, chess,”
+and reads: “They generally played with six pieces, and the set of each player
+was alike, but distinct from that of his opponent. The most ordinary form was
+the cone [...] A very old type of porcelain in the British Museum, No. 6143a,
+is a human head, and no doubt represents
+<hiero>&#x1316E;</hiero> the <i>ťa</i> or robber, the <i>latro</i> of the Roman
+draught-board [...] An account of the games is given by Birch, ‘Rev. Arch.’&nbsp;1864,
+p.&nbsp;56
+[I cannot find it was ever published in <i>Revue Archéologique</i>, but this must
+refer to Birch’s “On the Games of Ancient Egypt” (1864), reprinted in
+Edward Falkener, <i>Games Ancient and Oriental and How to Play Them</i> (1892),
+<a href="https://archive.org/details/gamesancientorie00falkuoft/page/10">pp.&nbsp;10–16</a>];
+‘Zeitschrift für aegyptische Sprache,’ 1866, p.&nbsp;97 [<i>sic;</i>
+“Adversaria Hieroglyphica,” on
+<a href="https://archive.org/details/zeitschriftfr04brug/page/98">pp.&nbsp;98–101</a>,
+is meant];
+Trans. Roy. Soc. Lit., New Series, ix.
+<a href="https://archive.org/details/transactionsroy40britgoog/page/256">p. 256</a>
+[“Rhampsinitus, and the game of draughts” (1870)].
+—S.&nbsp;B.”]
+
+<p><a class="note" id="note11.2" href="#ref11.2">11.2</a>)&nbsp;
+The postures of the arms and hands of the two apparently idle spectators
+strikingly resembles that of the man sketched by Champollion, who seems
+to be hiding something in his hands laid one atop the other. See also
+the next paragraph.
+
+<p><a class="note" id="note12.1" href="#ref12.1">12.1</a>)&nbsp;
+<span class="pagenum">p12</span>
+“Pair,” thus <span class="sc">Champollion</span>’s phrase “deux A,”
+which surely gave rise to the highly erroneous notion that two copies
+of the <i>mḥn</i>-board, also, were present.
+
+<p>[Champollion
+<a href="https://babel.hathitrust.org/cgi/pt?id=chi.19979927&seq=571">writes</a>:
+“5<sup>o</sup> registre: 1<sup>o</sup> deux A; 2<sup>o</sup>
+deux B; 3<sup>o</sup> C. 4<sup>o</sup> Deux hommes assis se frappant dans la main
+et sans légende; audessus de ces divers jeux on lit:
+<hiero>
+&#x132F4;
+&#x1340D
+&#x13153
+&#x1340D;&#x13430;&#x13123;
+&#x13153;
+&#x1339B;
+&#x1309D;
+&#x130C0;
+&#x13153;
+&#x1339B;
+&#x13216;&#x13430;&#x133CC;
+&#x13153;
+&#x13283;&#x13430;&#x13200;&#x13430;&#x13216;
+&#x133CF;&#x13430;&#x133E0;
+&#x13153;
+&#x1316E;&#x1316E;&#x1316E;
+&#x131CB;
+&#x1301F;
+&#x13216;&#x13430;&#x1308B;&#x13430;&#x132AA;&#x13430;&#x1309D;
+&#x13102;&#x13430;&#x1309D;
+</hiero> de Obaï [i.e.,&nbsp;Ibi].”]
+
+<p><a class="note" id="note12.2" href="#ref12.2">12.2</a>)&nbsp;
+Quibell (<a href="https://archive.org/details/excavationsatsaq05quib/page/20">p.&nbsp;20</a>)
+expresses a similar conjecture, even without citing this evidence.
+
+<p><a class="note" id="note13.1" href="#ref13.1">13.1</a>)&nbsp;
+<span class="pagenum">p13</span>
+The captions (in both
+<a href="https://archive.org/details/bub_gb_HxOLOO1XJegC/page/n85">Brugsch</a>
+and <a href="https://archive.org/details/MMAF5.4/page/n124">Scheil</a>) read,
+for the first pair:
+<hiero>
+&#x13334;&#x13430;&#x13079;
+&#x13216;&#x13430;&#x1309D;&#x13431;&#x133E4;
+&#x132AA;&#x13430;&#x13216;
+&#x13250;&#x13430;&#x1308B;
+&#x131CB;&#x13431;&#x13153;&#x13430;&#x13191;
+</hiero>
+“I see (or: we see?) this hand; come (or: it comes?) out of it!” and
+<hiero>
+&#x13250;&#x13430;&#x1308B;
+&#x13153;
+&#x1309D;&#x13430;&#x133E4;
+&#x132AA;&#x13430;&#x13216;
+&#x133D9;
+&#x133D9;
+&#x13216;&#x13430;&#x133A1;
+</hiero> “Come out (or: It comes out?) of this hand
+that I present(?) to you.” For the other pair:
+<hiero>
+&#x13334;&#x13430;&#x13079;&#x13440;
+&#x13216;&#x13430;&#x133A1;
+&#x13250;&#x13430;&#x1308B;
+&#x131CB;
+&#x13153;
+</hiero>
+“You see, come out (or: it comes out?)!”
+
+<p><a class="note" id="note13.2" href="#ref13.2">13.2</a>)&nbsp;
+A few scenes were copied from tombs of the New Kingdom;
+see Norman Davies, <i>The Rock Tombs of Deir el Gebrâwi</i>, Part&nbsp;I (1902),
+<a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101020972517&seq=138&view=2up">pl.&nbsp;XXV</a>
+(the top row and the right end of the next) and
+<a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101020972517&seq=49">p.&nbsp;37</a>.
+[Davies writes: “The scenes in the <span class="sc">First Register</span> are not
+copied from Deir el Gebrâwi; indeed some of them could not be found in any Old
+Kingdom model.”]
+See also Adolf Erman, “Saitische Kopien aus Der el bahri,”
+in <i>Zeitschrift für Ägyptische Sprache und Altertumskunde</i>&nbsp;<b>52</b> (1914),
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015038675495&seq=136">p.&nbsp;90–95</a>.
+
+<p><a class="note" id="note13.3" href="#ref13.3">13.3</a>)&nbsp;
+See Davies, <i>op cit.</i>,
+<a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101020972517&seq=15">p.&nbsp;1</a>,
+<a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101020972517&seq=48">p.&nbsp;36&nbsp;ff</a>
+[“Appendix: The Tomb of Aba at Thebes”],
+and <a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101020972517&seq=134&view=2up">plates XXIV–XXV</a>.
+
+<p><a class="note" id="note14.1" href="#ref14.1">14.1</a>)&nbsp;
+<span class="pagenum">p14</span>
+It must have occupied the heavily damaged west wall. See Davies, <i>op cit.</i>,
+plates <a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101020972517&seq=60&view=2up">II</a>,
+<a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101020972517&seq=82&view=2up">VIII–X</a>,
+and <a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101020972517&seq=26">p.&nbsp;14</a>.
+
+<p><a class="note" id="note14.2" href="#ref14.2">14.2</a>)&nbsp;
+So we see by the aforementioned words of the game-players, by the spelling of
+<i>t̰з.w</i> “marbles,” and above all by the representation of the male and female dancers.
+Proof positive are the dance-figures sketched in <span class="sc">Champollion</span>, volume&nbsp;I,
+<a href="https://babel.hathitrust.org/cgi/pt?id=chi.19979927&seq=571">p.&nbsp;555</a>
+(cf. Luise Klebs, <i>Die Reliefs des alten Reiches</i> (1915),
+<a href="https://archive.org/details/diereliefsdesalt00kleb/page/n129">p.&nbsp;110</a>, §2
+[“<i>Reigentänze mit bestimmten Figuren</i>,” “ring-dances with well-defined figures”]),
+which do not appear in this form after the Old Kingdom.
+
+<p><a class="note" id="note14.3" href="#ref14.3">14.3</a>)&nbsp;
+It almost seems that he already took it for a vase, and
+that while writing <i>mḥn</i> he was picturing the word <i>ḥnw</i> “vase.”
+See also <a class="seenote" href="#note11.1">11.1</a>.
+
+<p><a class="note" id="note14.4" href="#ref14.4">14.4</a>)&nbsp;
+For the following, I was able to supplement my own collections — enriched by
+certain citations from
+<a href="https://en.wikipedia.org/wiki/Wilhelm_Spiegelberg">Wilhelm Spiegelberg</a>
+— with material from the Berlin
+<a href="https://en.wikipedia.org/wiki/W%C3%B6rterbuch_der_%C3%A4gyptischen_Sprache"><i>Dictionary
+of the Egyptian Language</i></a> [<span class="sc">Wb.</span>].
+I am indebted to <a href="https://en.wikipedia.org/wiki/Hermann_Grapow">Hermann Grapow</a>
+for his unstinting assistance in multiple messages relating to this material.
+
+<p><a class="note" id="note14.5" href="#ref14.5">14.5</a>)&nbsp;
+In the “Book of Gates” the Sun-God travels from the very start under
+the protection of <i>Mḥn</i>, here always depicted in coils <em>over</em>
+the canopy beneath which Rêꜥ stands. See
+Joseph Bonomi and Samuel Sharpe (1864),
+<i>The Alabaster Sarcophagus of Oimenepthah I., King of Egypt</i>,
+<a href="https://archive.org/details/alabastersarcoph64shar/page/n60">plates 3&nbsp;ff.</a>;
+and Eugène Lefébure (1889), <i>Les hypogées royaux de Thèbes (Band 3): Tombeau de Ramses IV</i>,
+plates <a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1889bd3/0244/image">30</a>
+and&nbsp;<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1889bd3/0549/image">33</a>.
+
+<p><a class="note" id="note15.1" href="#ref15.1">15.1</a>)&nbsp;
+<span class="pagenum">p15</span>
+Compare, for example, the depictions in the tomb of Seti I
+(<span class="sc">Sethosgrab</span> II,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0079/image">plate 4</a>;
+<span class="sc">Sethosgrab</span> IV, plates
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0125/image">2</a>,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0128/image">5</a>,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0134/image">11</a>).
+For a late depiction see e.g. Edward Hawkins (1843),
+<i>Tablets and other Egyptian monuments from the collection of the Earl of Belmore</i>,
+<a href="https://archive.org/details/qnl00012361/page/n40">number 16</a>.
+<!-- alternate URL: https://ediscovery.qnl.qa/ar/islandora/object/QNL%3A00012361#page/41/mode/1up -->
+[“Wooden Tablet found in a Tomb at Thebes, discovered by the Earl of Belmore, 1818.
+A deceased, adoring the bark of Af or Noum-ra, a train of Solar deities,
+and Osiris, with the infernal gods. The space for his name is left blank.”]
+
+<p><a class="note" id="note15.2" href="#ref15.2">15.2</a>)&nbsp;
+<span class="sc">Totb.</span>
+<a href="https://archive.org/details/das-aegyptische-todtenbuch-der-xviii-bis/page/n188">64,45</a>
+has
+<nobr>[<hiero>
+&#x131CD;&#x13431;&#x131D3;
+&#x130BB;&#x13430;&#x13216;
+&#x13000;
+&#x1308B;&#x13430;&#x13334;
+&#x13079;
+&#x1313F;&#x1313F;
+&#x1308B;&#x13430;&#x1309D;
+&#x131F4;&#x1302D;
+</hiero>]</nobr>
+<i>ỉj.n.j r mзз Rꜥ</i>; the variants, however, have
+<i>ỉmj mḥn.f</i> in place of <i>Rꜥ</i>.
+See also <span class="sc">Pap. Berl.</span> 3049 7,4;
+<span class="sc">Sethosgrab</span> IV,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0170/image">plate&nbsp;47</a>;
+<span class="sc">Davies–Gardiner</span>
+<a href="https://archive.org/details/tombofamenemhtno00davi/page/n224/mode/1up">plate&nbsp;37</a>
+(and <a href="https://archive.org/details/tombofamenemhtno00davi/page/n234/mode/1up">42</a>),
+horizontal row.
+
+<p>In addition, spell 131 in the Book of the Dead, intended to allow the deceased
+to board the Sun-God’s barque, speaks of the <i>Mḥn</i>, to whom here it seems a span of
+“millions, indeed two millions of years” is attributed. See:
+<ul>
+<li>E.&nbsp;A. Wallis Budge (1901), <i>Book of the Dead</i> volume&nbsp;2,
+<a href="https://archive.org/details/bookofdeadenglis0002unse/page/287">p.&nbsp;287</a>;</li>
+<li><span class="sc">Greenfield</span>
+<a href="https://archive.org/details/greenfieldpapyru00ness/page/n198">plate&nbsp;26</a>,&nbsp;8;</li>
+<li><span class="sc">Davies–Gardiner</span>
+<a href="https://archive.org/details/tombofamenemhtno00davi/page/n234/mode/1up">plate&nbsp;42</a>;</li>
+<li>E.&nbsp;A. Wallis Budge (1899),
+<i>The Book of the Dead: Facsimiles of the Papyri of Hunefer, Anhai,</i> etc., sheet&nbsp;17
+[of the Papyrus of Nu, chapters 134, 130, 131; Budge’s plates
+<a href="https://archive.org/details/india.history.resource.100526/page/n150">33–36</a>];</li>
+<li>Édouard Naville (1914), <i>Papyrus Funéraires de la XXI<sup>e</sup> Dynastie</i>,
+volume&nbsp;2 [“Le Papyrus hiératique de Katseshni”],
+<a href="https://archive.org/details/papyrusfunrair02cair/page/n98">plate&nbsp;39</a>; and</li>
+<li>Karl Richard Lepsius (1842),
+<i>Das Todtenbuch der Ägypter nach dem Hieroglyphischen Papyrus in Turin</i>,
+<a href="https://archive.org/details/10801356bsb/page/n72">54</a>.</li>
+</ul>
+The only accompanying vignette to survive
+(see <span class="sc">Greenfield</span>)
+depicts the Sun-barque as containing a pedestal,
+on which is the Sun-disk encircled by the “uraeus-snake”
+<nobr>(<span class="long">=</span> <i>mḥn</i>?!</nobr>
+cf.&nbsp;<a class="seenote" href="#note21.2">21.2</a>)
+and before which is a stand with offerings.
+
+<p>See also the 22nd-Dynasty “Hymn to Amun” in
+<span class="sc">Pap. Berl.</span> 3056 7,11,
+which contains a reference to “<i>Mḥn</i> in your shrine” (<i>mḥn ỉmj kзj.k</i>).
+
+<p><a class="note" id="note15.3" href="#ref15.3">15.3</a>)&nbsp;
+In the <i>Book of the Dead</i>&nbsp;168D,
+specifically among the gods of the twelfth qereret (<i>ḳrr.t</i>, “cavern”).
+See E.&nbsp;A. Wallis Budge (1901), <i>Book of the Dead</i> volume&nbsp;3,
+<a href="https://archive.org/details/bookofdeadenglis0003unse/page/569">p.&nbsp;434</a>.
+[Text: “May the gods who dwell with Meḥen grant that Osiris .&nbsp;.&nbsp;. shall be
+in whatsoever place his <i>ka</i> wisheth to be.” Vignette: A god within
+the folds of a serpent.]
+
+<p><a class="note" id="note15.4" href="#ref15.4">15.4</a>)&nbsp;
+<span class="sc">Sethosgrab</span> IV,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0171/image">plate&nbsp;48</a>.
+
+<p><a class="note" id="note16.1" href="#ref16.1">16.1</a>)&nbsp;
+<span class="pagenum">p16</span>
+That is, “of the underworld” — in opposition to the visitor from the
+region of the gods, <i>Mḥn</i>, who accompanies Isis? Cf.
+<a class="seepage" href="#p17">pp17–18</a>.
+
+<p><a class="note" id="note16.2" href="#ref16.2">16.2</a>)&nbsp;
+<span class="sc">Sethosgrab</span> IV,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0170/image">plate&nbsp;47</a>.
+
+<p><a class="note" id="note16.3" href="#ref16.3">16.3</a>)&nbsp;
+The foremost is named <i>Mḥnj</i>!
+[Presumably referring to a caption on <span class="sc">Sethosgrab</span> II plate
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0100/image">25</a>,
+although I’m not sure. Above the <em>third</em> figure on plate&nbsp;25 I see
+<hiero>&#x13394;&#x13430;&#x13216;&#x13D79;</hiero> <i>mḥn</i>.]
+
+<p><a class="note" id="note16.4" href="#ref16.4">16.4</a>)&nbsp;
+<span class="sc">Sethosgrab</span> II, plates
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0098/image">23</a>,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0098/image">24</a>,
+and&nbsp;<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0100/image">25</a>.
+
+<p><a class="note" id="note16.5" href="#ref16.5">16.5</a>)&nbsp;
+Joseph Bonomi and Samuel Sharpe (1864), <i>The Alabaster Sarcophagus
+of Oimenepthah I., King of Egypt</i>,
+<a href="https://archive.org/details/alabastersarcoph64shar/page/n74">plate&nbsp;10</a>.
+[Sharpe’s description,
+<a href="https://archive.org/details/alabastersarcoph64shar/page/29">p.&nbsp;29</a>:
+“Lastly is a god, a union of Horus and Anubis,
+with two heads, one a hawk’s and the other a square-eared dog’s, and
+with two pairs of hands. He stands upon a platform made with two
+bows, and the tails of six Uræus serpents.”]
+
+<p><a class="note" id="note16.6" href="#ref16.6">16.6</a>)&nbsp;
+Karl Piehl (1892), <i>Inscriptions hiéroglyphiques recueillies en Égypte</i>,
+volume&nbsp;2,
+<a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101008009753&seq=369">plate&nbsp;126</a>,
+column&nbsp;ζ.
+[Piehl has <hiero>
+&#x133CE;&#x13431;&#x1300B;
+&#x13216;&#x13430;&#x133A1;&#x13430;&#x13396;
+&#x1339B;&#x13431;&#x13437; &#x13216;&#x13430;&#x13199; &#x13438;
+&#x132B9;&#x13433;&#x133E4;&#x13431;&#x13398;&#x13431;
+ &#x13437; &#x13362;&#x13430;&#x133CF; &#x13438;
+&#x13093;&#x13431;&#x13437; &#x1321B;&#x13430;&#x133E5; &#x13438;
+&#x13093;&#x13431;&#x13437; &#x133EE;&#x13430;&#x133EE; &#x13438;
+&#x13076;&#x13431;&#x133E4;
+&#x1309D;&#x13430;&#x1309D;&#x13430;&#x13191;
+&#x1332D;&#x13440;&#x13431;&#x1300B;
+&#x13093;&#x13431;&#x13D79;
+&#x13102;
+&#x13093;&#x13431;&#x133E8;
+&#x132B9;&#x13431;&#x132B9;&#x13431;&#x132B9;&#x13430;&#x13283;
+&#x130FF;&#x13431;&#x133CF;&#x13430;&#x13191;
+&#x132A8;&#x13431; &#x13437; &#x133CF;&#x13430;&#x13250; &#x13438;
+&#x133A1;&#x13430;
+&#x13076;&#x13431;&#x133E4;&#x13430;&#x1309D;&#x13431;&#x133E4;
+&#x13076;&#x13431;&#x133BA;&#x13430;
+ &#x13076;&#x13431;&#x133BA;&#x13430;
+ &#x13076;&#x13431;&#x133BA;
+&#x1303C;&#x13430;&#x133E5;
+</hiero> arranged vertically. He
+<a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101008009753&seq=99">offers</a>
+this gloss: “Il te présente le dieu Mehen qui offre des provisions;
+quatre <i>ka</i>&#x202F;(?) reposent sur ses bras. Il conduit ton ka
+à la tête des ka divins, il te place en avant des ancêtres.” <span class="long">=</span>
+“He presents to you the god Mehen, who offers victuals;
+four <i>kas</i>&#x202F;(?) are in his arms. He conducts your ka
+to the head of the divine kas; he places you in the vanguard
+of the ancestors.”]
+
+<p><a class="note" id="note16.7" href="#ref16.7">16.7</a>)&nbsp;
+Piehl (<i>op. cit.</i>
+<a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101008009753&seq=99">p.&nbsp;85</a>,
+note&nbsp;4) suggests the god
+<nobr>[<hiero>
+&#x13153;
+&#x1339B;
+&#x131EC;&#x13431;&#x133CC;&#x13430;&#x13216;
+&#x1302D;
+</hiero>]</nobr>
+<i>Mḥwn.w</i> — citing Samuel Sharpe&nbsp;(1837),
+<i>Egyptian Inscriptions from the British Museum</i>
+volume&nbsp;I, p.&nbsp;78, <!-- xxxx which I could not locate -->
+lines&nbsp;15&nbsp;ff. —
+which, however, does not seem appropriate to this context.
+Piehl does not describe the appearance of this 
+<i>mḥn</i>.
+
+<p>[The cited inscription is on British Museum
+<a href="https://www.britishmuseum.org/collection/object/Y_EA462">EA462</a>,
+“Inscriptions on a black basalt seated statuette of Âmenemḥat,
+a real royal kinsman and Chamberlain or Master of the Robes; with prayers
+to Osiris. XIIth dynasty. Anastasi Collection.” Some of the text — only fifteen
+lines <em>total</em> — is reproduced
+in H.&nbsp;R. Hall, <i>Hieroglyphic</nobr> Texts from Egyptian Stelae, &c.,
+in the British Museum</i>, Part II (1912),
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015035028854&seq=509">plate&nbsp;5</a>;
+but I’m not sure the cited god’s name is there.]
+
+<p><a class="note" id="note16.8" href="#ref16.8">16.8</a>)&nbsp;
+The <i>Mḥn</i> of the Sun’s night-barque is also frequently mentioned
+in Ptolemaic-Roman texts; for example
+<span class="sc">Mar.&nbsp;Dend.</span> II
+<a href="https://archive.org/details/auguste_mariette-bey_denderah_sml/auguste_mariette-bey_denderah_Vol2-sml/page/n55/mode/1up">49</a>;
+III <a href="https://archive.org/details/auguste_mariette-bey_denderah_sml/auguste_mariette-bey_denderah_Vol3-sml/page/n51/mode/1up">44</a>,
+<a href="https://archive.org/details/auguste_mariette-bey_denderah_sml/auguste_mariette-bey_denderah_Vol3-sml/page/n81/mode/1up">73a</a>;
+IV <a href="https://archive.org/details/auguste_mariette-bey_denderah_sml/auguste_mariette-bey_denderah_Vol4-sml/page/n67/mode/1up">65</a>; etc.
+
+<p>[In Ranke’s original text, footnotes
+<a class="seenote" href="#note16.6">16.6</a>,
+<a class="seenote" href="#note16.7">16.7</a>,
+<a class="seenote" href="#note16.8">16.8</a> seem to be given out of order;
+I have adjusted them here.]
+
+<p><a class="note" id="note16.9" href="#ref16.9">16.9</a>)&nbsp;
+The hieroglyph consisting of two nested circles
+otherwise appears as a sign for words denoting a ring or the like; for example,
+for <i>ỉwꜥw</i> “ring” (Adolf Erman, <i>Ägyptische Grammatik</i> 3rd ed. (1911),
+<a href="https://babel.hathitrust.org/cgi/pt?id=ia.ark:/13960/t0bw3q52w&seq=93">p.&nbsp;71</a>).
+As Sethe informs me, we find it also in a variant of
+<nobr>[<hiero>&#x13135;</hiero>]</nobr> <i>dbn</i> “to encircle.”
+[See <span class="sc">Wb.</span>
+<a href="https://archive.org/details/timlkane_yahoo_WbW/Wb_d/page/n11/mode/1up">pp.&nbsp;436–438</a>,
+“<i>dbn</i>.”]
+
+<figure class="left">
+<a id="fig10"></a><img src="fig10.jpg">
+<figcaption>[The image from the coffin of Sepi.
+This photograph’s provenance is unknown.
+A more vividly colored photograph, but including less of the surrounding text,
+appears in Mykola Tarashenko (2021),
+“Some Remarks to the Semantics of Image of Deity on the Coffin of Sepi III,”
+<i>Eikón/Imago</i> <b>10</b>,
+<a href="https://dx.doi.org/10.5209/eiko.74148">pp.&nbsp;229–239</a>;
+it is credited to Mark Étienne,
+<i>Les Portes du Ciel: Visions du Monde dans l’Egypte Ancienne</i> (Louvre, 2013),
+p.&nbsp;36, figure&nbsp;12.]</figcaption>
+</figure>
+
+<p><a class="note" id="note16.10" href="#ref16.10">16.10</a>)&nbsp;
+Pierre Lacau (1904), <i>Sarcophages antérieurs au Nouvel Empire</i>, volume&nbsp;I,
+<a href="https://babel.hathitrust.org/cgi/pt?id=coo.31924073439006&seq=191">pp.&nbsp;175–176</a>
+and <a href="https://babel.hathitrust.org/cgi/pt?id=coo.31924073439006&seq=517">plate&nbsp;25</a>
+(Cairo Museum, CG&nbsp;28083). The coffin comes from
+<a href="https://en.wikipedia.org/wiki/Deir_El_Bersha">Deir El Bersha</a>.
+[See <a href="#fig10">figure</a>.]
+
+<p><a class="note" id="note17.1" href="#ref17.1">17.1</a>)&nbsp;
+<span class="pagenum">p17</span>
+The upper and lower glyphs belong together; the ankh in the god’s left hand
+narrows the space, shifting the three upper glyphs slightly leftward compared
+to the three below.
+
+<p><a class="note" id="note17.2" href="#ref17.2">17.2</a>)&nbsp;
+Of <i>en face</i> representations from Egypt before the New Kingdom —
+aside from the hieroglyphs
+<i>ḥr</i> <nobr>[<hiero>&#x13077;</hiero>]</nobr>
+and <i>m</i> <nobr>[<hiero>&#x13153;</hiero>],</nobr>
+the head of the cow-eared Hathor,
+and the animal heads on the tips of “magic wands” — I know only the
+aforementioned amuletic ivory wands [<a href="https://en.wikipedia.org/wiki/Birth_tusk">birth tusks</a>]
+of the Middle Kingdom (Francis Legge, “The Magic Ivories of the Middle Empire,”
+<i>Proceedings of the Society of Biblical Archaeology</i> vol.&nbsp;27
+<a href="https://archive.org/details/proceedingssoci02archgoog/page/n182">pp.&nbsp;130–152</a> (May 1905),
+<a href="https://archive.org/details/proceedingssoci02archgoog/page/n417">pp.&nbsp;297–303</a> (December 1905),
+vol.&nbsp;28 <a href="https://archive.org/details/proceedingssoci16unkngoog/page/n241">pp.&nbsp;159–170</a> (June 1906)),
+on which a snake-handling “Bes” (often) as well as a naked female
+deity (Legge’s part&nbsp;1 <a href="https://babel.hathitrust.org/cgi/pt?id=gri.ark:/13960/t9n302v26&seq=203">plate&nbsp;7</a>
+<nobr><span class="long">=</span> Berlin 6709</nobr> and part&nbsp;2
+<a href="https://babel.hathitrust.org/cgi/pt?id=gri.ark:/13960/t47p96r4n&seq=237">plate&nbsp;6</a>,
+No.&nbsp;59; cf. the wooden statuette of a naked snake-handling goddess with a lion’s head
+in J.&nbsp;E. Quibell (1898), <i>The Ramesseum</i>,
+<a href="https://archive.org/details/ramesseum00pirigoog/page/n50">plate&nbsp;3</a>,
+and H.&nbsp;R. Hall, “The Relations of Aegean with Egyptian Art,”
+in <i>Journal of Egyptian Archaeology</i> <b>1</b>(3) (July 1914),
+<a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101067695997&seq=290">plate&nbsp;34</a>)
+are depicted <i>en face</i>. See also the damaged figure beside the “Bes” in
+Legge’s part&nbsp;1 <a href="https://babel.hathitrust.org/cgi/pt?id=gri.ark:/13960/t9n302v26&seq=198">plate&nbsp;4</a>
+<nobr>(<span class="long">=</span> Berlin 14207).</nobr>
+
+<p>Examples of <i>en face</i> drawings from the New Kingdom are collected
+in Friedrich Wilhelm von&nbsp;Bissing (1911), <i>Denkmäler Ägyptischer Sculptur</i>, text for plates
+79–80, <a href="https://babel.hathitrust.org/cgi/pt?id=nyp.33433068122252&seq=278">footnote&nbsp;31</a>.
+See also the recent work by Heinrich Schäfer (1919),
+<i>Von ägyptischer Kunst besonders der Zeichenkunst</i>, volume&nbsp;1,
+<a href="https://archive.org/details/vonagyptischer01scha/page/144">pp.&nbsp;144–145</a>.
+
+<p>[Bissing’s <a href="https://babel.hathitrust.org/cgi/pt?id=nyp.33433068122252&seq=278">footnote</a>
+reads: “Da noch immer die Ansicht weit verbreitet zu sein scheint,
+en face Darstellungen seien in der ägyptischen Kunst ganz seltene
+Ausnahmen, so gebe ich im folgenden eine Zusammenstellung in zeitlicher
+Folge, die sich übrigens unschwer noch vervollständigen ließe [...]”
+<span class="long">=</span>
+“Since the view remains widespread that <i>en face</i> depictions in Egyptian art
+are extremely rare exceptions, I give below a chronological compilation, which by the way
+could easily be further expanded. [...]”]
+
+<p><a class="note" id="note17.3" href="#ref17.3">17.3</a>)&nbsp;
+Thus translated by Sethe. “Sole Lord” or “Only Lord” is an epithet of the Sun-God.
+
+<p><a class="note" id="note17.4" href="#ref17.4">17.4</a>)&nbsp;
+Of the text between, unfortunately, Lacau gives no hieroglyphic
+transcription, and in his photograph
+(<a href="https://babel.hathitrust.org/cgi/pt?id=coo.31924073439006&seq=517">plate&nbsp;25</a>)
+the tiny glyphs even with a good magnifying glass cannot be read with certainty.
+One rather hopes that this interesting text will soon be published
+<i>in extenso</i>.
+
+<p><a class="note" id="note18.1" href="#ref18.1">18.1</a>)&nbsp;
+<span class="pagenum">p18</span>
+Apparently referring to the coffin’s owner.
+
+<p><a class="note" id="note18.2" href="#ref18.2">18.2</a>)&nbsp;
+Is an <i>m</i> missing here? The following words, which conclude the phrase,
+would otherwise be left disconnected. — I suspect that here the deceased
+was promised that, with the help of the <i>Mḥn</i>, he would eternally accompany
+the Sun-God on the latter’s underworld journey. The “place that watches over those
+gates” (that is, the gates of the twelve qereret), would be the Sun-barque —
+specifically, the night-barque (<i>mśkt.t</i>).
+
+<p><a class="note" id="note18.3" href="#ref18.3">18.3</a>)&nbsp;
+The “place of the gods of the nine days”?? — Could the “place of the
+Ennead of [Atum-] Rêꜥ” be meant? The same remarkable expression appears
+twice more, in a different context, on
+<a href="https://babel.hathitrust.org/cgi/pt?id=coo.31924073439006&seq=191">p.&nbsp;175</a>
+of Lacau.
+
+<p><a class="note" id="note18.4" href="#ref18.4">18.4</a>)&nbsp;
+The hieroglyph for “year” is missing from the hieroglyphs for “million,”
+but must, naturally, be filled in. Cf. the inscription on the throne of
+the god, and <a class="seepage" href="#p19">p19</a>. Or should it —
+as Sethe suggests to me — be translated “infinity upon infinity,”
+and is this related to “the infinitely many rings that are drawn
+around the <i>mḥn</i>-god”?<!-- xxxx Are these quoting from something Sethe wrote? -->
+
+<p><a class="note" id="note18.5" href="#ref18.5">18.5</a>)&nbsp;
+Cf. <a class="seenote" href="#note15.2">15.2</a>. In the 21st-Dynasty
+<a href="https://en.wikipedia.org/wiki/Greenfield_Papyrus">funeral text of
+Nesitanebetashru</a>, by the way, the word <i>Mḥn</i> in spell&nbsp;131
+is likewise determined by the logogram not of a snake but of a circle —
+albeit one without an inner ring. See
+<span class="sc">Greenfield</span>
+<a href="https://archive.org/details/greenfieldpapyru00ness/page/n198">plate&nbsp;26</a>,&nbsp;8.
+(In place of <i>mḥn</i>, the copyist there erroneously wrote <i>mḥ</i> “cubit”!)
+I must conclude from this that this copy is derived from an exemplar of the
+Middle Kingdom.
+
+<p><a class="note" id="note19.1" href="#ref19.1">19.1</a>)&nbsp;
+<span class="pagenum">p19</span>
+Should Horus, in the texts of the Middle Kingdom, be conceived of as the Sun-God,
+the one whose mother Isis, the sky-goddess (thus the ship in which he travels
+is designated the Ship of Isis?!), comes to his aid? Then the <i>nb wꜥj</i>
+would be identified with Horus.
+
+<p>That the ideas of Amduat date to a much older period has long been suspected;
+cf. Gustave Jéquier (1894), <i>Le livre de ce qu’il y a dans l’Hadès</i>,
+<a href="https://babel.hathitrust.org/cgi/pt?id=hvd.32044085969491&seq=34">p.&nbsp;16</a>.
+
+<p><a class="note" id="note19.2" href="#ref19.2">19.2</a>)&nbsp;
+Cf. <a class="seenote" href="#note15.2">15.2</a>. The word <i>ḥḥ</i> is used here
+(as shown by its repetition) not yet in the weakened sense it ordinarily bears from
+the New Kingdom onward. Cf. Kurt Sethe (1916),
+<i>Von Zahlen und Zahlworten bei den alten Ägyptern</i>,
+<a href="https://archive.org/details/vonzahlenundzahl00seth/page/11">p.&nbsp;11 ff</a>.
+
+<p><a class="note" id="note19.3" href="#ref19.3">19.3</a>)&nbsp;
+For example in <span class="sc">Totb.</span>
+<a href="https://archive.org/details/das-aegyptische-todtenbuch-der-xviii-bis/page/n188/mode/1up">64,45</a>
+in manuscript Ca [the papyrus of Mesemnjeter, Louvre E21324];
+<span class="sc">Sethosgrab</span> IV,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0168/image">plate&nbsp;45</a>;
+Karl Piehl (1892), <i>Inscriptions hiéroglyphiques recueillies en Égypte</i>, volume&nbsp;2,
+<a href="https://babel.hathitrust.org/cgi/pt?id=njp.32101008009753&seq=369">plate&nbsp;126</a>,
+column ζ [see <a class="seenote" href="#note16.6">16.6</a>];
+<span class="sc">Edfu</span>&nbsp;I,
+<a href="https://archive.org/details/MMAF10-11-combined/page/n98">p.&nbsp;69</a>
+[tableau Be.1g.V: <nobr><hiero>
+&#x14339;&#xFE02;&#x13430;&#x13216;&#x13430;&#x13199;
+</hiero>];</nobr>
+<span class="sc">Mar.&nbsp;Dend.</span>&nbsp;III
+<a href="https://archive.org/details/auguste_mariette-bey_denderah_sml/auguste_mariette-bey_denderah_Vol3-sml/page/n51">44</a>.
+As the ordinary “uraeus-serpent” only in the late hieratic text
+<span class="sc">Pap. Berl.</span>&nbsp;3056 7,11 (22nd Dynasty).
+
+<p><a class="note" id="note19.4" href="#ref19.4">19.4</a>)&nbsp;
+<span class="sc">Sethosgrab</span> IV,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0166/image">plate&nbsp;43</a>,
+in the caption next to the snake. [Top right corner of the left-hand page.]
+
+<p><a class="note" id="note20.1" href="#ref20.1">20.1</a>)&nbsp;
+<span class="pagenum">p20</span>
+Which one does not find with similar meaning in any Semitic tongue, as far as I know. —
+<a href="https://en.wikipedia.org/wiki/Enno_Littmann">Littmann</a> directs my attention
+to the Arabic &#x62D;&#x646;&#x627; and &#x62D;&#x646;&#x649; “to bend, to curve,”
+from which <i>mḥn</i> could conceivably be understood as a denominative formation.
+Cf.&nbsp;<a class="seenote" href="#note22.9">22.9</a>.
+
+<p><a class="note" id="note20.2" href="#ref20.2">20.2</a>)&nbsp;
+[See <span class="sc">Wb.</span> volume&nbsp;2,
+<a href="https://archive.org/details/timlkane_yahoo_WbW/Wb-m/page/n65/mode/1up">p.&nbsp;128</a>.]
+Our “<i>sich ringeln</i>” and the Egyptian <i>mḥn</i> do not, however,
+completely coincide. Given the spellings with circles and with the
+<i>dbn</i>-sign <hiero>&#x13135;</hiero>
+(for example Pierre Lacau (1904), “Note sur les textes religieux contenus
+dans les sacrophages de M. Garstang,” <i>Annales du Service des Antiquités de l’Égypte</i>
+volume&nbsp;5,
+<a href="https://archive.org/details/annalesduservice56egyp/page/n292">p.&nbsp;239</a>
+[§23: <hiero>
+&#x13153;
+&#x1339B;
+&#x13216;&#x13430;&#x13135;
+</hiero>];
+Émile Chassinat and Charles Palanque (1911), <i>Une campagne de fouilles
+dans la nécropole d’Assiout</i>,
+<a href="https://archive.org/details/MIFAO24/MIFAO%2024%20Chassinat%2C%20%C3%89mile%20Gaston%20-%20Une%20campagne%20de%20fouilles%20dans%20la%20n%C3%A9cropole%20d%27Assiout%20%281911%29%20LR/page/n52/mode/1up">p.&nbsp;93</a>
+[§78: <hiero>
+&#x13153;
+&#x13396;&#x13430;&#x1339B;
+&#x13216;&#x13430;&#x13132;
+</hiero>]), the meaning of <i>mḥn</i> seems closer to “encircling”
+[“<i>umkreisens; im Kreise umgebens</i>”] than to “coiling oneself” [“<i>sich ringeln</i>”].
+See also depictions such as
+Joseph Bonomi and Samuel Sharpe (1864), <i>The Alabaster Sarcophagus
+of Oimenepthah I., King of Egypt</i>,
+<a href="https://archive.org/details/alabastersarcoph64shar/page/n64">plate&nbsp;5</a>,
+in which the Sun-God, in scarab form, is completely enclosed within the <i>mḥn</i>-snake.
+
+<p><a class="note" id="note20.3" href="#ref20.3">20.3</a>)&nbsp;
+The logogram after <i>mḥn</i> seems (by happenstance?) somewhat different from
+the two following uraeus-snakes.
+
+<p><a class="note" id="note20.4" href="#ref20.4">20.4</a>)&nbsp;
+The spelling <i>nз</i> for dative <i>n</i> also appears in
+Nina Davies (1908), <i>The Rock Tombs of El Amarna</i> volume&nbsp;VI
+[“Tombs of Parennefer, Tutu, and Aÿ”],
+<a href="https://archive.org/details/cu31924020525394/page/n136">plate&nbsp;30</a>,
+bottom left: <i>ʾr.tw nhm nз nm</i> “For whom is the rejoicing?” Answer:
+“They rejoice for (<i>n</i>) the ‘father of the god’
+<a href="https://en.wikipedia.org/wiki/Ay_(pharaoh)">Ay</a>, and for
+<a href="https://en.wikipedia.org/wiki/Tey">Tey</a>.”
+
+<p><a class="note" id="note20.5" href="#ref20.5">20.5</a>)&nbsp;
+Likewise in Denderah’s unpublished Osiris Room I (according to the Berlin
+Dictionary). <!-- xxxx presumably personal correspondence with Grapow --> —
+A derived verb <i>mḥntj</i>, postulated with a question mark
+by Hermann Junker (1906), <i>Grammatik der Denderatexte</i>,
+<a href="https://babel.hathitrust.org/cgi/pt?id=hvd.hx5ew4&seq=97">p.&nbsp;87</a>,
+likely did not exist. If a verb really appears in
+<span class="sc">Mar.&nbsp;Dend.</span>&nbsp;I&nbsp;<a href="https://archive.org/details/auguste_mariette-bey_denderah_sml/auguste_mariette-bey_denderah_Vol1-sml/page/n15/mode/1up">11</a>,
+it should (despite the spelling <i>mḥn.t.</i>) be read as 
+<i>mḥn.n</i> “we encircle.”
+
+<p><a class="note" id="note20.6" href="#ref20.6">20.6</a>)&nbsp;
+Perhaps a participial construct; of the word’s vocalization we know nothing. —
+I see belatedly that Alan Gardiner, in “Some Personifications,”
+<i>Proceedings of the Society of Biblical Archaeology</i> 37 (1915),
+<a href="https://babel.hathitrust.org/cgi/pt?id=uc1.b3012526&seq=346">p.&nbsp;256</a>,
+translates the name <i>Mḥn</i> as “encircler.” Cf.
+<a class="seenote" href="#note20.2">20.2</a>.
+
+<p><a class="note" id="note21.1" href="#ref21.1">21.1</a>)&nbsp;
+<span class="pagenum">p21</span>
+A later text, such as Samuel Sharpe, <i>Inscriptions</i> volume&nbsp;II,
+10 and&nbsp;16,<!-- xxxx no online copy of this work -->
+writes the <i>.t</i> on the other hand without the snake, apparently
+influenced by its contemporary hieratic spellings. —
+<span class="sc">Pap. Berl.</span> 3050 3,1 (22nd Dynasty) construes
+<i>mḥn.t</i> as feminine (<i>ʾś.t.ś</i>), but here the uraeus-snake
+seems to be meant; cf. the following.
+
+<p>A painting on a mummiform sarcophagus of the later New Kingdom depicts
+in contrast a snake-<em>goddess</em> <i>Mḥn.t</i>, who in one instance takes
+the deceased by the hand and leads him to Osiris, “that great
+god in the <a href="https://en.wikipedia.org/wiki/Duat"><i>Duat</i></a>”
+[<a href="https://archive.org/details/bibliothequeegyp04masp/page/3">p.&nbsp;3</a>];
+and again protectively lays a hand on one
+standing before the goddess Hathor “that he may join the gods of
+the underworld” [<a href="https://archive.org/details/bibliothequeegyp04masp/page/5">p.&nbsp;5</a>:
+“pour être donné il rejoigne (les) dieux (de la) contrée (d’)Agher”].
+See [Théodule Devéria (1853), “Noub: la déesse d’or des Égyptiens,” in]
+Gaston Maspero, <i>Bibliothèque Égyptologique</i>
+volume&nbsp;IV (1896),
+<a href="https://archive.org/details/bibliothequeegyp04masp/page/n69/mode/2up">plates 1</a>
+and <a href="https://archive.org/details/bibliothequeegyp04masp/page/n77/mode/2up">2</a>.
+Here thus we have a snake-goddess <i>Mḥn.t</i> as protectress
+in the underworld — wholly parallel to the masculine snake-deity
+<i>Mḥn</i>, who protects the Sun-God on his own journey through the underworld.
+
+<p><a class="note" id="note21.2" href="#ref21.2">21.2</a>)&nbsp;
+Johannes Dümichen, <i>Historische Inschriften altägyptischer Denkmäler</i>
+volume&nbsp;2, <a href="https://archive.org/details/nypl-e9a763c0-c6cc-012f-a406-58d385a7bc34/page/n54/mode/1up">plate&nbsp;43</a>,
+line&nbsp;5 (from the time of Seti&nbsp;I).
+Dümichen nevertheless gives the masculine form; but the following <i>ḥr.t</i> shows
+that the feminine is meant. Likewise in the tomb of Zai (19th Dynasty, unpublished):
+<i>mḥn wr.t</i>. Cf. also <span class="sc">Urk.</span>&nbsp;IV,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/sethe_urkunden_bd4_4/0027/image">p.&nbsp;951</a>
+(line 10), where, if Sethe’s restoration is right, the uraeus-snake would be handled
+as masculine. But other restorations are possible.
+
+<p><a class="note" id="note21.3" href="#ref21.3">21.3</a>)&nbsp;
+For example: Heinrich Brugsch, <i>Thesaurus Inscriptionum Aegyptiacarum</i> volume&nbsp;2 (1883),
+<a href="https://digi.ub.uni-heidelberg.de/diglit/brugsch1883bd2/0086/image">pp.&nbsp;270–271</a>.
+<span class="sc">Urk.</span>&nbsp;II <a href="https://egyptologyforum.org/EEFUrk.html">p.&nbsp;146</a>, line 1.
+<span class="sc">Edfu</span>&nbsp;I,
+<a href="https://archive.org/details/MMAF10-11-combined/page/312">pp.&nbsp;312</a>,&nbsp;<a href="https://archive.org/details/MMAF10-11-combined/page/574">574</a>;
+II, <a href="https://archive.org/details/MMAF10-11-combined/page/n748">p.&nbsp;15</a>.
+Johannes Dümichen, <i>Geographische Inschriften altägypten Denkmaler</i>, volume&nbsp;III,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/brugsch1885tafeln3/0092/image">p.&nbsp;70</a>;
+volume&nbsp;IV, <a href="https://digi.ub.uni-heidelberg.de/diglit/brugsch1885tafeln4/0038/image">p.&nbsp;118</a>.
+
+<p><a class="note" id="note22.1" href="#ref22.1">22.1</a>)&nbsp;
+<span class="pagenum">p22</span>
+“<i>Mḥn.t</i> .&nbsp;.&nbsp;.&nbsp;, that fills (<i>mḥ</i>) heaven and earth with (its) beauty.”
+
+<p><a class="note" id="note22.2" href="#ref22.2">22.2</a>)&nbsp;
+Cf. the two uraei (<i>ỉꜥr.t</i>) in
+<a href="https://books.google.com/books?id=galHAQAAMAAJ&pg=PA221">Pyr.&nbsp;1287b</a>.
+Representations of kings with two uraei seem, however, to be known only since the
+18th Dynasty; cf. Heinrich Schäfer, “Die angeblichen Kanopenbildnisse König Amenophis des&nbsp;IV
+[<span class="long">=</span> The so-called canopic likenesses of <a href="https://en.wikipedia.org/wiki/Akhenaten">Amenhotep&nbsp;IV</a>],” in
+<i>Zeitschrift für Ägyptische Sprache und Altertumskunde</i> <b>55</b> (1918),
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015082131569&seq=52">pp.&nbsp;44–45</a>.
+
+<p><a class="note" id="note22.3" href="#ref22.3">22.3</a>)&nbsp;
+Kurt Sethe (1912), <i>Zur altägyptischen Sage vom Sonnenauge</i>
+(<i>Untersuchungen zur Geschichte und Altertumskunde Aegyptens</i> volume&nbsp;5),
+<a href="https://archive.org/details/UGAAe5.3/page/n7/mode/1up">p.&nbsp;13, footnote&nbsp;2</a>.
+
+<p><a class="note" id="note22.4" href="#ref22.4">22.4</a>)&nbsp;
+Thus in the ancient hymn in Adolf Erman (1911), <i>Hymnen an das Diadem</i>
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015008896394&seq=88">p.&nbsp;34</a>
+lines 7,3 and&nbsp;7,4.
+
+<p><a class="note" id="note22.5" href="#ref22.5">22.5</a>)&nbsp;
+For example in <span class="sc">Mar.&nbsp;Dend.</span> III,
+<a href="https://archive.org/details/auguste_mariette-bey_denderah_sml/auguste_mariette-bey_denderah_Vol3-sml/page/n85">plate&nbsp;77c</a>.
+
+<p><a class="note" id="note22.6" href="#ref22.6">22.6</a>)&nbsp;
+Heinrich Brugsch (1884), <i>Thesaurus Inscriptionum Aegyptiacarum</i> volume&nbsp;4,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/brugsch1884bd4/0027/image">p.&nbsp;637</a>
+and <a href="https://digi.ub.uni-heidelberg.de/diglit/brugsch1884bd4/0079/image">p.&nbsp;689</a>;
+Brugsch (1880), <i>Dictionnaire géographique de l’ancienne Égypte</i>,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/brugsch1880/0331/image">p.&nbsp;1366</a>.
+Cf. Kurt Sethe, “Die Namen von Ober- und Unterägypten und die Bezeichnungen für Nord und Süd,”
+in <i>Zeitschrift für Ägyptische Sprache und Altertumskunde</i> <b>44</b> (1908),
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015024464367&seq=38">pp.&nbsp;28–29
+and footnote</a>;
+Kurt Sethe (1912), <i>Zur altägyptischen Sage vom Sonnenauge</i>
+<a href="https://archive.org/details/UGAAe5.3/page/n7/mode/1up">p.&nbsp;13</a>;
+and Adolf Erman, “Ein altes Verbaladjektiv,”
+in <i>Zeitschrift für Ägyptische Sprache und Altertumskunde</i> <b>46</b> (1910),
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015006595006&seq=134">p.&nbsp;106</a>.
+
+<p><a class="note" id="note22.7" href="#ref22.7">22.7</a>)&nbsp;
+According to Sethe.
+
+<p><a class="note" id="note22.8" href="#ref22.8">22.8</a>)&nbsp;
+Cf. Adolf Erman, <i>Ägyptische Grammatik</i> 3rd ed. (1911), §236
+[<a href="https://babel.hathitrust.org/cgi/pt?id=ia.ark:/13960/t0bw3q52w&seq=149">p.&nbsp;127</a>:
+“Eine alte adjektivische Bildung scheint weiter in einigen Worten vorzuliegen, die durch eine
+Endung <i>-nj</i>, <i>-nt</i> abgeleitet sind .&nbsp;.&nbsp;.”].
+
+<p><a class="note" id="note22.9" href="#ref22.9">22.9</a>)&nbsp;
+For completeness three more words derived from the stem <i>mḥn</i> should be mentioned:
+<ul>
+  <li><i>mḥn.j.t</i> — Adolf Erman (1911), <i>Hymnen an das Diadem</i>
+<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015008896394&seq=89">p.&nbsp;35</a>
+line&nbsp;8,4, designating the uraeus-snake.
+E.&nbsp;A. Wallis Budge (1898), <i>The Book of the Dead: The Chapters of Coming Forth by Day</i>,
+volume&nbsp;1,
+<a href="https://archive.org/details/the-book-of-the-dead.-the-chapters-of-coming-forth-by-day-volume-1/page/433">p.&nbsp;433</a>
+(chapter 168, from Brit. Mus.&nbsp;10478),
+as the name of a snake dwelling in the eleventh qereret
+of the underworld; immediately thereafter it speaks of “those [gods] found within the <i>Mḥnj.t</i>,”
+also implying a numerously coiled snake, in whose windings the mentioned gods are enclosed.
+[Translated in Budge (1901), <i>The Book of the Dead: An English Translation</i>, volume&nbsp;3, 
+<a href="https://archive.org/details/bookofdeadenglis0003unse/page/567">pp.&nbsp;567–568</a>:
+“15.&nbsp;May Meḥenit grant that Osiris .&nbsp;.&nbsp;.&nbsp;. may be a distinguished being in the
+Ṭuat for ever.&emsp;16.&nbsp;May those who dwell with Meḥenit grant that Osiris .&nbsp;.&nbsp;.&nbsp;.
+may walk with long strides in the holy place.”]</li>
+  <li><i>mḥn.w.t</i> — Heinrich Brugsch (1878),
+<i>Reise nach der grossen Oase El Khargeh</i>,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/brugsch1878/0125/image">pl.&nbsp;XXVI</a>,
+columns&nbsp;29–30, from the time of Darius&nbsp;II,
+designating the uraeus-snake: “The <i>M.</i> is upon your head in
+<a href="https://en.wikipedia.org/wiki/Buto">Buto</a>.”</li>
+  <li><i>mḥnj</i> — <span class="sc">Sethosgrab</span>&nbsp;II,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/0100/image">plate&nbsp;25</a>,
+referring to the first of the bearers of the snake <i>mḥn-tз</i>;
+cf.&nbsp;<a class="seenote" href="#note16.3">16.3</a>.
+Also in <span class="sc">Edfu</span>&nbsp;I,
+<a href="https://archive.org/details/MMAF10-11-combined/page/n103">p.&nbsp;74</a>,
+as an epithet of the heavenly-sea-faring Horus of Edfu. This latter construction is
+evidently a <a href="https://en.wikipedia.org/wiki/Nisba_(onomastics)"><i>nisba</i></a>
+derived from the name of the <i>Mḥn</i>-snake and designating the bearer as
+“proper to <i>Mḥn</i>.” <i>Mḥn.j.t</i> could be the feminine form; then
+Erman (<i>Hymnen</i>&nbsp;8,4)’s uraeus-snake would be designated “the one proper
+to <i>Mḥn</i>,” and the later form <i>Mḥn.t</i> for the uraeus could be a defective
+spelling of that form. In fact, however, this hypothesis does not seem very good.
+Should <i>Mḥnj.t</i> rather be seen simply as the feminine of <i>Mḥn</i>, and that
+as a defective spelling of *<i>Mḥnj</i> (cf.&nbsp;<a class="seenote" href="#note20.1">20.1</a>)?
+Here too must we place the late form <i>Mḥnw.t</i>, which otherwise would
+have to be taken as a poor variant of <i>Mḥn.t</i>.</li>
+</ul>
+
+<p><a class="note" id="note23.1" href="#ref23.1">23.1</a>)&nbsp;
+<span class="pagenum">p23</span>
+That the word <i>mḥn</i> and its derivatives — whenever written phonetically —
+are from the Middle Kingdom onward almost always (the only two exceptions are
+given in <a class="seenote" href="#note20.2">20.2</a>
+[<hiero>
+&#x13153;
+&#x1339B;
+&#x13216;&#x13430;&#x13135;
+</hiero> and <hiero>
+&#x13153;
+&#x13396;&#x13430;&#x1339B;
+&#x13216;&#x13430;&#x13132;
+</hiero>], both from the Middle Kingdom)
+written with the sign <hiero>&#x13396;</hiero>
+does not argue against the identification proposed here. We find
+orthographic innovations of this ilk elsewhere as well. — The old
+logogram for <i>mḥn</i>, the game-board with coiled snake, seems
+to have vanished from Egyptian writing around the same time as
+the game itself fell into disuse, that is, toward the end of the
+Old Kingdom. But as the word <i>mḥn</i> and its derivatives remained
+in the language, another sign had to be chosen for them. The Middle Kingdom
+employed the otherwise common symbols <hiero>&#x131F3;</hiero> and
+<hiero>&#x13133;</hiero>. Only in the New Kingdom do we find, seemingly
+as a new innovation, the sign of the many-coiled snake (see
+<a class="seepage" href="#p19">p19</a>), which is absent from the
+inscriptions of earlier periods and which until the Ptolemaic period
+(for example <span class="sc">Edfu</span> I,
+<a href="https://archive.org/details/MMAF10-11-combined/page/574">p.&nbsp;574</a>;
+<span class="sc">Mar.&nbsp;Dend.</span>
+III&nbsp;<a href="https://archive.org/details/auguste_mariette-bey_denderah_sml/auguste_mariette-bey_denderah_Vol3-sml/page/n55/mode/1up">47c–d</a>;
+IV&nbsp;<a href="https://archive.org/details/auguste_mariette-bey_denderah_sml/auguste_mariette-bey_denderah_Vol4-sml/page/n67/mode/1up">65</a>, fourth column)
+remains in use as a logogram for <i>mḥn</i>. It is likely not mere happenstance
+that this sign [<hiero>&#x1319A;</hiero> <hiero>&#x13D9A;</hiero> <hiero>&#x13D79;</hiero> etc.],
+which is not drawn from ancient stock, varies in form so remarkably.
+
+<p><a class="note" id="note23.2" href="#ref23.2">23.2</a>)&nbsp;
+Cf., in
+<a href="https://books.google.com/books?id=bKlHAQAAMAAJ&pg=PA229">Pyr.&nbsp;442b</a>,
+the “snake (<i>ḥfзw</i>) that emerges (<i>prj</i>) from the earth.”
+
+<p><a class="note" id="note24.1" href="#ref24.1">24.1</a>)&nbsp;
+<span class="pagenum">p24</span>
+The next sentence reads: <i>pẖr.w ḥз.śn m šśr m rn.śn pw n šśr</i>
+“those which are encircled [<i>umkreist werden</i>] by an arrow, in this their name
+of ‘arrow’&#x202F;(?).”
+As neither sentence stands in apparent connection to the other,
+nor to what precedes or follows them, they are extraordinarily difficult
+to understand. Should one compare
+<a href="https://books.google.com/books?id=bKlHAQAAMAAJ&pg=PA230">Pyr.&nbsp;443a</a>
+[end of spell 298]?
+— Cf. also the end of
+<span class="sc">Totb.</span>&nbsp;131.<!-- xxxx where is this available? -->
+
+<p>[Pyr.&nbsp;1866 is utterance&nbsp;659.
+Raymond Oliver Faulkner (1969), <i>Ancient Egyptian Pyramid Texts</i>,
+<a href="https://archive.org/details/ancientegyptianp0000raym/page/271">p.&nbsp;271</a>,
+translates it as “Take these white teeth of yours in a bowl, go round about
+them with an arrow in this their name of ‘Arrow.’&hairsp;”
+Robert Ritner and Foy Scalf, “Anubis, Archer Figures, and Demotic Magic,”
+in <i>Göttinger Miszellen</i> <b>259</b>,
+<a href="https://mqtrinh.github.io/other/egyptian/ritner-scalf_anubis-archer-figures-demotic-magic.pdf">p.&nbsp;191</a>,
+deliberately differ from Faulkner:
+<i>šzp n=k ỉbḥ.w=k ỉpw ḥḏ.w mḥny.w pšr.w ḥз=sn m šsr m rn=sn pw n šsr</i>
+“Take these white teeth of yours, (those of) the <i>mḥn</i>-serpent which
+encircle them, as an arrow in this their name of ‘arrow.’&hairsp;”]
+
+<p><a class="note" id="note24.2" href="#ref24.2">24.2</a>)&nbsp;
+<span class="sc">Totb.</span>
+<a href="https://archive.org/details/das-aegyptische-todtenbuch-der-xviii-bis/page/n432">172,16–17</a>.
+(According to Aa [the Papyrus of Nebseni]; thus 18th-Dynasty.)
+The spell seems to have been preserved nowhere else.
+
+<p>[Ranke’s hand-drawn <hiero>&#x1319A;</hiero> <a href="https://archive.org/details/dasaltgyptisch00rank/page/24/mode/1up">here</a> is unusual in form,
+and matches the unusual form drawn in <span class="sc">Totb.</span> 172,17.
+Perhaps this was just an idiosyncratic way of drawing the ordinary
+<hiero>&#x13D79;</hiero>. See <a class="seenote" href="#note27.5">27.5</a>]
+
+<p><a class="note" id="note24.3" href="#ref24.3">24.3</a>)&nbsp;
+The <i>.w</i> [<hiero>&#x13171;</hiero>] shows that the plural is used.
+Spelling the singular of <i>ỉbḥ</i> “tooth” with a final <i>.w</i>,
+Hermann Grapow informs me, finds no support in the Berlin Dictionary.
+[<span class="sc">Wb.</span>’s
+<a href="https://archive.org/details/timlkane_yahoo_WbW/Wb-j/page/n20/mode/1up">entry</a>
+for <hiero>&#x131CB;&#x130C0;&#x1339B;&#x13111;</hiero> <i>ỉbḥ</i> is brief.]
+
+<p><a class="note" id="note24.4" href="#ref24.4">24.4</a>)&nbsp;
+Literally, “the two Horuses.”
+
+<p><a class="note" id="note24.5" href="#ref24.5">24.5</a>)&nbsp;
+There remains the question of how <i>tpj .&nbsp;.&nbsp;.</i> should be restored.
+Hermann Grapow, who first pointed out this Book of the Dead text to me,
+would restore the plural ending, and compares the resultant <i>tpj.w</i>
+with <a href="https://books.google.com/books?id=bKlHAQAAMAAJ&pg=PA230">Pyr.&nbsp;443a</a>,
+where <i>tpj.w rз</i> (<i>tpj.w</i> with three daggers
+[<hiero>&#x13310;&#x13310;&#x13310;</hiero>] suffixed!) — whatever this may
+indicate — occurs as a term for a snake’s poison-fangs. Instead of <i>tpj.w rз</i>
+(unless one is to assume the [accidental] omission of <i>rз</i>!),
+the teeth of the <i>mḥn</i> here are, in abbreviated form, simply
+called <i>tpj.w</i>. — I find this explanation not entirely satisfactory,
+but am unable to suggest a better one. The crucial point remains: that
+<i>tpj.w</i>&#x202F;(?) seemingly cannot refer to anything but
+the teeth of the <i>mḥn</i>.
+
+<p><a class="note" id="note25.1" href="#ref25.1">25.1</a>)&nbsp;
+<span class="pagenum">p25</span>
+See above, <a class="seepage" href="#p24">p24</a>.
+
+<p><a class="note" id="note25.2" href="#ref25.2">25.2</a>)&nbsp;
+The number of players should not be seen as a difficulty.
+The “snake-game” might, as needed, be played by two (as here),
+four (cf. <a class="seepage" href="#p11">p11</a>), or six
+(cf. <a class="seepage" href="#p5">p5</a>) players.
+
+<p><a class="note" id="note26.1" href="#ref26.1">26.1</a>)&nbsp;
+<span class="pagenum">p26</span>
+I know of no passage in earlier Egyptian literature that refers to
+playing “for the stakes of” anything. In the well-known Tale of Setne
+(First Tale of Khamuas <a href="https://archive.org/details/storiesofhighpri00grifuoft/page/31">IV,28</a>),
+in which a game is played [between Neneferkaptah and Setne] for a magical book,
+the preposition <i>r</i> is used, rather than <i>m</i>
+(cf. Francis Llewellyn Griffith (1900), <i>Stories of the High Priests of Memphis</i>,
+<a href="https://archive.org/details/storiesofhighpri00grifuoft/page/117">p.&nbsp;117</a>,
+and Wilhelm Spiegelberg (1910), <i>Der Sagenkreis des Königs Petubastis</i>,
+glossary item&nbsp;340 (<a href="https://archive.org/details/dersagenkreisdes00spie/page/50">pp.&nbsp;50–51</a>);
+yet this does not wholly decide the question for the earlier period.
+There remains too the possibility that two different constructions
+were in use concurrently. We as yet know too little about these things
+to reach any conclusive verdict. The phrase “He promoted me <i>to the</i> headship”
+is in an inscription of the 18th&nbsp;Dynasty
+(<span class="sc">Urk.</span> IV, <a href="https://archive.org/details/urkundenderdyna02helcgoog/page/n198">pp.&nbsp;150–151</a>)
+almost in the same breath expressed in three different ways:
+first via the accusative
+(p.&nbsp;150 line&nbsp;13),
+then by <i>m</i>
+(p.&nbsp;150 line&nbsp;16),
+and then by <i>r</i>
+(p.&nbsp;151 line&nbsp;1)!
+
+<p>[Spiegelberg’s <a href="https://archive.org/details/dersagenkreisdes00spie/page/50">item 340</a>
+reads, in part: “Thus the passage in I&nbsp;Kh.&nbsp;IV,28,
+<i>mi ʾr=n pз gi n ḥbꜥ ʾr=f n pз sʾ</i>, should be translated as ‘Let us play the game
+as a pair!’&hairsp;”]
+
+<p><a class="note" id="note26.2" href="#ref26.2">26.2</a>)&nbsp;
+The extraction of snake-teeth, in whose poison arrowheads are to be dipped,
+seems to be the sense of
+<a href="https://books.google.com/books?id=bKlHAQAAMAAJ&pg=PA230">Pyr.&nbsp;443a</a>.
+
+<p><a class="note" id="note26.3" href="#ref26.3">26.3</a>)&nbsp;
+It is theoretically possible that Horus and Set played not against
+each other but together against the <i>mḥn</i> — yet this interpretation
+seems rather unlikely to me.
+
+<p><a class="note" id="note26.4" href="#ref26.4">26.4</a>)&nbsp;
+A hieroglyphic transcription appears in
+Georges Daressy, “Notes et Remarques”
+(<i>Recueil de travaux relatifs a la philologie et a l’archéologie</i> <b>16</b>),
+<a href="https://babel.hathitrust.org/cgi/pt?id=uc1.l0078425105&seq=143">p.&nbsp;129</a>.
+[“CXIX. Le Musée de Gizeh possède un papyrus opistographe
+de la XX<sup>e</sup> dynastie [...]”]
+I was also able to consult a transcript kindly provided by
+Prof.&nbsp;Spiegelberg. An almost identical text is found in
+the Turin museum; see Gustav Seyffarth (1833), <i>Beitraege zur Kenntnis der Literatur,
+Kunst, Mythologie, und Geschichte des alten Aegypten</i>
+part&nbsp;5, <a href="https://archive.org/details/beitraegezurkenn05seyf/page/n76/mode/1up">Tab.&nbsp;III</a>.
+[Referring to a papyrus discovered and reconstructed by Seyffarth,
+which Seyffarth named the “Turin Egyptian zodiac.” See Seyffarth
+<a href="https://archive.org/details/beitraegezurkenn03seyf/page/200">pp.&nbsp;200–203</a>,
+“Zodiacus Aegyptiacus in Museo Regio Taurinensi repertus.”]
+
+<p><a class="note" id="note27.1" href="#ref27.1">27.1</a>)&nbsp;
+<span class="pagenum">p27</span>
+<span class="sc">Ld.</span> III [<i>Dritter Textband: Theben</i>] (1900),
+<a href="https://archive.org/details/denkmalerausaegy03leps/page/294/mode/1up">p.&nbsp;294</a>
+(number&nbsp;108, the tomb of <i>ʾn-ḥr.t ḫꜥwj</i>).
+[Apparently <a href="https://en.wikipedia.org/wiki/TT359">TT359</a>,
+the tomb of Inherkhau. Lepsius
+<a href="https://archive.org/details/denkmalerausaegy03leps/page/292/mode/1up">seems</a>
+to label it “Grab des <hiero>
+&#x13079;&#x13430;&#x132A8;&#x13431;&#x1302D;
+&#x131EF;&#x13430;&#x133DC;&#x13431;&#x13437; &#x133CF;&#x13430;&#x133E6; &#x13438;
+&#x1341D;&#x13430;&#x132A8;&#x13431;&#x133CF;&#x13431;&#x13184;
+&#x133CE;&#x13430;&#x13216;&#x13430;&#x131EF;
+&#x1320D;&#x13430;&#x1309D;&#x13430;&#x133F2;&#x13431;&#x133EE;
+&#x133DC;
+&#x1303C;
+&#x13184;
+&#x132A4;
+</hiero>
+aus der Zeit Ramses’&nbsp;IV.” See the rightmost two columns in “α.”]
+
+<p><a class="note" id="note27.2" href="#ref27.2">27.2</a>)&nbsp;
+The “tent of the thirty” is apparently the “canopy” under which,
+in the New Kingdom, the deceased was often represented playing the
+game with the thirty square spaces.
+
+<p><a class="note" id="note27.3" href="#ref27.3">27.3</a>)&nbsp;
+<a href="https://babel.hathitrust.org/cgi/pt?id=uc1.l0078425105&seq=143">Lines 2–3</a>
+of the papyrus.
+
+<p><a class="note" id="note27.4" href="#ref27.4">27.4</a>)&nbsp;
+Thus in the hieroglyphic text; the papyrus has <hiero>
+&#x131A3;&#x13430;&#x1308B;
+&#x13000;
+&#x1308B;
+&#x13390;&#x13430;&#x133E4;
+</hiero>
+<i>ḫpr.j&nbsp;r XXXI</i> “I shall become&#x202F;(?) 31.”
+The meaning of this sentence eludes me.
+
+<p>[In fact Daressy’s transcription of the papyrus,
+<a href="https://babel.hathitrust.org/cgi/pt?id=uc1.l0078425105&seq=143">line&nbsp;2</a>,
+reads <nobr><hiero>
+&#x131A3;&#x13430;&#x1308B;
+&#x13000;
+&#x1308B;&#x13430;&#x13390;
+&#x133E4;
+</hiero>,</nobr> and Lepsius’ transcription of the wall-text reads
+<nobr><hiero>
+&#x131A3;&#x13430;&#x1308B;
+&#x13000;&#x13430;&#x1308B;
+&#x132B9;&#x13431;&#x1302D;
+&#x1341D;
+&#x13386;&#x13430;&#x1338F;
+&#x133E4;
+&#x1308B;&#x13430;&#x13390;
+&#x133E4;
+</hiero>.</nobr>
+Likely Ranke meant to quote Lepsius’ <nobr><hiero>&#x1341D;</hiero> <i>m</i></nobr>
+but accidentally wrote <nobr><hiero>&#x13153;</hiero> <i>m</i></nobr> instead.]
+
+<p><a class="note" id="note27.5" href="#ref27.5">27.5</a>)&nbsp;
+Thus in the hieroglyphic text; the form of the
+snake glyph in the hieratic text I cannot say.
+[Ranke’s hand-drawn <hiero>&#x1319A;</hiero>
+<a href="https://archive.org/details/dasaltgyptisch00rank/page/27/mode/1up">here</a>
+is again unusual in form — see
+<a class="seenote" href="#note24.2">24.2</a>. It does not particularly match
+Lepsius’ transcription of the wall-text’s snake glyph. Meanwhile
+<a href="https://babel.hathitrust.org/cgi/pt?id=uc1.l0078425105&seq=143">Daressy’s
+printed text</a> has an ordinary <hiero>&#x13D79;</hiero>.]
+
+<p><a class="note" id="note27.6" href="#ref27.6">27.6</a>)&nbsp;
+See Max Pieper (1909), “Das Brettspiel der alten Ägypter,”
+<a href="https://digital.ulb.hhu.de/ulbdsp/periodical/zoom/4277006">pp.&nbsp;6&nbsp;ff</a>.
+
+<p><a class="note" id="note27.7" href="#ref27.7">27.7</a>)&nbsp;
+[The phrase is on the 15th printed line of Daressy’s transcription:
+<nobr><hiero>
+&#x130BA;&#x13430;&#x133CF;
+&#x1308B;&#x13430;&#x133F2;
+&#x13319;&#x13431;&#x13319;
+&#x13001;
+&#x13216;&#x13430;&#x13171;
+&#x13000;
+&#x13396;&#x13430;&#x13216;
+&#x13D79;
+</hiero>.]</nobr>
+Regarding <i>mtr</i>
+<nobr>[<hiero>
+&#x130B8;&#x13430;&#x133CF;
+&#x1308B;
+</hiero>?]</nobr>
+with the accusative, cf. “Story of Sinuhe” <i>R</i>,
+line&nbsp;33.
+[The <i>R</i> source is the Ramesseum papyrus, Pap.&nbsp;Berl.&nbsp;10499.
+For a transcription see Alan Gardiner (1916), <i>Notes on the Story of Sinuhe</i>,
+<a href="https://archive.org/details/notes-on-the-story-of-sinuhe/page/127">p.&nbsp;127</a>.
+I’m not sure of the relevance.]
+[See also] <span class="sc">Urk.</span>
+<a href="https://archive.org/details/urkundenderdyna02helcgoog/page/n158/mode/1up">IV,132</a>,
+line&nbsp;14 [beginning <nobr><hiero>
+&#x130B8;&#x13430;&#x133CF;
+&#x13319;&#x13431;&#x13319;
+</hiero>&nbsp;.&nbsp;.&nbsp;.&nbsp;].</nobr>
+One expects here something like “he acknowledges me the victor.”
+
+<p><a class="note" id="note27.8" href="#ref27.8">27.8</a>)&nbsp;
+“The house of bread,” “the house of alms,” and “the good house” are all
+names of squares on the game-board. An exhaustive examination of these
+curious texts is rather urgently needed. — The charitable <i>Mḥn</i> brings
+to mind — by mere coincidence? — the god <i>Mḥn</i> who offers victuals in
+the temple at Edfu (see <a class="seepage" href="#p16">p16</a>).
+
+<p><a class="note" id="note28.1" href="#ref28.1">28.1</a>)&nbsp;
+<span class="pagenum">p28</span>
+That the <i>Mḥn</i> is killed by drowning is striking — a snake thrown
+into the water generally does not drown! This points rather clearly
+to the idea of a human-like deity, rather than of a snake. — Incidentally,
+the game-pieces that drown alongside the <i>Mḥn</i> also seem to be
+portrayed as living beings.
+
+<p><a class="note" id="note28.2" href="#ref28.2">28.2</a>)&nbsp;
+Exactly when this transition happened is impossible to tell,
+given the state of our knowledge today.
+
+<p><a class="note" id="note28.3" href="#ref28.3">28.3</a>)&nbsp;
+According to <a href="https://en.wikipedia.org/wiki/Robert_Hay_(Egyptologist)">Robert
+Hay</a>’s transcriptions, held in the British Library as
+<a href="https://searcharchives.bl.uk/catalog/040-002021405">Add MS 29844 A</a>.
+
+<p><a class="note" id="note28.4" href="#ref28.4">28.4</a>)&nbsp;
+Here, in contrast, the <i>mḥn</i>-snake appears not as an enemy but
+rather as patron-god of the board-game’s owner!
+
+</div><!-- footnotes -->
+
+<a id="references"></a>
+<hr width="20%" style="margin-top: 5em;">
+<center>
+<h2>[Standard references]</h2>
+</center>
+<div class="footnotes">
+
+<p><span class="sc">Champollion</span> refers to Jean-François Champollion,
+<i>Monuments de l’Égypte et de la Nubie: Notices descriptives conformes aux
+manuscrits autographes rédigés sur les lieux par Champollion le Jeune</i>,
+volume&nbsp;I (Paris,&nbsp;1849). The relevant passage begins on
+<a href="https://babel.hathitrust.org/cgi/pt?id=chi.19979927&seq=571">p.&nbsp;555</a>.
+
+<p><span class="sc">Davies–Gardiner</span> refers to
+Nina Davies and Alan Gardiner,
+<a href="https://archive.org/details/tombofamenemhtno00davi"><i>The Tomb of Amenemhêt</i></a>
+(London,&nbsp;1915).
+
+<p><span class="sc">Edfu</span> refers to
+Émile Chassinet, <a href="https://archive.org/details/MMAF10-11-combined"><i>Le temple
+d’Edfou</i></a>, publié <i>in extenso</i> par le Marquis de Rochemonteix.
+Volume 1 was published as
+<i>Mémoires publiés par les membres de la Mission Archéologique Française au Caire</i>
+(<i>MMAF</i>) number&nbsp;10 (Paris,&nbsp;1892).
+Volume 2 was published in three fascicles (1897, 1918, 1920), all labeled as
+<i>MMAF</i> number&nbsp;11.
+
+<p><span class="sc">Greenfield</span> refers to
+E.&nbsp;A. Wallis Budge,
+<a href="https://archive.org/details/greenfieldpapyru00ness"><i>The Greenfield
+Papyrus in the British Museum</i></a>
+(London,&nbsp;1912).
+
+<p><span class="sc">Ld.</span> refers to
+Karl Richard Lepsius,
+<a href="https://en.wikipedia.org/wiki/Denkm%C3%A4ler_aus_%C3%84gypten_und_%C3%84thiopien"><i>Denkmäler
+aus Aegypten und Aethiopien</i></a>, whose plates (<i>Tafelwerken</i>)
+were published in six parts (<i>Abtheilungen</i>)
+spanning twelve volumes. For example
+“<span class="sc">Ld.</span>&nbsp;II” refers to Abtheilung&nbsp;II,
+which was actually published in volumes
+<a href="https://archive.org/details/denkmaler-aus-aegypten-und-aethiopien/denkmaeler-3/">3</a>
+and&nbsp;<a href="https://archive.org/details/denkmaler-aus-aegypten-und-aethiopien/denkmaeler-4/">4</a>.
+There were additionally
+<a href="https://edoc3.bibliothek.uni-halle.de/lepsius/textb.html">five volumes</a>
+of hand-lettered notes (<i>Textbände</i>).
+
+<p><span class="sc">Mar.&nbsp;Dend.</span> refers to
+Auguste Mariette-Bey,
+<a href="https://archive.org/details/auguste_mariette-bey_denderah_sml"><i>Dendérah:
+Description Générale du grand temple de cette ville</i></a>,
+published in six volumes (Paris 1870, 1870, 1871, 1873, 1874, 1875).
+
+<p><span class="sc">Pap. Berl.</span> refers to
+Georg Möller (ed.),
+<i>Hieratische Papyrus aus den Königlichen Museen zu Berlin,
+herausgegeben von der Generalverwaltung</i> (Leipzig,&nbsp;1901/1905),
+published under the auspices of the museum itself,
+in two volumes of four fascicles each. Unfortunately I have not found any
+online copy of this work.
+Volume&nbsp;1 (“Rituale für den Kultus des Amon und für den Kultus der Mut,”
+folio, 4&nbsp;pages and 67&nbsp;plates, Leipzig,&nbsp;1896–1901)
+was reviewed by A.&nbsp;Moret in <i>Sphinx</i> vol.&nbsp;6 (1902),
+<a href="https://babel.hathitrust.org/cgi/pt?id=nyp.33433100528466&seq=719">pp.&nbsp;211–213</a>.
+To judge from Moret’s review, this volume comprises papyri 3055, 3014, and&nbsp;3053.
+Volume&nbsp;2 (“Hymnen an verschiedene Götter; Zusatz-Kapitel zum Totenbuch,”
+folio, 2&nbsp;pages and 53&nbsp;plates, Leipzig,&nbsp;1905)
+was reviewed by A.&nbsp;Wiedemann
+in <i>Orientalistische Litteratur-Zeitung</i>&nbsp;9 (September&nbsp;1905),
+<a href="https://archive.org/details/orientalistische-literaturzeitung-8i/page/n215">pp.&nbsp;398–400</a>.
+Plates 1–47 comprise papyri 3048, 3049, 3050, and&nbsp;3056; plates 48–53
+comprise papyrus 3031. Ranke quotes exclusively from papyri 3049, 3050, and&nbsp;3056.
+
+<p><span class="sc">Sethosgrab</span> refers to Eugène Lefébure,
+<a href="https://digi.ub.uni-heidelberg.de/diglit/lefebure1886bd1/"><i>Les
+hypogées royaux de Thèbes (Band 1): Le tombeau de Séti Ier</i></a>,
+published in four parts in the
+<i>Mémoires publiés par les membres de la Mission Archéologique Française au Caire</i>
+(<i>MMAF</i>) numbers 2–4 (Paris,&nbsp;1886).
+
+<p><span class="sc">Totb.</span> refers to Édouard Naville,
+<i>Das Aegyptische Todtenbuch der XVIII. bis XX. Dynastie</i>,
+<a href="https://archive.org/details/das-aegyptische-todtenbuch-der-xviii-bis">volume 1</a>
+(Berlin,&nbsp;1886).
+Ranke quotes exclusively from reproductions of the papyrus
+<a href="https://archive.org/details/dasaegyptischeto00naviuoft/page/48">Naville calls</a>
+“Aa,” the Papyrus of Nebseni, now British Museum EA9900
+(fragment <a href="https://www.britishmuseum.org/collection/object/Y_EA9900-1">1</a>,
+<a href="https://www.britishmuseum.org/collection/object/Y_EA9900-2">2</a>, etc).
+This should not be confused with the Turin Papyrus transcribed by
+Karl Richard Lepsius in
+<a href="https://archive.org/details/10801356bsb"><i>Das Todtenbuch der Ägypter
+nach dem Hieroglyphischen Papyrus in Turin</i></a> (Leipzig,&nbsp;1842), from which
+Ranke quotes just once above.
+
+<p><span class="sc">Urk.</span> refers to Kurt Sethe,
+<i>Urkunden des ägyptischen Altertums</i>, published from 1903 onwards
+in four sections of many fascicles each, some of which underwent multiple revisions.
+Michael Tilgner of the Egyptologists’ Electronic Forum has
+compiled <a href="https://egyptologyforum.org/EEFUrk.html">a useful index</a>
+of online copies of the various parts of this work, since no single site seems
+to have all of it in one place.
+
+<p><span class="sc">Wb.</span> refers to Adolf Erman and Hermann Grapow,
+<a href="https://archive.org/details/timlkane_yahoo_WbW"><i>Wörterbuch der
+aegyptischen Sprache</i></a>, commonly known as the
+<a href="https://en.wikipedia.org/wiki/W%C3%B6rterbuch_der_%C3%A4gyptischen_Sprache"><i>Berlin Dictionary</i></a>.
+The project had begun in 1897, but the first volume was published only in 1926.
+Hence Ranke usually thanks Grapow whenever he cites material from the
+(yet-unpublished) <i>Wörterbuch</i>.
+Ultimately it was published in seven volumes (Berlin&nbsp;1926, 1928, 1929, 1930,
+1931, 1950,&nbsp;1961).
+
+</div><!-- footnotes -->
+</div><!-- spacious -->
+</body>
+</html>
+
+
+

@@ -1,0 +1,2069 @@
+<html>
+<head>
+<title>Hermann Ranke • Das altägyptische Schlangenspiel</title>
+
+<link rel="stylesheet" type="text/css" href="hierojax.css" />
+<script type="text/javascript" src="hierojax.js"></script>
+<script type="text/javascript">
+  window.addEventListener("DOMContentLoaded", () => { hierojax.processFragments(); });
+</script>
+
+<!-- TODO:
+  "ỉ" should really be &#xA7BD; LATIN SMALL LETTER GLOTTAL I, but it isn't in any of my fonts
+  "з" should really be "ꜣ", but it looks ugly in my font
+-->
+
+<style>
+div.spacious {
+  width: 65vw;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 10em;
+  color: #000066 ! important;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  line-height: 1.5;
+}
+sup {
+  line-height: 0; // Prevent <sup> from bumping its line downward
+}
+blockquote {
+  font-size: 200%;
+}
+figure.left {
+  float: left;
+  margin: 0 1.5em 1em -5vw;
+}
+figure.right {
+  float: right;
+  margin: 0 -5vw 1em 1.5em;
+}
+figure {
+  width: 40%;
+  max-width: 400px;
+  text-align: center;
+}
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+figure figcaption {
+  font-size: 0.9em;
+  margin-top: 0.4em;
+}
+p {
+  display: block;
+  margin-block-start: 0.5em;
+  margin-block-end: 0.5em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  text-indent: 3em;
+}
+p.blank {
+  margin-block-start: 1.5em;
+}
+.pagenum {
+  position: absolute;
+  top: auto;
+  right: +1.5em;
+  width: 70px;
+  text-align: right;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-style: normal;
+  font-weight: normal;
+  text-transform: none;
+  font-variant: normal;
+  letter-spacing: normal;
+  font-size: small;
+  color: #ff3300 ! important;
+}
+a {
+  color: inherit;
+  text-decoration:underline;
+  text-decoration-style: dotted;
+}
+a.ref {
+  text-decoration: none;
+  font-family: Verdana, sans-serif;
+  font-style: normal;
+  font-size: 58%;
+  font-weight: bold;
+  font-variant: normal;
+  padding: .2em;
+  text-transform: none;
+  color: #0000ff ! important;
+  vertical-align: super;
+}
+a.note {
+  text-decoration: none;
+  font-family: Verdana, sans-serif;
+  font-style: normal;
+  font-size: 58%;
+  font-weight: bold;
+  text-transform: none;
+  color: #0000ff ! important;
+  vertical-align: super;
+}
+span.sc {
+  font-variant-caps: small-caps;
+}
+span.unclear {
+  background-color: #eeeeff;
+}
+span.sic {
+  background-color: #ffeeee;
+}
+.long {
+  display: inline-block;
+  text-indent: 0px;
+  font-size: 250%;
+  transform: scaleY(0.4);
+  transform-origin: 0 0;
+  margin-bottom: -60%;
+  vertical-align: top;
+}
+em {
+  font-style: inherit;
+  letter-spacing: 0.10em;
+}
+nobr {
+  white-space: nowrap;
+}
+p hiero svg {
+  transform: translate(0,0.2em); // HieroJax positions them too high for some reason
+}
+p img.hiero {
+  transform: translate(0,0.1em);
+}
+</style>
+
+</head>
+<body>
+<div class="spacious">
+
+<center>This is Hermann Ranke’s original text, <a href="https://archive.org/details/dasaltgyptisch00rank">as published</a>
+by Carl Winters Universitätsbuchhandlung, Heidelberg 1920.<br>
+<a href="./en.html">Click here for an English translation.</a>
+<p>Hieroglyphs in the running text were originally drawn by hand;
+in this transcription they are rendered using Unicode and
+<a href="https://nederhof.github.io/hierojax/">HieroJax</a>,
+which is a lossy process.
+In particular, Ranke’s “upside-down-keyhole”-shaped Mehen-board hieroglyph
+is not encoded in Unicode except in the <nobr>form <hiero>&#x143D8;</hiero>;</nobr>
+therefore it is represented here by an <nobr>image
+<img height=16 alt="[mehen board]" src="./glyph-mehen.png"></img></nobr>
+when alone, and sometimes by <nobr>U+133CC (W24, <hiero>&#x133CC;</hiero>)</nobr>
+when in combination with other glyphs.
+Some other glyphs are likely mistranscribed or misinterpreted, too.
+I am not an Egyptologist.
+Consult Ranke’s original text for his original drawings.
+<p>Also note that throughout this page, I deliberately
+encoded glottal I (<i>&#xA7BD;</i>) as <i>ỉ</i>
+and double-alef (<i>ꜣ</i>) as <i>з</i>,
+simply because in this font the latter glyphs look better.
+</center>
+<br><br><hr><br>
+
+<center>
+<h2>Das altägyptische Schlangenspiel.</h2><br>
+Von<br>
+H. RANKE<br>
+<small>in Heidelberg</small>
+<hr width=10%"/><br>
+Eingegangen am 12. April 1920
+</center>
+
+<hr width="20%"/><br>
+
+<center>
+<h3>Vorbemerkung.</h3>
+</center>
+
+<p>Die folgende Untersuchung, deren Hauptergebnisse schon im
+Sommer 1914 vorlagen, ist aus meinen Vorarbeiten für die Neuausgabe
+von <span class="sc">Ermans</span> „Ägypten“ herausgewachsen. — Um allzu
+große Ausgaben zu vermeiden, habe ich hieroglyphischen Text,
+wo es irgend angängig schien, durch Umschreibungen mit lateinischen
+Buchstaben ersetzt. Nur wo die Schriftzeichen unentbehrlich
+waren, sind sie von mir gezeichnet und dann mechanisch
+verkleinert und in den Text eingefügt worden. — Die Zeichnung
+von Abb.&nbsp;5 weist eine Berichtigung der Publikation auf, die ich
+einer freundlichen Mitteilung von Griffith verdanke. Im übrigen
+bin ich für die Photographie des Berliner Schlangenspielbrettes
+(Abb.&nbsp;4) H.&nbsp;Schäfer, für die Durchsicht meines Manuskripts und
+mehrere anregende Bemerkungen K.&nbsp;Sethe, für ein Mitlesen
+der Korrektur endlich Frau H.&nbsp;v.&nbsp;Halle und W.&nbsp;Spiegelberg
+zu herzlichem Dank verpflichtet.
+
+<p><em>H. Ranke</em>.
+
+<hr width="20%"/><br>
+
+<center>
+<h3>I.</h3>
+</center>
+<a id="p3"><span class="pagenum">p3</span></a>
+
+<p>Eine von <span class="sc">Quibell</span> veröffentlichte Wandmalerei der 3.&nbsp;Dynastie
+im Grabe des <i>Ḥsj-Rꜥ</i> bei Saqqâra<a class="ref" id="ref3.1" href="#note3.1">1</a>
+enthält die Darstellung dreier
+bei den Ägyptern der ältesten Zeit beliebter Spiele — jeweils ein
+Spielbrett und ein Kästchen mit den zum Spiel gehörigen „Steinen“.
+
+<p>Von diesen drei Spielen ist uns nur eines genauer bekannt,
+das einzige von ihnen, welches das alte Reich überdauert hat.
+Es ist das Brettspiel mit den quadratischen Feldern, das „ägyptische
+Brettspiel“<a class="ref" id="ref3.2" href="#note3.2">2</a>
+par excellence, dessen Bild <hiero>&#x133E0;</hiero> ja eines der
+gebräuchlichsten Zeichen der Hieroglyphenschrift geworden
+ist<a class="ref" id="ref3.3" href="#note3.3">3</a>.
+
+<p>Von den beiden anderen Spielen ist das eine
+<span title="meines Wissens">m.&nbsp;W.</span> sonst bisher
+nur einmal belegt, und zwar Petrie, Medum pl.&nbsp;XIII (oben links),
+wo es unter den Beigaben für den Toten auftritt und sein Bild
+als Schriftzeichen hinter
+<hiero>&#x133E0;</hiero><img height=16 alt="[shaded elongated cup]" src="./glyph-cup.png"></img>
+— anscheinend dem Namen des
+Spieles — steht. Aus der Abbildung bei <span class="sc">Quibell</span> wissen wir nur,
+daß es mit schwarzen und weißen Stäbchen oder Steinen auf
+einem in zahlreiche Querfelder geteilten langen und schmalen
+Brette<a class="ref" id="ref3.4" href="#note3.4">4</a> gespielt wurde.
+
+<figure class="left">
+<img src="fig1.png">
+<figcaption>Abb.&nbsp;1. Schlangenspielbrett, nach einer Wand-Malerei
+der 3.&nbsp;Dynastie. (<span class="sc">Quibell</span>, Saqqâra V,
+Tafel XI und&nbsp;XVI.)</figcaption>
+</figure>
+
+<p>Über das dritte Spiel dagegen sind wir etwas besser unterrichtet.
+Das Bild bei <span class="sc">Quibell</span> zeigt ein Brett in Gestalt einer
+kreisrunden Scheibe mit trapezförmigem griff artigen
+Ansatz<a class="ref" id="ref3.5" href="#note3.5">5</a>
+(Abb.&nbsp;1). Die
+<a id="p4"><span class="pagenum">p4</span></a>
+Scheibe selbst trägt eine Innenzeichnung, die eine in linksläufigen
+Spiralwindungen siebenfach zusammengeringelte schwarz und gelb
+gefleckte Schlange<a class="ref" id="ref4.1" href="#note4.1">1</a> darstellt;
+neben dem Kopf der Schlange ist in der Mitte der Scheibe ein kleiner Kreis
+freigelassen<a class="ref" id="ref4.2" href="#note4.2">2</a>. Die Scheibe
+ist durch zwei einander rechtwinklig schneidende rote Linien in
+4&nbsp;Sektoren geteilt. Die Windungen des Schlangenkörpers werden
+durch ziemlich eng stehende rote Linien gekreuzt, die sämtlich
+radial dem Mittelpunkte der Scheibe zustreben. — Der zu
+diesem Spielbrett gehörende Ebenholzkästen (Abb.&nbsp;2) enthält
+Figürchen von drei liegenden Löwen und ebensoviel liegenden
+Hunden<a class="ref" id="ref4.3" href="#note4.3">3</a>, anscheinend
+<a id="p5"><span class="pagenum">p5</span></a>
+aus Elfenbein, sowie sechsmal sechs verschiedenfarbigen
+Kugeln<a class="ref" id="ref5.1" href="#note5.1">1</a>.
+Man möchte daraus schließen, daß bis zu sechs Personen sich
+gleichzeitig an dem Spiel beteiligen konnten.
+
+<figure class="right">
+<img src="fig2.png">
+<figcaption>Abb.&nbsp;2. Kasten mit Figuren zum
+Schlangenspiel, Nach einer Wandmalerei
+der 3.&nbsp;Dynastie. (<span class="sc">Quibell</span>, Saqqâra V,
+Tafel XI und&nbsp;XVI.)</figcaption>
+</figure>
+
+<p>Daß man mit solchen Tierfiguren und Kugeln wirklich auf dem
+Schlangenbrette gespielt hat, zeigt eine Reliefdarstellung der 5.&nbsp;Dynastie
+(Abb.&nbsp;3) im Grabe eines <i>Špśś-Rꜥ</i>, ebenfalls bei Saqqâra (LD&nbsp;II,
+61<sup>a</sup>). Hier sitzen zwei Männer einander gegenüber zu beiden Seiten
+eines Brettes, das ganz der Malerei im Grabe des <i>Ḥsj-Rꜥ</i> entsprechend
+gezeichnet ist, und sind eben im Begriff, Tierfiguren auf die Schlange
+zu setzen<a class="ref" id="ref5.2" href="#note5.2">2</a>, in deren
+Windungen schon mehrere Kugeln liegen. Zwei andere Männer, mit eigentümlicher
+Arm- und Handhaltung, sitzen scheinbar untätig<a class="ref" id="ref5.3" href="#note5.3">3</a>
+neben den Spielern. Wie das Spiel vor sich ging<a class="ref" id="ref5.4" href="#note5.4">4</a>,
+was sein Ziel
+<a id="p6"><span class="pagenum">p6</span></a>
+und welches der ihm zugrunde liegende Gedanke
+war<a class="ref" id="ref6.1" href="#note6.1">1</a>,
+darüber erfahren wir nichts.
+
+<p>Diese beiden Darstellungen des Schlangenspiels aus Saqqâra
+werden nun durch einige Originalbretter — bezw. Nachbildungen
+solcher Bretter in dauerhafterem Material<a class="ref" id="ref6.2" href="#note6.2">2</a>
+— ergänzt, die wohl alle aus Gräbern der Frühzeit stammen. Von solchen Originalbrettern
+sind meines Wissens bisher nur vier
+vollständige<a class="ref" id="ref6.3" href="#note6.3">3</a> veröffentlicht
+bezw. erwähnt worden:
+
+<figure class="right">
+<img src="fig3.png">
+<figcaption>Abb.&nbsp;3. Darstellung des Schlangenspiels,
+nach einem Grabrelief der 5.&nbsp;Dynastie
+(LD&nbsp;II,&nbsp;61<sup>a</sup>).</figcaption>
+</figure>
+
+<a id="p7"><span class="pagenum">p7</span></a>
+<ul>
+  <li>A Berlin 13868; Ausführliches Verzeichnis S.&nbsp;40. — Weißer Kalkstein,
+      größter Durchm. 30&nbsp;cm. Herkunft unbekannt (Abb.&nbsp;4).</li>
+  <li>B Oxford, Ashmolean Museum; <span class="sc">Petrie</span> and
+      <span class="sc">Quibell</span>, Naqâda and Ballâs pl.&nbsp;43. —
+      Weißer Kalkstein, Durchm. ca&nbsp;10&nbsp;cm. Aus
+      Ballâs<a class="ref" id="ref7.1" href="#note7.1">1</a> (Abb.&nbsp;5).</li>
+  <li>C London, University College; <span class="sc">Petrie</span>, Amulets pl.&nbsp;47.
+      — Kalkstein. Durchm. ca&nbsp;33,3&nbsp;cm. Herkunft:
+      „prähistorisch“<a class="ref" id="ref7.2" href="#note7.2">2</a> (Abb.&nbsp;6).</li>
+  <li>D Kairo, Ägypt. Museum; <span class="sc">Petrie</span> und
+      <span class="sc">Quibell</span>, ebenda p.&nbsp;42. — Grüne Fayence,
+      Maße nicht angegeben (aber größer als B). Herkunft&nbsp;?</li>
+</ul>
+
+<p>Die Spielbretter A, B und C<a class="ref" id="ref7.3" href="#note7.3">3</a>
+haben mit den beiden Darstellungen
+aus Saqqâra gemeinsam die Form einer kreisrunden Scheibe
+mit der Innenzeichnung einer in mehreren — teils rechts- teils
+linksläufigen — Spiralwindungen zusammengeringelten Schlange,
+deren Kopf das innere, deren Schwanzspitze das äußere Ende der
+Spirale bildet. Sie alle zeigen auch den Leib der Schlange durch
+vertiefte, dem Mittelpunkt des Brettes zustrebende Querstreifen
+in zahlreiche Felder geteilt — es hat den Anschein als solle die
+Schlange zerstückelt dargestellt werden<a class="ref" id="ref7.4" href="#note7.4">4</a>.
+Während aber bei B neben der Schwanzspitze der Schlange ein viereckiger Zapfen aus
+der Kreisfläche herausspringt, der eine Durchbohrung aufweist,
+zeigt A links, C rechts von der Schwanzspitze einen nicht genauer
+definierbaren aber sorgsam ausgearbeiteten Tierkopf, in dem, bezw.
+hinter dem sich ebenfalls eine Durchbohrung
+befindet<a class="ref" id="ref7.5" href="#note7.5">5</a>. Es fehlt
+<a id="p8"><span class="pagenum">p8</span></a>
+also offenbar bei allen dreien ein aus anderem Material — etwa
+aus Holz oder aus Elfenbein — gearbeitetes Ansatzstück, das dem
+„griffartigen Ansatz“ im Relief des <i>Ḥsj-Rꜥ</i>-Grabes entsprochen
+haben wird<a class="ref" id="ref8.1" href="#note8.1">1</a>.
+
+<figure class="right">
+<img src="fig4.png">
+<figcaption>Abb.&nbsp;4. Schlangenspielbrett aus Kalkstein,
+aus einem Grabe der Frühzeit (Berlin Inv.&nbsp;13868).</figcaption>
+</figure>
+
+<p>Dieser Griff findet sich nun nicht nur in der Darstellung bei
+LD&nbsp;II, 61<sup>a</sup><a class="ref" id="ref8.2" href="#note8.2">2</a>,
+sondern auch überall da, wo das Schlangenspielbrett
+als Hieroglyphe erscheint. Zunächst bei <span class="sc">Petrie</span>,
+Medum pl.&nbsp;XIII, in der Aufzählung der Grabbeigaben für den
+Verstorbenen, als Wortzeichen, dem die phonetische Lesung
+<hiero>&#x13153;&#x13440;&#x13431;&#x1339B;&#x13430;&#x13216;</hiero>
+vorausgesetzt ist. Ferner in der Beischrift zu der Spielszene
+LD&nbsp;II, 61<sup>a</sup>:
+<hiero>&#x1339B;&#x130A3;&#x130C0;&#x13153;
+&#x1339B;</hiero><img height=16 alt="[mehen board]" src="./glyph-mehen.png"></img>
+(so zweimal), in der das
+letzte Zeichen nicht das Gefäß <i>nw</i><a class="ref" id="ref8.3" href="#note8.3">3</a>
+sondern eben unser Spielbrett darstellt. Endlich möchte ich unser
+Zeichen auch an zwei noch ziemlich dunklen
+Stellen der Pyramidentexte<a class="ref" id="ref8.4" href="#note8.4">4</a>
+wiederfinden.
+
+<p>Die erste von diesen (Sethe, Pyr.&nbsp;541) lautet:
+<blockquote>
+<hiero>&#x13379;</hiero><sup>T.</sup><hiero>&#x1337A;</hiero>
+<hiero>
+&#x132AA;
+&#x13171;
+&#x13348;&#x13430;&#x133CC;
+&#x13171;
+&#x13250;&#x13430;&#x1308B;
+&#x13153;
+&#x13153;
+&#x1339B;
+&#x13216;
+</hiero><img height=36 alt="[mehen board]" src="./glyph-mehen.png"></img><br>
+<hiero>&#x13379;</hiero><sup>M.</sup><hiero>&#x1337A;</hiero>
+<hiero>
+&#x132AA;
+&#x13171;
+&#x13348;&#x13430;&#x133CC;
+&#x13171;
+&#x13250;&#x13430;&#x1308B;
+&#x13153;
+&#x1339B;
+&#x13216;
+</hiero><img height=36 alt="[mehen board]" src="./glyph-mehen.png"></img><br>
+<hiero>&#x13379;</hiero><sup>N.</sup><hiero>&#x1337A;</hiero>
+<hiero>
+&#x13349;&#x13430;&#x133CC;
+&#x13171;
+&#x13250;&#x13430;&#x1308B;
+&#x13153;
+&#x1339B;
+&#x13216;
+</hiero><img height=36 alt="[mehen board]" src="./glyph-mehen.png"></img>
+</blockquote>
+Die zweite (Sethe, Pyr.&nbsp;1866) lautet:
+<blockquote>
+<hiero>
+&#x13290;
+&#x13216;&#x13430;&#x133A1;
+&#x131CB;
+&#x130C0;
+&#x1339B;
+&#x13111;&#x13430;&#x13111;&#x13430;&#x13111;
+&#x133A1;
+&#x131CB;
+&#x132AA;
+&#x13171;
+&#x1339B;
+&#x13309;
+&#x13171;
+&#x13153;
+&#x1339B;&#x13431;&#x131B0;&#x13430;&#x13216;
+</hiero><img height=36 alt="[mehen board]" src="./glyph-mehen.png"></img><hiero>
+&#x130AA;&#xFE02;
+&#x13171;
+</hiero>
+</blockquote>
+<a id="p9"><span class="pagenum">p9</span></a>
+Diese Pyramidenstellen — was immer ihr Sinn sein
+mag<a class="ref" id="ref9.1" href="#note9.1">1</a> — sind für
+unsere Untersuchung deswegen wichtig, weil sie für ein Zeichen
+<img height=16 alt="[mehen board]" src="./glyph-mehen.png"></img>
+die unzweifelhafte Lesung <i>mḥn</i> geben. Daß aber dieses Zeichen
+kein anderes als das unseres Schlangenspielbrettes ist, ergibt sich
+aus einer erneuten Betrachtung der bisher absichtlich vernachlässigten
+Beischriften in Medum XIII und im Relief des <i>Špśś-Rꜥ</i>. In
+Medum wird
+<hiero>&#x13153;&#x13440;&#x13431;&#x1339B;&#x13430;&#x13216;</hiero>
+danach mit Sicherheit <i>mḥn</i>
+zu lesen<a class="ref" id="ref9.2" href="#note9.2">2</a>, und auch die
+Beischrift zu LD&nbsp;II, 61<sup>a</sup> wird
+<nobr>in * <hiero>&#x1339B;&#x1309D;&#x130C0;&#x13153;&#x1339B;
+&#x13216;&#x13430;&#x133CC;</hiero></nobr>
+zu berichtigen und <i>ḥꜥb mḥn</i>,
+<span title="das heißt">d.&nbsp;h.</span> „<i>mḥn</i>
+spielen“<a class="ref" id="ref9.3" href="#note9.3">3</a> zu lesen sein.
+Damit aber wäre <i>mḥn</i>
+als Name des Schlangenspiels bezw. des Schlangenspielbrettes
+nachgewiesen.
+
+<p>Eine Bestätigung für diese Konjektur findet sich in dem
+Grabe des <i>ʾJb</i>, der zur Zeit Psammetichs des Ersten Fürst von
+Theben war. Dieser <i>ʾJb</i> ist auf der Südwand der zweiten Kammer
+seines Grabes zweimal dargestellt, wie er zunächst allerlei Tänzen,
+Musik und anderen Belustigungen seiner Untergebenen, und dann
+den Arbeiten seiner Handwerker zuschaut. Die „Vergnügungen“
+sowohl wie die Arbeiten der Handwerker sind in je fünf Reihen
+übereinander dargestellt. Die Gesamtüberschrift zu der ersten
+Darstellung<a class="ref" id="ref9.4" href="#note9.4">4</a> beginnt:
+„Der Fürst <i>ʾJb</i> betrachtet die schönen
+Dinge, an denen man sich erfreut, er erholt sich zur guten Stunde,
+er betrachtet das Singen und Tanzen, mit<a class="ref" id="ref9.5" href="#note9.5">5</a>
+Myrrhen und allen schönen Dingen gesalbt“ — und dann heißt es weiter:
+<hiero>
+&#x1339B;
+&#x1309D
+&#x130C0
+&#x13153;
+&#x1339B;
+&#x13216;&#x13430;&#x133CC;
+&#x13153;
+&#x13283;&#x13430;&#x13200;
+&#x13216;&#x13430;&#x133CF;&#x13430;&#x133E0;
+&#x13153;
+&#x1316E;&#x1316E;&#x1316E;
+</hiero><a class="ref" id="ref9.6" href="#note9.6">6</a>.
+Die fünfte Reihe, in der Leute bei verschiedenen
+<a id="p10"><span class="pagenum">p10</span></a>
+Spielen dargestellt sind, trägt noch die besondere Überschrift:
+<hiero>
+&#x132F4;
+&#x1340D
+&#x13153
+&#x1340D;&#x13430;&#x13123;
+&#x13153;
+&#x1339B;
+&#x1309D;
+&#x130C0;
+&#x13153;
+&#x1339B;
+&#x13216;&#x13430;&#x133CC;
+&#x13153;
+&#x13283;&#x13430;&#x13200;&#x13430;&#x13216;
+&#x133CF;&#x13430;&#x133E0;
+&#x13153;
+&#x1316E;&#x1316E;&#x1316E;
+</hiero><a class="ref" id="ref10.1" href="#note10.1">1</a>.
+Es leuchtet ein, daß
+das hier zweimal auftretende <i>ḥꜥb mḥn</i> von dem *<i>ḥꜥb mḥn</i>
+des <i>Špśś-Rꜥ</i>-Grabes nicht getrennt werden kann.
+
+<figure class="left">
+<img src="fig5.png">
+<figcaption>Abb.&nbsp;5. Schlangenspielbrett aus Kalkstein,
+aus einem Grabe der Frühzeit bei Ballâs
+(Oxford, Ashmolean Museum).</figcaption>
+</figure>
+
+<p>Aber die Darstellungen bestätigen es auch direkt. Während
+nämlich <span class="sc">Brugsch</span> und <span class="sc">Scheil</span>
+in der Beschreibung der von dieser
+Beischrift begleiteten Bilder (die sie nicht wiedergeben) versagen,
+finden sich bei <span class="sc">Champollion</span> wenigstens einigermaßen ausreichende
+Angaben darüber. Nach ihm enthält die fünfte Reihe der „Vergnügungen“
+drei Gruppen von Spielern. Die dritte, nur zum Teil erhaltene, zeigt
+2&nbsp;Männer am Spielbrett mit den quadratischen Feldern, die mittlere 2&nbsp;Paare von einander
+gegenübersitzenden Leuten, die jeweils die eine Hand offen, die
+andere zur Faust geballt halten; die erste aber zeigt je ein
+Paar<a class="ref" id="ref10.2" href="#note10.2">2</a> einander
+gegenübersitzender Männer<a class="ref" id="ref10.3" href="#note10.3">3</a> rechts
+und links von einem groß <nobr>gezeichneten
+<img height=16 alt="[mehen board]" src="./glyph-mehen.png"></img>.</nobr>
+Daß dies das Bild unseres <i>mḥn</i>-Spielbrettes ist,
+und daß auf diese erste Spielergruppe das <i>ḥꜥb mḥn</i> der beiden
+Beischriften sich bezieht, daß dieses also auch als „<i>mḥn</i> spielen“
+<a id="p11"><span class="pagenum">p11</span></a>
+zu verstehen ist<a class="ref" id="ref11.1" href="#note11.1">1</a>,
+ist nach dem bisher Ausgeführten unzweifelhaft.
+Die Zahl der am Spiel Beteiligten — im ganzen&nbsp;4 — stimmt ja
+auch mit der Darstellung bei LD&nbsp;II,
+61<sup>a</sup><a class="ref" id="ref11.2" href="#note11.2">2</a> überein.
+
+<figure class="right">
+<img src="fig6.png">
+<figcaption>Abb.&nbsp;6. Schlangenspielbrett aus Kalkstein, aus
+einem Grabe der Frühzeit (London, University
+College).</figcaption>
+</figure>
+
+<p>Zwei Bedenken aber dürfen doch nicht unterdrückt werden.
+Das erste bezieht sich darauf, daß die vier Spieler im Grabe des
+<i>ʾJb</i> sich um das <i>mḥn</i>-Brett gar nicht zu kümmern scheinen,
+jedenfalls aber nicht irgendwelche Figuren oder Kugeln auf dieses Brett
+setzend dargestellt sind. Diese Tatsache kann sich jedoch dadurch
+erklären, daß hier eine andere Phase des <i>mḥn</i>-Spieles dargestellt war
+als im Relief des <i>Špśś-Rꜥ</i>. Während das Spiel dort schon im
+Gange ist, sieht es hier so aus als solle es erst beginnen. Bei jedem
+<a id="p12"><span class="pagenum">p12</span></a>
+Paare<a class="ref" id="ref12.1" href="#note12.1">1</a>
+scheint der eine Partner in den aufeinandergelegten Händen
+etwas zu verbergen, während der andere die eine Hand offen ausstreckt,
+die andere zur Faust geschlossen hält, ähnlich wie die
+Leute der mittleren Gruppe. Ich möchte vermuten, daß die Spieler
+ihre Tierfiguren oder ihre Kugeln in den Händen halten, und
+daß — etwa durch Raten, wieviel Stück der Gegner in der Hand 
+hat<a class="ref" id="ref12.2" href="#note12.2">2</a>, — „ausgeknobelt“
+werden soll, welches Paar das Spiel beginnt.
+Leider sind mir die Beischriften neben den beiden
+<a id="p13"><span class="pagenum">p13</span></a>
+Paaren<a class="ref" id="ref13.1" href="#note13.1">1</a>, die ihre
+Unterhaltung bei dieser Tätigkeit wiedergeben,
+in ihrer technischen Bedeutung nicht verständlich.
+
+<figure class="left">
+<img src="fig7.png">
+<figcaption>Abb.&nbsp;7. Schlangenspielbretter aus blauer Fayence, aus einem
+Königsgrabe der 2.&nbsp;Dynastie. Aus Bruchstücken zusammengesetzt und
+„ergänzt“. Nach Amélineau, Fouilles d’Abydos 1897/98, Tafel&nbsp;47.
+(Vgl. S.&nbsp;6, Anm.&nbsp;3.)</figcaption>
+</figure>
+
+<p>Das zweite Bedenken liegt auf historischem Gebiet. Ich sagte
+oben, das „Brettspiel par excellence“, also das mit den quadratischen
+Feldern, sei das einzige von den drei alten Spielen des
+<i>Ḥsj-Rꜥ</i>-Grabes, das das alte Reich überdauert habe — und nun
+finden wir Leute beim <i>mḥn</i>-Spiel in einer Darstellung des 7.&nbsp;Jahrhunderts!?
+Das wäre in der Tat sehr verwunderlich, da wir aus
+den anderthalb Jahrtausenden des mittleren und neuen Reiches
+weder eine Darstellung dieses Spiels noch ein Spielbrett im
+Original besitzen. Selbst das Zeichen des Brettes ist seit dem Ende des
+alten Reiches aus der ägyptischen Schrift verschwunden.
+
+<figure class="right">
+<img src="fig8.png">
+<figcaption>Abb.&nbsp;8. Schlangenbrettchen aus Lapislazuli (London,
+University College). Vgl. S.&nbsp;7 Anm.</figcaption>
+</figure>
+
+<p>Aber dieser Widerspruch ist nur scheinbar. Wir wissen, daß
+der Fürst <i>ʾJb</i> den Künstlern, die sein Grab ausschmückten, den
+Auftrag gab, ihre Vorlagen älteren Gräbern der Umgegend zu
+entnehmen, und daß sie — der Vorliebe entsprechend, die die
+Ägypter der „Saitenzeit“ für das alte Reich besaßen — ihre Bilder
+sowohl wie die Beischriften dazu vor allem<a class="ref" id="ref13.2" href="#note13.2">2</a>
+einem Grabe der 6.&nbsp;Dynastie bei Dêr-el-Gebrâwi entlehnt haben, dessen einstiger
+Besitzer <i>ʾJbj</i> ein Namensvetter des <i>ʾJb</i> und auch Fürst von Theben
+gewesen war<a class="ref" id="ref13.3" href="#note13.3">3</a>. Ihm entstammen
+nicht nur nachweislich die Mehrzahl
+der erwähnten Handwerkerszenen, sondern gewiß auch die
+eben besprochenen 3&nbsp;Gruppen von Spielern, deren Vorlagen uns
+<a id="p14"><span class="pagenum">p14</span></a>
+zwar in dem Grabe des älteren <i>ʾJbj</i> nicht mehr erhalten
+sind<a class="ref" id="ref14.1" href="#note14.1">1</a>,
+die aber nach verschiedenen Anzeichen auf Reliefs des alten Reiches
+zurückgehen müssen<a class="ref" id="ref14.2" href="#note14.2">2</a>.
+Ich möchte sogar vermuten, daß bei dem
+Schlangenspielbrett im Grabe des älteren <i>ʾJbj</i> die Innenzeichnung
+schon zur Zeit seines jüngeren Namensvetters nicht mehr deutlich
+erkennbar gewesen ist, denn der saïtische Kopist hat das wunderliche
+Ding offenbar ebensowenig mehr verstanden wie seine Nachfolger
+im 19.&nbsp;Jahrhundert<a class="ref" id="ref14.3" href="#note14.3">3</a>.
+
+<p>Die bisherige Untersuchung hat gezeigt, daß das Spiel auf
+dem altägyptischen Schlangenbrette — bezw. dieses Spielbrett
+selbst — den Namen <i>mḥn</i> getragen hat. Es erhebt sich nun die
+Frage, was dieser Name bedeutet.
+
+<hr width="20%"/><br>
+
+<center>
+<h3>II.</h3>
+</center>
+
+<p>Das ägyptische Lexikon enthält mehrere Bildungen, die von
+einem Stamme <i>mḥn</i> abgeleitet sind<a class="ref" id="ref14.4" href="#note14.4">4</a>.
+
+<p>Am häufigsten ist das Vorkommen verschiedener <i>Mḥn</i> genannter
+Schlangengottheiten in religiösen Texten des n.&nbsp;R., vor allem
+im sogenannten „Amduat“ und im „Buch der Pforten“, sowie in
+einigen Sprüchen des „Totenbuches“.
+
+<p><i>Mḥn</i> heißt im „Amduat“ jene große Schlange, die zu Beginn
+der 7.&nbsp;Nachtstunde — also um Mitternacht —, gleichzeitig mit der
+Isis, im Schiffe des die Unterwelt durchfahrenden Sonnengottes
+erscheint<a class="ref" id="ref14.5" href="#note14.5">5</a>.
+An Stelle des Baldachins, unter dem dieser bisher
+<a id="p15"><span class="pagenum">p15</span></a>
+gestanden hatte, umgibt sie von nun ab den Gott bis zum Ende
+seiner Fahrt und beschützt ihn gegen alle Fährnisse mit ihren
+vielfachen Windungen<a class="ref" id="ref15.1" href="#note15.1">1</a>.
+Der Sonnengott wird infolgedessen gelegentlich
+geradezu als <i>ỉmj mḥn.f</i> „der in seinem <i>Mḥn</i> Befindliche“
+bezeichnet<a class="ref" id="ref15.2" href="#note15.2">2</a>.
+
+<figure class="right">
+<img src="fig9.png">
+<figcaption>Abb.&nbsp;9. Darstellung des Schlangenspiels nach einem
+Grabrelief der 26.&nbsp;Dyn. (Wilkinson, Manners 1878,
+Band&nbsp;II,&nbsp;54.)</figcaption>
+</figure>
+
+<p><i>Mḥn</i> heißt ferner eine Schlange, „in der“ oder „in deren Windungen
+(<i>ḳзb.w</i>)“ gewisse Götter hausen in einem jener dunklen
+Räume, die das Schiff des Sonnengottes in der Nacht
+passiert<a class="ref" id="ref15.3" href="#note15.3">3</a>,
+und auch die Schlange, die in der 7.&nbsp;Stunde sich schützend über
+das „Fleisch des Osiris“ windet und drohend gegen seine Feinde
+sich aufbäumt, wird durch eine Beischrift als <i>Mḥn</i>
+bezeichnet<a class="ref" id="ref15.4" href="#note15.4">4</a>.
+<a id="p16"><span class="pagenum">p16</span></a>
+
+<p><i>Mḥn-tз</i> „<i>Mḥn</i> der Erde“<a class="ref" id="ref16.1" href="#note16.1">1</a>
+heißt eine andere Schlange, an der
+der „in seinem Mḥn befindliche“ Sonnengott in der 8.&nbsp;Stunde
+der Nacht vorüberfährt<a class="ref" id="ref16.2" href="#note16.2">2</a>;
+sie ist wohl identisch mit der riesigen
+Schlange <i>Mḥn-tз</i>, die in der 11.&nbsp;Nachtstunde das Sonnenschiff
+vorwärtszieht, und deren zahlreiche Windungen
+12&nbsp;Männer<a class="ref" id="ref16.3" href="#note16.3">3</a> auf
+ihren Köpfen tragen<a class="ref" id="ref16.4" href="#note16.4">4</a>.
+
+<p><i>Mḥn</i> heißen endlich mehrere „Uräusschlangen“, die, in zwei
+Gruppen zu je dreien geordnet, auf Bogen sitzen, und denen der
+vom <i>Mḥn</i> geschützte Sonnengott in der 10.&nbsp;Stunde der Nacht im
+„Buch der Pforten“ entgegenfährt<a class="ref" id="ref16.5" href="#note16.5">5</a>.
+
+<p>Aus späterer Zeit ist mir nur eine Erwähnung einer
+anderen<a class="ref" id="ref16.6" href="#note16.6">6</a>
+<i>Mḥn</i> genannten Schlangengottheit bekannt, und zwar aus einer
+Inschrift ptolemäischer Zeit im großen Tempel von Edfu.
+Hier<a class="ref" id="ref16.7" href="#note16.7">7</a>
+führt der König dem Horus verschiedene Götter zu, die ihm Opfergaben
+bringen, darunter einen Gott
+<i>Mḥn</i><a class="ref" id="ref16.8" href="#note16.8">8</a>, dessen Name in der
+Schrift mit dem Bilde einer stark geringelten Schlange versehen
+wird.
+
+<p>Dagegen gehört noch ein merkwürdiger Text des m.&nbsp;R. hierher,
+der eine <hiero>&#x13396;&#x13430;&#x13216;&#x131F3;&#x1302D;
+</hiero><a class="ref" id="ref16.9" href="#note16.9">9</a>
+geschriebene Gottheit erwähnt, die auf den
+ersten Blick mit einer Schlange nichts zu tun zu haben scheint.
+
+<p>Auf der Kopfseite des Holzsarges eines <i>Vorstehers der Soldaten
+Spj</i><a class="ref" id="ref16.10" href="#note16.10">10</a>
+im Museum in Kairo findet sich, rechts unten in der Ecke
+aufgemalt, eine ganz ungewöhnliche Darstellung: Eine männliche
+<a id="p17"><span class="pagenum">p17</span></a>
+Gottheit, eine Art „Atef“krone auf dem Kopf, die Hieroglyphen
+<i>ꜥnḫ</i> und <i>wзś</i> in den Händen, sitzt auf einem Throne,
+der die Inschrift
+<i>ḥḥ.w nw rnp.w.t</i><a class="ref" id="ref17.1" href="#note17.1">1</a>
+„Millionen von Jahren“ trägt.
+
+<p>Das Gesicht des Gottes ist von vorn gezeichnet — eine der
+ältesten derartigen Darstellungen, die wir aus Ägypten
+kennen<a class="ref" id="ref17.2" href="#note17.2">2</a>.
+Das Ganze ist umgeben von 9&nbsp;schwarzen ein Oval bildenden
+Streifen, die durch schmälere rote Zwischenräume voneinander getrennt
+sind. Außerhalb des 9.&nbsp;schwarzen Streifens läuft noch ein breiter
+roter Ovalstreifen, in den — einander entgegenlaufend — zwei
+Inschriften eingezeichnet sind. In diesen beiden Inschriften sowohl
+wie in den die ganze Darstellung umrahmenden und nach links an
+sie anschließenden Vertikalzeilen wird wiederholt eine Gottheit
+<i>Mḥn</i> erwähnt.
+
+<p>Ein längerer Text, der sich in den genannten Vertikalzeilen
+(<span title="Zeilen">Z.</span>&nbsp;23–28) findet, beginnt mit den Worten:
+<blockquote>
+<hiero>
+&#x131CB;&#x1308B;
+&#x13396;&#x13430;&#x13216;
+&#x131F3;
+&#x1302D;
+&#x132AA;
+&#x13171;
+&#x133CE;
+&#x13216;&#x13430;&#x13216;
+&#x132A8;
+&#x133CF;
+&#x13050;
+&#x13216;
+&#x1316D;
+&#x1302D;
+&#x132F4;
+&#x13143;
+&#x1302D;
+&#x131CB;
+&#x133F6;
+&#x13102;&#x13430;&#x133CF;&#x13431;&#x133E4;
+&#x1329B;
+&#x132F4;
+</hiero><br>
+<hiero>
+&#x1340D;&#x13430;&#x132AA;
+&#x1308B;&#x13430;&#x13216;
+&#x133AB;
+&#x130A7;
+&#x13171;
+&#x133DB;
+&#x132F4;
+&#x13077;&#x13430;&#x1308B;
+&#x13191;
+&#x13153;
+&#x130B8;&#x13430;&#x133E4;&#x13430;&#x133DB;
+&#x1339F;
+&#x13321;&#x13430;&#x133E4;&#x13430;&#x1309D;
+&#x1302D;
+</hiero>
+</blockquote>
+
+<p>„Was jenen <i>Mḥn</i> betrifft, den Isis ihrem Sohn Horus holte,
+der vorn in ihrem Schiffe ist, so geschah ihre Rede (oder: daß sie
+redete) seinetwegen vor dem Alleinherrn“<a class="ref" id="ref17.3" href="#note17.3">3</a>
+und schließt<a class="ref" id="ref17.4" href="#note17.4">4</a>:
+<a id="p18"><span class="pagenum">p18</span></a>
+<blockquote>
+<hiero>
+&#x132F9;
+&#x13216;&#x13430;&#x1340D;
+&#x13191;
+&#x13153;
+&#x132F9;
+&#x13216;&#x13430;&#x1340D;&#x13431;&#x133CF;
+&#x131F3;
+&#x1302D;
+&#x13443;
+&#x13153;
+</hiero>
+<br>
+<hiero>
+&#x132A8;
+&#x133CF;&#x13430;&#x13250;
+&#x131F3;
+&#x133EB;&#x13431;&#x133EB;&#x13430;&#x133EB;
+&#x1302D;
+&#x13283;&#x13430;&#x1316D;
+&#x1313F;
+&#x1313F;
+&#x133CF;&#x13430;&#x133DB;
+&#x132F4;
+&#x130C0;
+&#x131FC;
+&#x13250;&#x13431;&#x133E4;&#x13430;&#x133E5;
+&#x131CB;
+&#x132AA;&#x13430;&#x13216;
+&#x13153;
+&#x1304F;
+&#x13153;
+&#x1341F;&#x13440;&#x13430;&#x133E4;
+&#x1304F;
+</hiero>
+</blockquote>
+„Er<a class="ref" id="ref18.1" href="#note18.1">1</a> lebt von dem, wovon Rêꜥ lebt,
+(an?)<a class="ref" id="ref18.2" href="#note18.2">2</a> der Stätte des
+.&nbsp;.&nbsp;.&nbsp;.<a class="ref" id="ref18.3" href="#note18.3">3</a>,
+die jene Tore bewacht in Millionen auf
+Millionen (von Jahren)“<a class="ref" id="ref18.4" href="#note18.4">4</a>.
+
+<p>Während nun hier noch ein Zweifel bestehen könnte, wer mit
+dem <i>Mḥn</i> gemeint sei, geben die Inschriften auf dem äußersten
+Ovalstreifen unzweideutige Auskunft. Sie enthalten nämlich Bruchstücke
+aus dem 131.&nbsp;Spruche des Totenbuchs, und der in ihnen
+erwähnte <i>Mḥn</i> (ebenfalls
+<hiero>&#x13396;&#x13430;&#x13216;&#x131F3;&#x1302D;</hiero>
+geschrieben) kann also kein anderer
+sein als die den Sonnengott auf seiner Nachtfahrt schützende
+Schlange<a class="ref" id="ref18.5" href="#note18.5">5</a>,
+die wir bisher erst aus dem neuen Reiche kannten.
+Damit wird uns aber auch die Bedeutung des soeben zitierten
+Spruchanfanges klar. Wenn — wie wir oben sahen — in den Darstellungen
+des „Amduat“ Isis und die <i>mḥn</i>-Schlange gleichzeitig
+im Schiffe des Sonnengotts auftauchen, und wenn andererseits
+in diesem Texte des mittleren Reiches ein <i>Mḥn</i>-Gott erwähnt
+wird, den Isis „ihrem Sohne Horus, der vorn in ihrem Schiff ist,
+gebracht hat“ — so werden diese Beiden gewiß in Zusammenhang
+miteinander stehen. Mir scheint, daß hier von Horus, dem Sohne
+der Isis dasselbe ausgesagt wird, was viele Jahrhunderte später
+in dem von thebanischen Priestern verfaßten „Amduat“ dem
+widderköpfigen Gotte von Theben zugeschrieben wurde: daß dem
+<a id="p19"><span class="pagenum">p19</span></a>
+auf seiner Fahrt (von einer feindlichen Schlange) gefährdeten Gotte
+die zauberkundige Isis die <i>mḥn</i>-Schlange als mächtigen Helfer
+gebracht hat<a class="ref" id="ref19.1" href="#note19.1">1</a>.
+
+<p>Übrigens bleibt noch zu erwägen, wer die merkwürdige Gottheit
+ist, die auf dem Sarge des <i>Spj</i> mit von vorn gesehenem Gesichte
+dargestellt ist. „Osiris“, wie Lacau meint, scheint mir sehr unwahrscheinlich
+— er wird nie so dargestellt. Dasselbe gilt für den Sonnengott,
+an den man des Zusammenhanges wegen denken könnte.
+Mir scheint vielmehr, daß es der <i>Mḥn</i> selbst ist, der hier als Gottheit
+menschliche Gestalt angenommen hat. Die als Schlangen
+gezeichneten Seitenteile seiner Krone und die auf den Widderhörnern
+aufliegende Doppelschlange sprechen für diese Vermutung,
+und ebenso die Inschrift auf der Vorderseite des Thrones, die
+diesem die Dauer von „Millionen von Jahren“ zuschreibt, ebenso
+wie im 131.&nbsp;Spruche des Totenbuches dem <i>Mḥn</i> eine Dauer von
+„Millionen, ja 2&nbsp;Millionen Jahren“ zugeschrieben
+wird<a class="ref" id="ref19.2" href="#note19.2">2</a>.
+
+<p>Von diesem letzten Beispiel aus dem m.&nbsp;R. abgesehen, ist es
+nun für alle bisher angeführten <i>mḥn</i>-Schlangen charakteristisch,
+daß ihr Bild mehrere, <span title="zum Teil">z.&nbsp;T.</span>
+vielfache Windungen aufweist. In der
+Schrift erscheint hieroglyphisch hinter ihrem lautlich ausgeschriebenen
+Namen biswreilen das Zeichen
+<hiero>&#x13199;</hiero><a class="ref" id="ref19.3" href="#note19.3">3</a>,
+meist aber ein Zeichen,
+das die in den Darstellungen dieser Schlangen sich findenden Windungen
+wiedergibt, und das gelegentlich<a class="ref" id="ref19.4" href="#note19.4">4</a>
+einer Spirale sehr nahe kommt.
+
+<p>Der Gedanke liegt nahe, daß das starke Geringeltsein, das
+allen diesen Schlangen gemeinsam ist, mit dem ebenfalls allen
+gemeinsamen Namen <i>mḥn</i> irgendwie in Zusammenhang stehe. Und
+<a id="p20"><span class="pagenum">p20</span></a>
+in der Tat ist für den Stamm <i>mḥn</i><a class="ref" id="ref20.1" href="#note20.1">1</a>
+im Ägyptischen die Bedeutung
+„sich ringeln“ — und nach Ausweis des Berliner Wörterbuches nur
+diese — nachzuweisen<a class="ref" id="ref20.2" href="#note20.2">2</a>.
+
+<p>Das Verbum wird im n.&nbsp;R. mit <i>n</i> konstruiert. Vgl.
+<span class="sc">Davies-Gardiner</span>, The Tomb of Amenemhêt pl. 30, north passage:
+[Hathor?] <i>mḥn wзḏ.tj n ḥr.ś</i> und Kairo, Amonshymnus 3, 3 Amon .&nbsp;.&nbsp;.
+<i>mḥn<a class="ref" id="ref20.3" href="#note20.3">3</a> wзḏ.tj
+nз<a class="ref" id="ref20.4" href="#note20.4">4</a> ḥr.f</i>,
+<span title="das heißt">d.&nbsp;h.</span> „Amon (bezw. [Hathor?]), an dessen
+(deren) Gesicht die beiden Uräusschlangen sich ringeln“. In griechischer
+Zeit, aus der das Verbum sonst nur belegt ist — steht es
+entweder mit <i>ḥr</i>: Edfu ed. Rochem. I, 33 (Worte der Hathor an
+den König: <i>mḥn.j ḥr ḏзḏз.k</i> „ich ringle mich auf deinem Haupte“);
+I&nbsp;574 (Worte der <i>Mḥ.t</i>, der Tochter des Rêꜥ in Edfu:) <i>mḥn.j ḥr
+ḏзḏз n ỉзḫw.tj</i> „ich ringle mich auf dem Haupte des Horizontischen“ —
+oder es regiert den Akkusativ: Düm. Geogr. Inschr. IV,&nbsp;118
+(Beischrift zu <i>Tfnw.t</i>, der Tochter des Rêꜥ:) <i>mḥn.t mḥn.ś ḥз.t.f</i> „die
+Ringelschlange, sie umringelt seine Stirn“<a class="ref" id="ref20.5" href="#note20.5">5</a>.
+
+<p>Von diesem Verbum <i>mḥn</i> ist der Schlangenname <i>Mḥn</i> offenbar
+abgeleitet<a class="ref" id="ref20.6" href="#note20.6">6</a>.
+Er bezeichnet die betreffenden Schlangen also als
+<a id="p21"><span class="pagenum">p21</span></a>
+„Ringler“ — wie wir im Deutschen eine Schlangenart ja auch als
+„Ringelnatter“ bezeichnen.
+
+<p>Daß die — stets männlich gedachte — <i>mḥn</i>-Schlange des
+„Amduat“ seit der 22.&nbsp;Dyn. häufig <i>mḥn.t</i> geschrieben wird (z.&nbsp;B.
+Berlin Pap.&nbsp;3049, 7,&nbsp;4; saït. Totb. 131,&nbsp;7) darf nicht wundernehmen.
+Das <i>t</i> gehört hier zum Deutzeichen der Schlange und hat
+offenbar nur graphische Bedeutung<a class="ref" id="ref21.1" href="#note21.1">1</a>.
+
+<p>Anders steht es mit einem sicher weiblichen Worte <i>mḥn.t</i>, das
+ebenfalls mit dem Zeichen einer mehrfach geringelten Schlange
+geschrieben wird. Dieses Wort ist uns seit dem
+n.&nbsp;R.<a class="ref" id="ref21.2" href="#note21.2">2</a>, vor allem
+aber aus der Ptolemäerzeit<a class="ref" id="ref21.3" href="#note21.3">3</a>,
+als einer der zahlreichen Namen der
+Uräusschlange überliefert, und da — wie wir sahen — in Texten
+der 18.&nbsp;Dyn. sowohl wie der Ptolemäerzeit das Verbum <i>mḥn</i> gerade
+von der Uräusschlange gebraucht wird, so darf die Ableitung auch
+dieses Wortes von dem Verbum <i>mḥn</i> „sich ringeln, umringeln“
+als gesichert gelten. Ist es doch eben für die Uräusschlange besonders
+bezeichnend, daß ihr Leib in vielfachen Windungen das Stirnband
+des Sonnengottes und seines irdischen Sohnes, des Königs, umzieht.
+
+<p>Freilich haben die Ägypter der Ptolemäerzeit mit ihrer Vorliebe
+für Wortspielereien den Namen dieser <i>Mḥn.t</i> auch mit anderen
+ähnlichen Worten zusammengebracht. So liegt in der S.&nbsp;20 zitierten
+<a id="p22"><span class="pagenum">p22</span></a>
+Stelle Edfu, ed. Rochem. I,&nbsp;574 ein Wortspiel mit dem Namen der
+<i>Mḥ.t</i> vor, so Düm. Geogr. Inschr. III,&nbsp;70 ein Wortspiel mit dem
+Verbum <i>mḥ</i> „füllen“<a class="ref" id="ref22.1" href="#note22.1">1</a>,
+aber für die Ermittelung der wirklichen
+Herkunft des Namens <i>Mḥn.t</i> dürfen diese Stellen nicht in Ansatz
+gebracht werden. Merkwürdigerweise fehlen — wie mir Junker
+mitteilt — Belege für ein Wortspiel mit <i>mḥj</i> „Unterägypten“,
+das wir um so eher erwarten würden als schon früher die zwei
+Uräen am Stirnband des Königs<a class="ref" id="ref22.2" href="#note22.2">2</a>
+als die Vertreterinnen von Ober-
+und Unterägypten aufgefaßt worden sind. Und so wird auch
+die, von <span class="sc">Sethe</span><a class="ref" id="ref22.3" href="#note22.3">3</a>
+früher verteidigte Annahme, daß der Name <i>Mḥn.t</i>
+von <i>mḥj</i> „Unterägypten“ oder <i>mḥj.t</i> „Norden“ abzuleiten sei,
+aufgegeben werden müssen. Als „unterägyptische“ heißt die eine
+Uräusschlange vielmehr <i>ỉꜥr.t mḥj.t</i>, im Gegensatz zu der <i>ỉꜥr.t šmꜥj.t</i>,
+der „oberägyptischen Uräusschlange“<a class="ref" id="ref22.4" href="#note22.4">4</a>.
+
+<p>Anders liegt der Fall bei dem Namen <i>mḥn.t</i>, den eine — später
+als Göttin personifizierte<a class="ref" id="ref22.5" href="#note22.5">5</a> —
+Örtlichkeit in Saïs führt, die mit der Neith als Webegöttin in
+Zusammenhang steht<a class="ref" id="ref22.6" href="#note22.6">6</a>. Dieses Wort
+bezeichnet die betreffende Örtlichkeit sicher als „nördliche“ und
+ist von dem Worte <i>mḥj.tj</i><a class="ref" id="ref22.7" href="#note22.7">7</a> „Norden“
+durch ein Suffix-<i>n</i> abgeleitet<a class="ref" id="ref22.8" href="#note22.8">8</a>,
+ebenso wie das ihm entsprechende Wort <i>rśn.t</i> „die südliche“ von
+dem Worte <i>rś.j</i><a class="ref" id="ref22.7" href="#note22.7">7</a> „Süden“.
+Es hat mit dem Worte <i>mḥn</i> „sich ringeln“
+nichts zu tun<a class="ref" id="ref22.9" href="#note22.9">9</a>.
+<a id="p23"><span class="pagenum">p23</span></a>
+
+<hr width="20%"/><br>
+
+<center>
+<h3>III.</h3>
+</center>
+
+<p>Kehren wir nach dieser Abschweifung zu dem altägyptischen
+Schlangenspiel zurück, so ist aus dem Gesagten Eins gewiß deutlich
+geworden: das Spiel hat seinen Namen <i>mḥn</i> erhalten von der
+auf seinem Brette dargestellten spiralig zusammengeringelten
+Schlange, die eben diesen Namen <i>mḥn</i>,
+<span title="das heißt">d.&nbsp;h.</span> „Ringler“,
+getragen hat<a class="ref" id="ref23.1" href="#note23.1">1</a>.
+
+<p>Damit fällt auf die beiden eingangs erwähnten Stellen der
+Pyramidentexte, welche das Wort <i>mḥn</i> enthalten, ein neues Licht.
+Es wird auch in ihnen von einer Schlange <i>mḥn</i> die Rede sein. An
+der Stelle Pyr.&nbsp;541, wo es vom verstorbenen König heißt, daß er
+„herauskomme (<i>prj</i>) als&#x202F;(?)
+<i>mḥn</i>“<a class="ref" id="ref23.2" href="#note23.2">2</a>
+(vgl. S.&nbsp;9 Anm.&nbsp;1) könnte dann
+<a id="p24"><span class="pagenum">p24</span></a>
+eine Identifizierung des Königs mit der Schlange vorliegen. Und
+wenn Pyr.&nbsp;1866 „diese weißen Zähne“, die der König „empfangen“
+soll, den Zusatz erhalten <i>mḥn nw</i>&#x202F;(?) „(die des?) <i>Mḥn</i> sind
+sie&#x202F;(?)<a class="ref" id="ref24.1" href="#note24.1">1</a>,
+so mag hier sehr wohl von Schlangenzähnen die Rede sein. Wir
+besitzen nun aber noch eine Anzahl von Texten, die eine Schlange
+<i>mḥn</i> in Verbindung mit einem Spiel erwähnen, und von denen der
+eine mit der zuletzt erwähnten Pyramidenstelle in offenbarem
+Zusammenhang steht.
+
+<p>Der 172.&nbsp;Spruch des Totenbuches<a class="ref" id="ref24.2" href="#note24.2">2</a>,
+der dem Toten die Benutzung
+jedes einzelnen seiner Glieder im Jenseits gewährleisten soll,
+enthält unter anderem auch eine Aufzählung der Teile des Kopfes
+des Verstorbenen. Hier wird, nachdem Stirn, Nase, Augen
+aufgeführt sind, folgendes gesagt:
+<blockquote>
+<hiero>
+&#x131CB;
+&#x130C0;
+&#x130D4;
+&#x1339B;
+&#x13171;
+&#x13111;&#x13430;&#x133A2;
+&#x13076;&#x13431;&#x133ED;&#x13430;&#x13446;
+&#x133CC;&#x13431;&#x133E4;&#x13430;&#x14339;&#xFE02;&#x13430;&#x13216;
+&#x1319A;<!-- not really, but it isn't quite U+13D9C either, and U+13D9C isn't in my font anyway -->
+</hiero><br>
+<hiero>
+&#x1339B;
+&#x130C0;
+&#x1309D;
+&#x13319;&#x13319;
+&#x133DB;&#x13430;&#x13216;
+&#x13143;
+&#x133ED;
+&#x13171;
+&#x1302D;
+&#x1302D;
+&#x131CB;
+&#x13153;
+</hiero>
+</blockquote>
+
+„Deine Zähne<a class="ref" id="ref24.3" href="#note24.3">3</a> sind die
+<i>tpj.w</i>&#x202F;(?) des <i>Mḥn</i>, mit&#x202F;(?) denen Horus und
+Seth<a class="ref" id="ref24.4" href="#note24.4">4</a> gespielt haben.“
+
+<p>Eine Zusammenstellung dieser <i>mḥn</i>-Gottheit des Totenbuches
+— die hier auch mit dem Zeichen einer mehrfach geringelten
+Schlange geschrieben wird (vgl. S.&nbsp;23, Anm.&nbsp;1) — mit dem <i>mḥn</i>-Spiel
+des alten Reiches ist ganz unvermeidlich.
+
+<p>Zunächst ist hier von den Zähnen des <i>mḥn</i> die Rede. Das
+macht schon die Identifizierung der <i>tpj-w</i>&#x202F;(?) des <i>mḥn</i> mit den
+Zähnen des Toten wahrscheinlich; das unübersetzt gelassene Wort
+scheint aber geradezu eine Bezeichnung für Zähne zu
+sein<a class="ref" id="ref24.5" href="#note24.5">5</a>, und
+<a id="p25"><span class="pagenum">p25</span></a>
+dann ist die Zusammengehörigkeit dieser Totenbuchstelle mit
+Pyr.&nbsp;1866 offenbar. Die „weißen Zähne“, die der verstorbene König
+„empfangen“ soll, und bei denen der Zusatz
+<i>mḥn nw</i>&#x202F;(?)<a class="ref" id="ref25.1" href="#note25.1">1</a> steht
+(<i>mḥn</i> mit dem Zeichen des Schlangenspielbrettes geschrieben!) —
+und die <i>tpj.w</i>&#x202F;(?) der <i>mḥn</i>-Schlange, mit denen die Zähne des
+verstorbenen <i>Nb-śnj</i> identifiziert werden, <em>müssen</em> auf eine und
+dieselbe Vorstellung zurückgehen: daß die Zähne einer <i>mḥn</i> genannten
+Ringelschlange für den verstorbenen Ägypter von irgend welcher
+Bedeutung sind.
+
+<p>Sodann aber wird hier ja geradezu von einem Spiel, und zwar
+von einem uralten Spiel, gesprochen! Wenn nach einer Vorstellung
+des Totenbuches das göttliche Brüderpaar einst mit&#x202F;(?) den
+Zähnen einer <i>mḥn</i> genannten Schlange „gespielt“ hat, und wenn
+wir andererseits aus der ältesten Zeit Ägyptens ein Spielbrett
+kennen, das nach der auf ihm dargestellten Ringelschlange den
+Namen <i>mḥn</i> trug — dann läßt sich wohl nicht bezweifeln, daß in
+beiden Fällen dasselbe Spiel gemeint ist, daß es also unser „Schlangenspiel“
+war, das Horus und Seth einst miteinander gespielt haben sollten.
+
+<p>Wir sind also in der Kenntnis dieses Spiels um einen Schritt
+vorwärts gekommen: es wurde nach ägyptischer Auffassung mit&#x202F;(?)
+den Zähnen der <i>mḥn</i>-Schlange gespielt. Diese neue Erkenntnis
+gibt uns freilich sogleich neue Rätsel auf.
+
+<p>Wir haben oben gesehen, daß das alte <i>mḥn</i>-Spiel mit Tierfiguren
+und mit Kugeln gespielt wurde — für keines von beiden
+aber scheint die Bezeichnung „Zähne“ auch nur einigermaßen
+passen zu wollen. Für die Löwen und Jagdhunde braucht dies
+nicht erst begründet zu werden, bei den Kugeln aber ist nicht nur
+ihre Gestalt mit der Vorstellung von Zähnen schlecht vereinbar,
+sondern auch ihre Farbigkeit (vgl. S.&nbsp;5 u. Anm.) stimmt mit den
+Pyr.&nbsp;1866 — der Natur entsprechend — ausdrücklich als „weiß“
+bezeichneten Schlangenzähnen nicht überein<a class="ref" id="ref25.2" href="#note25.2">2</a>.
+<a id="p26"><span class="pagenum">p26</span></a>
+
+<p>Indessen läßt sich diese Schwierigkeit vielleicht beseitigen,
+wenn nämlich die Stelle Totb. 172,&nbsp;16f. etwas anders zu übersetzen
+wäre als es oben geschehen ist. Anstatt der Zähne „<i>mit denen</i>
+Horus und Seth spielten“ konnte dort vielleicht von den Zähnen
+„<i>um die</i> Horus und Seth spielten“ die Rede
+sein<a class="ref" id="ref26.1" href="#note26.1">1</a>. Die Schlangenzähne
+würden dann als der Preis, um den gespielt wurde, erscheinen,
+und auf Sinn und Bedeutung des ganzen Spieles würde ein
+unerwartetes Licht fallen.
+
+<p>Wenn wir uns nämlich der Furcht vor giftigen Schlangen
+erinnern, die den Ägypter aller Zeiten beherrscht, vor allem aber
+beim Gedanken an seine Verstorbenen, die in ihrer Ohnmacht den
+Bissen der gefährlichen Tiere wehrlos preisgegeben sind, dann wird
+uns kein Mittel in Erstaunen setzen, das er versucht hat, um seine
+Toten vor dieser Gefahr zu bewahren. Wie, wenn unser „Schlangenspiel“
+ein solches Mittel gewesen wäre? Wenn der Tote durch das
+Gewinnen in diesem Spiel die gefürchtete Schlange ihrer Zähne
+hatte berauben können?<a class="ref" id="ref26.2" href="#note26.2">2</a>
+
+<p>Wir würden dann freilich erwarten, daß nicht zwei Menschen
+— oder Götter — es miteinander spielen, sondern daß der eine
+der Spieler eben der <i>Mḥn</i> ist, dem die Zähne geraubt werden
+sollen<a class="ref" id="ref26.3" href="#note26.3">3</a>.
+
+<p>In diesem Zusammenhang nun gewinnen zwei Texte des
+neuen Reiches, die vom Brettspiel mit den quadratischen Feldern
+handeln, ein erneutes Interesse. Der eine steht auf einem Papyrus der
+22.&nbsp;Dyn. im Museum in Kairo<a class="ref" id="ref26.4" href="#note26.4">4</a>,
+der andere — leider nur teilweise
+<a id="p27"><span class="pagenum">p27</span></a>
+veröffentlicht — fand sich in Hieroglyphenschrift auf der Grabwand eines Beamten unter
+Ramses&nbsp;IV.<a class="ref" id="ref27.1" href="#note27.1">1</a>
+
+<p>In diesen Texten wird zunächst eine gewisse Anzahl von Gottheiten
+angerufen, daß sie dem Besitzer des Grabes (bezw. des
+Papyrus) gewähren möge „in das Zelt der
+Dreißig<a class="ref" id="ref27.2" href="#note27.2">2</a> einzutreten“.
+Und nun (I,&nbsp;2) spricht der Tote
+selbst<a class="ref" id="ref27.3" href="#note27.3">3</a>:
+<blockquote>
+<hiero>
+&#x131A3;&#x13430;&#x1308B;
+&#x13000;
+&#x1308B;
+&#x132B9;
+&#x1302D;
+&#x13153;
+&#x13386;&#x13430;&#x1338F;
+&#x133E4;
+</hiero>&nbsp;<a class="ref" id="ref27.4" href="#note27.4">4</a>
+<hiero>
+&#x133CF;&#x13430;&#x133A1;
+&#x13216;&#x13430;&#x130BB;
+&#x13000;
+&#x13396;&#x13430;&#x13216;
+&#x1319A;
+</hiero>&nbsp;<a class="ref" id="ref27.5" href="#note27.5">5</a><br>
+<hiero>
+&#x13191;
+&#x1313F;
+&#x131CB;
+&#x131CB;
+&#x1300B;
+&#x13000;
+&#x13216;&#x13430;&#x13191;
+&#x131CB;
+&#x130C0;
+&#x130D4;
+&#x133E1;
+&#x133EA;
+&#x1339D;
+&#x1339B;
+&#x133DB;&#x13430;&#x13000;
+&#x1308B;
+&#x132A8;
+&#x133CF;&#x13430;&#x13250;
+&#x13123;&#x13430;&#x133E4;
+&#x13000;
+</hiero>
+</blockquote>
+<p>„Ich werde zum&#x202F;(?) Gott in 31 (als 31?); ich nahe mich dem
+<i>Mḥn</i>, ich hebe ihm die Spielsteine auf und setze (sie) wohin ich
+will.“ Es wird dann ausführlich eine Spielpartie geschildert, bei
+der der Spieler das Brett mit den 30&nbsp;quadratischen Feldern eins
+nach dem andern zu besetzen scheint<a class="ref" id="ref27.6" href="#note27.6">6</a>.
+Im einzelnen wimmelt der
+Text von Unverständlichkeiten. Gegen Ende (3,&nbsp;2) heißt es dann:
+<i>mtr.n wj mḥn</i> „der <i>Mḥn</i> bezeugt&#x202F;(?)
+mich“<a class="ref" id="ref27.7" href="#note27.7">7</a>, und weiter: „er gibt
+Brot im Brothause, kühlen Trank im Hause des
+Spendens<a class="ref" id="ref27.8" href="#note27.8">8</a>; meine
+Spielsteine stehen fest im guten Hause&nbsp;.&nbsp;.&nbsp;.“, und endlich „ich
+nehme seine Spielsteine fort; ich werfe ihn ins Wasser, und er
+ertrinkt mit seinen Steinen“.
+
+<p>Aus alledem geht wenigstens das mit Sicherheit hervor, daß
+eine <i>mḥn</i> genannte Schlange in diesem Spiel als Gegner des Toten
+auftritt, und daß sie nach längerem Kampfe von ihm besiegt wird.
+Und auch darüber kann wohl kein Zweifel sein, daß dem Toten
+<a id="p28"><span class="pagenum">p28</span></a>
+durch dieses Spiel die Möglichkeit gegeben werden sollte, sich
+einer gefürchteten Giftschlange, die den Namen <i>Mḥn</i> trug, im
+Jenseits zu erwehren. Der <i>Mḥn</i> wird hier freilich nicht nur besiegt,
+sondern auch getötet, und von seinen Zähnen, um die etwa gespielt
+worden wäre, ist mit keinem Worte die Rede.
+
+<p>Trotzdem wird man die <i>mḥn</i>-Schlange in diesen Brettspieltexten
+des n.&nbsp;R. und die <i>mḥn</i>-Schlange des alten Schlangenspielbretts
+nicht von einander trennen dürfen. Sie müssen in irgend
+einem historischen Zusammenhang zu einander stehen.
+
+<p>Man könnte sich diesen Zusammenhang — unter allem Vorbehalt —
+etwa so denken: Das alte <i>mḥn</i>-Spiel ging um die Giftzähne
+des <i>mḥn</i>, die der Tote der gefürchteten Schlange abzugewinnen
+suchte. Gelang ihm das, so war er vor ihren Bissen sicher, und
+sie war damit unschädlich gemacht. Einer späteren Zeit aber
+genügte diese Lösung nicht. Waren dem <i>mḥn</i> auch die Zähne
+ausgebrochen, so lebte er doch noch, und neue Zähne konnten ihm
+nachwachsen. So erschien es zweckmäßiger, den <i>mḥn</i> vollends zu
+töten<a class="ref" id="ref28.1" href="#note28.1">1</a> —
+und das wurde dann das Ziel des Spieles, wie es zu einer
+späteren Zeit<a class="ref" id="ref28.2" href="#note28.2">2</a>
+von dem außer Gebrauch gekommenen Schlangenbrett
+auf das Brett mit den 30&nbsp;quadratischen Feldern übertragen
+worden ist.
+
+<p>Einen <i>mḥn ỉmj sn.t</i>, also eine „<i>mḥn</i>-Schlange, die sich im
+Spielbrett (mit den quadratischen Feldern) befindet“ erwähnt
+übrigens auch eine nur aus einer unveröffentlichten Kopie des Britischen
+Museums bekannte Inschrift<a class="ref" id="ref28.3" href="#note28.3">3</a>,
+deren Kenntnis ich der
+Güte <span class="sc">Spiegelberg</span>s verdanke. Sie stammt von dem Bruchstück
+eines Brettspielkastens (?&nbsp;‘part of a box’) und lautet:
+<blockquote>
+<hiero>
+&#x131D3;
+&#x133D9;
+&#x132B5;&#x13430;&#x133CF;&#x13431;&#x132AA;
+&#x13143;
+&#x1320C;&#x13430;&#x133CF;&#x13431;&#x133ED;
+&#x13396;&#x13430;&#x13216;&#x13430;&#x13199;
+&#x1303D;
+&#x133F6;
+&#x13283;&#x13430;&#x13216;&#x13430;&#x133CF;&#x13430;&#x133D5;
+</hiero>
+</blockquote>
+„ein Opfer, das der horizontische Horus gibt und der herrliche
+(?&nbsp;<i>špśj</i>&#x202F;?) <i>Mḥn</i> im
+Spielbrett“<a class="ref" id="ref28.4" href="#note28.4">4</a>. —
+<a id="p29"><span class="pagenum">p29</span></a>
+
+<p>Zusammenfassend läßt sich etwa Folgendes sagen: Die Ägypter
+der ältesten Zeit haben ein Spiel gekannt, das sie mit dem Namen
+<i>mḥn</i> <span title="das heißt">d.&nbsp;h.</span> „Ringelschlange“
+bezeichnet haben. Es wurde auf einem
+kreisrunden, meist mit einem Griff versehenen Brette gespielt,
+dessen Oberfläche von der Darstellung einer spiralig zusammengeringelten
+anscheinend zerstückelten Schlange — eben des <i>mḥn</i> —
+ausgefüllt war. Originale solcher Spielbretter sind uns aus Gräbern
+der ägyptischen Frühzeit erhalten. Man spielte das Schlangenspiel
+mit Figuren von Löwen und Hunden, die auf das Schlangenbrett
+gesetzt wurden, sowie mit kleinen, verschiedenfarbigen, wahrscheinlich
+steinernen Kugeln. In den beiden uns erhaltenen Darstellungen
+des Spiels — von denen die eine allerdings nur in einer Kopie aus
+saïtischer Zeit vorliegt — scheinen 4&nbsp;Männer gleichzeitig am Spiel
+beteiligt gewesen zu sein. Bei einer Phase des Spiels halten alle
+4&nbsp;Spieler ihre Figuren (oder Kugeln) in der Hand verborgen —
+vielleicht soll hier der Anfang des Spiels ausgelost werden. Bei einer
+anderen Phase hatten 2&nbsp;Spieler die Tierfiguren auf das Brett zu setzen,
+während die beiden anderen ihre Figuren (?&nbsp;oder Kugeln&#x202F;?) in
+den Händen verbargen. Doch scheint es nach einer Darstellung,
+die sämtliche Spielfiguren und -kugeln aufführt, daß bis zu 6&nbsp;Spielern
+am Schlangenspiel teilnehmen konnten. Über den Verlauf
+und über den Sinn des Spieles geben Darstellungen wie Originalbretter
+keine Auskunft. Beide verschwinden mit dem Ende des
+alten Reiches (vor 2000&nbsp;v.&nbsp;Chr.).
+
+<p>Dieses Schlangenspiel ist gewiß nicht zu trennen von einem
+Spiel, das — nach einem religiösen Texte der 18.&nbsp;Dyn., der aber
+gewiß in weit ältere Zeit zurückgeht — in der Urzeit von den beiden
+Reichsgöttern Horus und Seth um die Zähne (?&nbsp;oder mit den
+Zähnen&#x202F;?) einer <i>mḥn</i> genannten Schlange gespielt worden sein soll.
+Im Einzelnen stellen sich der Identifizierung der beiden Spiele
+freilich noch Schwierigkeiten entgegen, die sich mit unseren heutigen
+Mitteln nicht lösen lassen. Über Sinn und Verlauf des Spieles
+erfahren wir auch hier nichts.
+
+<p>Endlich gehört in diesen Zusammenhang ein drittes Spiel,
+dessen Verlauf uns einige Texte des späteren neuen Reichs schildern,
+die den Toten ins Grab mitgegeben worden sind. Es wurde
+auf dem Brett mit den 30&nbsp;quadratischen Feldern gespielt, und zwar
+spielte es der Tote gegen eine Schlange, die den Namen <i>Mḥn</i> trägt.
+Dem Toten gelingt es dabei, ein Feld des Brettes nach dem anderen
+zu besetzen, dem Gegner — nachdem er ihn sich dienstbar gemacht
+<a id="p30"><span class="pagenum">p30</span></a>
+hat — seine Spielsteine „wegzunehmen“ und den <i>Mḥn</i> selbst ins
+Wasser zu werfen und ihn damit zu töten. Der Sinn dieses letzten
+Spieles könnte der gewesen sein, daß dem Verstorbenen in ihm eine
+Waffe gegen den Biß von Giftschlangen mitgegeben werden sollte.
+— Es ist möglich, daß das alte Spiel, das auf dem runden Brette
+gespielt wurde, schon den gleichen Sinn gehabt hat. Es ging vielleicht
+um die Zähne der Schlange, durch deren Verlust das gefährliche
+Tier unschädlich gemacht werden sollte. Eine spätere Zeit hat
+vielleicht das Töten der Schlange an Stelle ihres bloßen Unschädlichmachens
+gesetzt und dieses Spiel auf das Brett mit den quadratischen
+Feldern übertragen — aber hier befinden wir uns bereits
+mitten im Paradies der Hypothesen, aus dem vielleicht schon bald
+ein grausames Schwert uns wieder vertreiben wird.
+
+<a id="footnotes"></a>
+<hr width="20%" style="margin-top: 5em;">
+<center>
+<h2>[Anmerkungen]</h2>
+</center>
+<div class="footnotes">
+
+<p><a class="note" id="note3.1" href="#ref3.1">3.1</a>)&nbsp;
+<span class="pagenum">p3</span>
+<span class="sc">Quibell</span>, Excavations at Saqqâra V (1913), pl.&nbsp;XI u. XVI.
+
+<p><a class="note" id="note3.2" href="#ref3.2">3.2</a>)&nbsp;
+Vgl. <span class="sc">Wiedemann</span>, Das Brettspiel bei den alten Ägyptern, Actes du
+X<sup>me</sup> Congres internat. des Orientalistes (1894), Bd.&nbsp;4, S.&nbsp;37ff.
+<span class="sc">Pieper</span>, Das Brettspiel der alten Ägypter (wissenschaftl.
+Beilage zum Jahresbericht des Königstädt. Realgymn.), Berlin 1909.
+
+<p><a class="note" id="note3.3" href="#ref3.3">3.3</a>)&nbsp;
+Der ägyptische Name dieses Brettes ist <i>sn.t</i>, vgl. z.&nbsp;B.
+<span class="sc">Petrie</span>, Medum XIII; woher sein Zeichen zu dem Lautwert
+<i>mn</i> kam, ist m.&nbsp;W. nicht bekannt.
+
+<p><a class="note" id="note3.4" href="#ref3.4">3.4</a>)&nbsp;
+In Saqqâra ist das Brett gelb gezeichnet, also wohl aus hellem
+(<span title="das heißt">d.&nbsp;h.</span>
+Zedern?)- Holz gedacht; in der Hieroglyphe in Medum erscheint es weiß,
+mit grünen Querstrichen.
+
+<p><a class="note" id="note3.5" href="#ref3.5">3.5</a>)&nbsp;
+Was <span class="sc">Quibell</span> (p.&nbsp;19) unter „stand“ versteht, bleibt mir unklar.
+
+<p><a class="note" id="note4.1" href="#ref4.1">4.1</a>)&nbsp;
+<span class="pagenum">p4</span>
+Für die sonst in Ägypten seltene Darstellung einer spiralig zusammengeringelten
+Schlange vgl. den einer solchen Schlange — der <i>Mr.t-śgr</i>&hairsp;? —
+geweihten Denkstein des n.&nbsp;R. in London (Hierogl. Texts V,&nbsp;42)
+sowie S.&nbsp;19 und Anm.&nbsp;4.
+
+<p><a class="note" id="note4.2" href="#ref4.2">4.2</a>)&nbsp;
+Griff und Innenkreis sind — ebenso wie die Bretter der beiden anderen
+Spiele — hellgelb gemalt, also wohl aus Zedernholz bestehend gedacht. Die
+Schlange — <span title="das heißt">d.&nbsp;h.</span> ihr Kopf und Schwanz —
+weist die gleichen Farben
+auf wie die drei Kästen mit den Spielsteinen, die offenbar aus Ebenholz
+gedacht sind. Ob eine Einlage aus Ebenholz anzunehmen ist oder etwa eine
+Bemalung in den entsprechenden Farben — die auch die natürliche Färbung
+der Schlange wiedergeben könnten —, läßt sich nicht entscheiden.
+
+<p><a class="note" id="note4.3" href="#ref4.3">4.3</a>)&nbsp;
+Ich kann an <span class="sc">Quibell</span>s „lionesses“ nicht glauben, um so weniger
+als diese Tiere offenbar wirklich Halsbänder tragen. Es werden Figuren von
+Hunden sein wie die im Königsgrab bei Negade gefundenen Elfenbeinfigürchen
+(<span class="sc">de Morgan</span>, Origines II,&nbsp;193), die ebenso wie die dort
+auch gefundenen Löwenfigürchen zu einem Schlangenspielbrett gehört haben
+werden. — Wie unsicher die „Löwinnen“ sind, erhellt
+übrigens aus einem Vergleich der farbigen Reproduktion bei <span class="sc">Quibell</span>
+(pl.&nbsp;XI) mit der verkleinerten Zeichnung (S.&nbsp;20)! In meiner Abb.&nbsp;2 sind
+daher die Konturen der Köpfe unbestimmt gelassen.
+
+<p><a class="note" id="note5.1" href="#ref5.1">5.1</a>)&nbsp;
+<span class="pagenum">p5</span>
+Die Farben sind nur bei zweien von den 6&nbsp;Sätzen erhalten: schwarz
+und rot (<span class="sc">Quibell</span> p.&nbsp;20). Die Kugeln sind,
+wie erhaltene Exemplare z.&nbsp;B.
+der Berliner Sammlung (Ausf. Verz. S.&nbsp;40) nahelegen, wohl aus Stein gedacht.
+Vgl. auch <span class="sc">Junker</span>, Kubanieh Süd S.&nbsp;119.
+Freilich sind auf diesen Steinkugeln
+m.&nbsp;W. keine Farbspuren zu erkennen. — Die bei <span class="sc">Petrie</span>
+und <span class="sc">Quibell</span>,
+Naqâda and Ballâs pl.&nbsp;VII (vgl. p.&nbsp;35) abgebildeten Kugeln aus „Eisenstein“
+gehören anscheinend zu einem anderen Spiel, das mit einer Hasenfigur und
+4&nbsp;Löwenfiguren gespielt wurde.
+
+<p><a class="note" id="note5.2" href="#ref5.2">5.2</a>)&nbsp;
+So nach <span class="sc">Quibell</span>s bezw. <span class="sc">Lacau</span>s
+Berichtigung der Weidenbachschen Zeichnung (<span class="sc">Quibell</span> p.&nbsp;19).
+Ob die Kugeln auf dem Brett bei LD&nbsp;II, 61<sup>a</sup>
+richtig wiedergegeben sind, ist leider nicht ausdrücklich gesagt. Das Fehlen
+einer photographischen Wiedergabe dieses einzigartigen Bildes ist sehr zu bedauern.
+
+<p><a class="note" id="note5.3" href="#ref5.3">5.3</a>)&nbsp;
+Vgl. aber S.&nbsp;11 und Anm.&nbsp;2.
+
+<p><a class="note" id="note5.4" href="#ref5.4">5.4</a>)&nbsp;
+<span class="sc">Quibell</span> (a.&nbsp;a.&nbsp;O. p.&nbsp;20) meint,
+daß jeweils ein Spieler einen Löwen,
+der andere eine Löwin genommen habe. Dann habe jeder raten müssen,
+wieviel Kugeln — und wieviel von jeder Farbe — der Gegner in der Hand
+halte, und dem Resultat dieses Ratens entsprechend habe jeder seine Figur
+„um soviel Punkte als er gewonnen hatte“ auf den Windungen der Schlange
+vorwärts rücken dürfen.
+
+<p><a class="note" id="note6.1" href="#ref6.1">6.1</a>)&nbsp;
+<span class="pagenum">p6</span>
+Man möchte an eine Löwenjagd denken — freilich wäre der Leib
+einer Schlange ein etwas merkwürdiges Jagdgefilde!
+
+<p><a class="note" id="note6.2" href="#ref6.2">6.2</a>)&nbsp;
+Wie sie den Verstorbenen zum Gebrauch im Jenseits mitgegeben wurden.
+
+<p><a class="note" id="note6.3" href="#ref6.3">6.3</a>)&nbsp;
+Zahlreiche Bruchstücke von weiteren Schlangenbrettern aus blauer Fayence
+hat Amélineau in den Grabkammern des Königs <i>Prj-ỉb-śn</i> der 2.&nbsp;Dynastie
+bei Abydos gefunden (<span class="sc">Amelineau</span>, Les nouvelles fouilles
+d’Abydos 1897/98,
+S.&nbsp;494f.). Leider sind diese Bruchstücke aber (vgl. ib. pl.&nbsp;47, Nr.&nbsp;8–11) so
+willkürlich aneinandergefügt und „ergänzt“ worden, daß die bei dieser Rekonstruktion
+zustandegekommenen Spielbretter (Abb.&nbsp;7) in ihren Détails nach
+<span class="sc">Amelineau</span>s eigenem Urteil nicht als zuverlässig gelten können.
+Immerhin läßt sich Folgendes erkennen: 1.&nbsp;Die Anordnung der Schlange — Schwanzspitze
+außen, Kopf im Zentrum der Spirale — ist die gleiche wie bei den Brettern A
+und&nbsp;B. Die Zahl der Spiralwindungen dagegen ist größer; es ist möglich,
+daß es bei allen drei Brettern 7&nbsp;solcher Windungen waren. 2.&nbsp;Die vertieften
+Querstreifen, dem Mittelpunkt der Scheibe zustrebend, zeigen sich auch auf
+ihnen. 3.&nbsp;Spuren von einem Griffe sind nur bei Nr.&nbsp;8 zu erkennen, wo ich
+auf der 4.&nbsp;Spiralwindung (vom Rand aus gezählt) eine Durchbohrung zu sehen
+glaube. 4.&nbsp;Das Zentrum scheint nur bei Nr.&nbsp;10 im Original erhalten zu sein.
+Es zeigt einen kleinen freien Raum, neben dem eine merkwürdig gekrümmte
+raupenartige Gestalt erscheint. Der Durchmesser der rekonstruierten Tafeln
+ist (nach S.&nbsp;739, mit Korrektur eines offenbaren Versehens) 20,3&nbsp;cm. — —
+Eine Art kleinen Schlangenbrettes (Abb.&nbsp;8) aus Lapis lazuli (Dm. ca.&nbsp;5,2&nbsp;cm),
+das sich im University College in London befindet, veröffentlicht <span class="sc">Petrie</span>
+in seinen ‘Amulets’ (pl.&nbsp;XII,&nbsp;96<sup>e</sup> und p.&nbsp;25). Es zeigt
+eine vierfach (linksläufig) zusammengeringelte
+Schlange in derselben Anordnung wie die wirklichen Spielbretter,
+aber ohne Querstreifen, und eine Durchbohrung in der zweiten Spiralwindung.
+Es stammt nach <span class="sc">Petrie</span> ebenfalls aus der Frühzeit („prehistoric“).
+
+<p><a class="note" id="note7.1" href="#ref7.1">7.1</a>)&nbsp;
+<span class="pagenum">p7</span>
+Es wurde ‘on the mouth of a pot’ gefunden, vgl. Naqâda and Ballâs, p.&nbsp;42.
+
+<p><a class="note" id="note7.2" href="#ref7.2">7.2</a>)&nbsp;
+Natürlich kein Amulett! — Den Hinweis auf <span class="sc">Petrie</span>, Amulets sowie
+auf die S.&nbsp;6 Anm.&nbsp;3 zitierten Fouilles d’Alydos 1897/98, die mir beide
+in Heidelberg nicht zugänglich sind, verdanke ich <span class="sc">G. Möller</span>.
+
+<p><a class="note" id="note7.3" href="#ref7.3">7.3</a>)&nbsp;
+Über D fehlen genauere Angaben.
+
+<p><a class="note" id="note7.4" href="#ref7.4">7.4</a>)&nbsp;
+Man denkt unwillkürlich an die Darstellungen der von zahlreichen
+Messern durchschnittene Apophisschlange, z.&nbsp;B. Sethosgrab (Mém. Miss.&nbsp;II)
+IV, pl.&nbsp;43
+
+<p><a class="note" id="note7.5" href="#ref7.5">7.5</a>)&nbsp;
+Eine neben dem Kopf der Schlange bei&nbsp;A erkennbare Vogel(?)figur
+fehlt bei B und&nbsp;C.
+
+<p><a class="note" id="note8.1" href="#ref8.1">8.1</a>)&nbsp;
+<span class="pagenum">p8</span>
+Bei B war offenbar der unbearbeitet gelassene Zapfen in diesen Griff
+eingelassen; bei A und C muß der Griff noch ein Stück weit unter den Leib
+der Schlange vorgegriffen haben und war dann an den Durchbohrungsstellen
+mit Stiften befestigt.
+
+<p><a class="note" id="note8.2" href="#ref8.2">8.2</a>)&nbsp;
+Man hielt ihn früher für ein neben dem Spielbrett stehendes Gefäß,
+um das gespielt worden sei; so zuletzt <span class="sc">Erman</span>, Ägypten&nbsp;349.
+
+<p><a class="note" id="note8.3" href="#ref8.3">8.3</a>)&nbsp;
+Dieses hat auf der gleichen Wand — oben in den Beischriften zu den
+Schreibern und zur Gartenszene — eine ganz andere Form.
+
+<p><a class="note" id="note8.4" href="#ref8.4">8.4</a>)&nbsp;
+Den Hinweis auf diese Stellen verdanke ich Sethe.
+
+<p><a class="note" id="note9.1" href="#ref9.1">9.1</a>)&nbsp;
+<span class="pagenum">p9</span>
+In der ersten wird der verstorbene König als „herauskommend als
+<i>mḥn</i>“&#x202F;(?&nbsp;oder: in dem <i>mḥn</i>&#x202F;? aus dem <i>mḥn</i>&#x202F;?)
+bezeichnet (so nach&nbsp;T; die
+Variante bei&nbsp;N ist mir unverständlich); in der zweiten heißt es vom König:
+„du empfängst (oder: empfange doch) diese deine weißen Zähne! (die des?)
+<i>mḥn</i> sind sie&#x202F;(?)“. Vgl.&nbsp;übrigens S.&nbsp;23f.
+
+<p><a class="note" id="note9.2" href="#ref9.2">9.2</a>)&nbsp;
+Mit Voranstellung des nach der Vogelhieroglyphe zu lesenden <hiero>&#x1339B;</hiero>,
+vgl. <span class="sc">Lacau</span>, Recueil 25,&nbsp;149f. [Ich sehe nachträglich, daß
+<span class="sc">Lacau</span> dort (unter&nbsp;10)
+die beiden Worte fragend schon zusammengestellt hat.]
+
+<p><a class="note" id="note9.3" href="#ref9.3">9.3</a>)&nbsp;
+Vgl. die gewöhnliche Redensart <i>ḥꜥb sn.t.</i> „Brettspielen“, z.&nbsp;B. Totb.&nbsp;17,&nbsp;2.
+
+<p><a class="note" id="note9.4" href="#ref9.4">9.4</a>)&nbsp;
+Auszüge bei Champ. Not. I,&nbsp;555ff. Die Inschriften auch in <span class="sc">Brugsch</span>s
+Recueil&nbsp;II, Taf.&nbsp;68 und <span class="sc">Scheil</span>, Tombeau d’Aba
+(Mém. de la Mission, Bd.&nbsp;V), p.&nbsp;633ff., die mit
+<span class="sc">Champollion</span> verglichen den von mir hergestellten Text
+ergeben. <span class="sc">Champollion</span> und <span class="sc">Scheil</span> geben hinter
+<i>mḥn</i> den kugeligen Topf,
+<span class="sc">Brugsch</span> das lange Gefäß.
+
+<p><a class="note" id="note9.5" href="#ref9.5">9.5</a>)&nbsp;
+Anstatt des <i>ś</i> (das <span class="sc">Brugsch</span> und
+<span class="sc">Scheil</span> haben!) ist doch wohl <i>m</i> zu lesen.
+
+<p><a class="note" id="note9.6" href="#ref9.6">9.6</a>)&nbsp;
+Offenbar von dem zweiten <i>mзз</i> abhängig: „er betrachtet das Spielen
+usw.“ Für die Übersetzung siehe S.&nbsp;11 Anm.&nbsp;1.
+
+<p><a class="note" id="note10.1" href="#ref10.1">10.1</a>)&nbsp;
+<span class="pagenum">p10</span>
+Übersetzung auf S.&nbsp;11, Anm.&nbsp;1.
+
+<p><a class="note" id="note10.2" href="#ref10.2">10.2</a>)&nbsp;
+Beide Paare sind abgebildet bei <span class="sc">Wilk., Manners</span> (1878) II,&nbsp;55
+(Abb.&nbsp;9). <span class="sc">Wilkinson</span>s Identifizierung dieses Spieles mit dem
+italienischen „Mora“-Spiel — vgl. auch <span class="sc">Erman</span>, Aeg.&nbsp;349 u.
+Anm.&nbsp;5 —, ist natürlich nicht haltbar.
+
+<p><a class="note" id="note10.3" href="#ref10.3">10.3</a>)&nbsp;
+Es waren also im ganzen&nbsp;10 bei verschiedenen Spielen beschäftigte
+Leute dargestellt. <span class="sc">Scheil</span> (p.&nbsp;634f.) beschreibt nur
+die erste und dritte Gruppe. <span class="sc">Brugsch</span>s Angabe (p.&nbsp;78)
+„deux hommes près d’un nombre de vases“ ist offenbar ganz ungenau.
+
+<p><a class="note" id="note11.1" href="#ref11.1">11.1</a>)&nbsp;
+<span class="pagenum">p11</span>
+Die Beischrift zur fünften Reihe wird <i>śḫmḫ ỉb m ḥꜥb mḥn, m sn.t, m t̰з.w</i>
+zu lesen und „sich erfreuen am <i>mḥn</i>-Spiel, am Brettspiel und an Kugeln“
+zu übersetzen sein. Die Beziehung des „Brettspiels“ auf die dritte Gruppe
+ist klar. Das „sich an Kugeln erfreuen“ würde dann für die 2&nbsp;Paare der
+mittleren Gruppe übrig bleiben, die sich vielleicht mit dem Raten der Anzahl
+von Kugeln beschäftigen, die der Partner in der Hand hält. Schwieriger ist
+die Übersetzung des Schlusses der Beischrift zur Gesamtszene (S.&nbsp;9). Hier
+scheint das <i>m sn.t m t̰з.w</i>, das in der eben besprochenen Beischrift von
+<i>śḫmḫ ỉb</i> abhing, in der Luft zu schweben. Oder konstruiert der Schreiber
+<i>ḥꜥb mḥn</i>, aber <i>ḥꜥb m sn.t</i> (wie das im späteren n.&nbsp;R. die Regel ist)
+und <i>ḥꜥb m t̰з.w</i>&hairsp;? Schließlich
+wäre es auch möglich, daß er das <i>mḥn</i> gar nicht mehr verstanden und
+selbst <i>ḥꜥb m ḥnw</i> („<i>um[?] einen Topf spielen</i>“) gelesen hat; vgl. unten S.&nbsp;14,
+Anm.&nbsp;3. — Die alte Übersetzung von <i>t̰з.w</i> mit „Räuber“ und der Vergleich
+dieses Spieles mit den römischen latrunculi (so <span class="sc">Birch</span>,
+ÄZ&nbsp;4,&nbsp;99; vgl. <span class="sc">Wilkinson, Manners</span> [1878] II,&nbsp;55f.,
+Anm.&nbsp;8) läßt sich nicht aufrecht erhalten.
+
+<p><a class="note" id="note11.2" href="#ref11.2">11.2</a>)&nbsp;
+Die Arm- und Handhaltung der beiden dort scheinbar untätig sitzenden
+Leute gleicht auffallend der des von <span class="sc">Champ.</span> skizzierten Mannes,
+der in den aufeinandergelegten Händen etwas zu verbergen scheint; vgl. das Folgende.
+
+<p><a class="note" id="note12.1" href="#ref12.1">12.1</a>)&nbsp;
+<span class="pagenum">p12</span>
+So nach <span class="sc">Champollion</span>s „deux A“, — was freilich die wohl irrige
+Vorstellung erweckt, als sei auch das <i>mḥn</i>-Brett zweimal vorhanden.
+
+<p><a class="note" id="note12.2" href="#ref12.2">12.2</a>)&nbsp;
+Eine ähnliche Vermutung äußert <span class="sc">Quibell</span> (a.&nbsp;a.&nbsp;O.
+p.&nbsp;20,&nbsp;9), ohne diese Stelle heranzuziehen.
+
+<p><a class="note" id="note13.1" href="#ref13.1">13.1</a>)&nbsp;
+<span class="pagenum">p13</span>
+Sie lauten (nach <span class="sc">Brugsch</span> u. <span class="sc">Scheil</span>)
+bei dem einen Paar: <hiero>
+&#x13334;&#x13430;&#x13079;
+&#x13216;&#x13430;&#x1309D;&#x13431;&#x133E4;
+&#x132AA;&#x13430;&#x13216;
+&#x13250;&#x13430;&#x1308B;
+&#x131CB;&#x13431;&#x13153;&#x13430;&#x13191;
+</hiero>
+„ich sehe (oder: wir sehen&#x202F;?) diese Hand, komm heraus aus ihr (oder: es
+kommt aus ihr heraus?)&#x202F;!“&#x202F;(?) und <hiero>
+&#x13250;&#x13430;&#x1308B;
+&#x13153;
+&#x1309D;&#x13430;&#x133E4;
+&#x132AA;&#x13430;&#x13216;
+&#x133D9;
+&#x133D9;
+&#x13216;&#x13430;&#x133A1;
+</hiero> „komm heraus (oder:
+es kommt heraus?) aus dieser Hand, die ich dir gebe&#x202F;(?)“; bei dem andern:
+<hiero>
+&#x13334;&#x13430;&#x13079;&#x13440;
+&#x13216;&#x13430;&#x133A1;
+&#x13250;&#x13430;&#x1308B;
+&#x131CB;
+&#x13153;
+</hiero> „du siehst, komm heraus!“ (oder: es kommt heraus?)&#x202F;(?).
+
+<p><a class="note" id="note13.2" href="#ref13.2">13.2</a>)&nbsp;
+Vereinzelte Szenen sind auch Gräbern des neuen Reiches entnommen,
+vgl. <span class="sc">Davies</span>, Deir-el-Gebrâwi&nbsp;I, pl.&nbsp;XXV
+die oberste Reihe und das Ende
+der zweiten, sowie p.&nbsp;37. Vgl. auch <span class="sc">Erman</span>,
+ÄZ.&nbsp;52,&nbsp;90ff.
+
+<p><a class="note" id="note13.3" href="#ref13.3">13.3</a>)&nbsp;
+Vgl. <span class="sc">Davies</span>, a.&nbsp;a.&nbsp;O.&nbsp;I, p.&nbsp;1 und&nbsp;36ff.
+und pl.&nbsp;XXIVf.
+
+<p><a class="note" id="note14.1" href="#ref14.1">14.1</a>)&nbsp;
+<span class="pagenum">p14</span>
+Sie werden auf der stark zerstörten Westwand gestanden haben, vgl.
+<span class="sc">Davies</span>, a.&nbsp;a.&nbsp;O.&nbsp;I, pl.&nbsp;II,&nbsp;VIII–X
+und p.&nbsp;14.
+
+<p><a class="note" id="note14.2" href="#ref14.2">14.2</a>)&nbsp;
+Dafür sprechen die erwähnten Reden der Spieler, die Schreibung von
+<i>t̰з.w</i> „Kugeln“, vor allem aber die Zeichnung der Tänzer und Tänzerinnen.
+Beweisend sind die <span class="sc">Champ.</span> Not.&nbsp;I,&nbsp;555 skizzierten
+Figurentänze (vgl. <span class="sc">L. Klebs</span>, Reliefs des
+a.&nbsp;R. S.&nbsp;110,&nbsp;2), die so nach dem alten Reiche nicht mehr vorkommen.
+
+<p><a class="note" id="note14.3" href="#ref14.3">14.3</a>)&nbsp;
+Es scheint fast als habe schon er es für ein Gefäß gehalten, und als
+habe ihm bei seiner Schreibung von <i>mḥn</i> das Wort <i>ḥnw</i> „Gefäß“
+vorgeschwebt. Vgl. oben S.&nbsp;11, Anm.&nbsp;1.
+
+<p><a class="note" id="note14.4" href="#ref14.4">14.4</a>)&nbsp;
+Für das Folgende konnte ich meine eigenen, durch einige Zitate von
+Prof. <span class="sc">Spiegelberg</span> bereicherten Sammlungen durch das Material
+des Berliner Wörterbuches ergänzen. Für mehrfache Mitteilungen aus diesem Material
+habe ich <span class="sc">H. Grapow</span> für seine bereitwillige Hilfe zu danken.
+
+<p><a class="note" id="note14.5" href="#ref14.5">14.5</a>)&nbsp;
+Im „Buch der Pforten“ fährt der Sonnengott von Anfang an unter
+dem Schutze des <i>Mḥn</i>, der hier immer <em>über</em> den Baldachin, unter dem Rêꜥ
+steht, sich hinwegringelnd gezeichnet ist: <span class="sc">Bonomi-Sharpe</span>,
+Alab. Sarc. pl.&nbsp;3ff. Mém. Miss. III, Blatt&nbsp;30.<!--sic--> 33.
+
+<p><a class="note" id="note15.1" href="#ref15.1">15.1</a>)&nbsp;
+<span class="pagenum">p15</span>
+Vgl. die Darstellungen, z.&nbsp;B. im Grabe Sethos des Ersten: Mém. Miss.
+II, II,4; IV, 2.5.11. — Eine späte Darstellung z.&nbsp;B. <span class="sc">Hawkins</span>,
+Belmore tablets Nr.&nbsp;16.
+
+<p><a class="note" id="note15.2" href="#ref15.2">15.2</a>)&nbsp;
+Totb. 64,&nbsp;45 hat Aa <i>ỉj.n.j r mзз Rꜥ</i>, die Varianten dagegen setzen
+statt <i>Rꜥ</i> ein: <i>ỉmj mḥn.f</i>. Vgl. auch Pap. Berlin 3049, 7,&nbsp;4.
+Sethosgrab IV,&nbsp;47. <span class="sc">Davies-Gardiner</span>,
+Tomb of Amenemhêt pl.&nbsp;37 [und&nbsp;42], Horizontalzeile. —
+Auch der Spruch Totb.&nbsp;131, der dem Verstorbenen das Einsteigen in das
+Schiff des Sonnengottes ermöglichen soll, erwähnt den <i>Mḥn</i>, dem hier eine
+Dauer von „Millionen, ja 2&nbsp;Millionen von Jahren“ zugeschrieben zu werden
+scheint. Vgl. <span class="sc">Budge</span>, Book of the Dead p.&nbsp;287.
+<span class="sc">Greenfield</span> Pap. pl.&nbsp;26,&nbsp;8.
+<span class="sc">Davies-Gardiner</span>, Tomb of Amenemhêt pl.&nbsp;42.
+Pap. of Hunefer&nbsp;etc. sheet&nbsp;17.
+<span class="sc">Naville</span>, Pap. funer. de la 21<sup>me</sup>&nbsp;Dyn.&nbsp;II
+pl.&nbsp;39. Leps. Totb.&nbsp;54. Die einzige
+erhaltene Vignette zu diesem Spruche (<span class="sc">Greenfield</span> Pap.) zeigt das
+Sonnenschiff, in ihm auf einem Untersatz die von der „Uräusschlange“
+<nobr>(<span class="long">=</span> <i>mḥn</i>?!</nobr>
+vgl. unten S.&nbsp;21, Anm.&nbsp;2) umringelte Sonnenscheibe, vor ihr ein Gestell mit
+Opfergaben. — Vgl. auch den Amonshymnus Berlin Pap.&nbsp;3056, 7,&nbsp;11 (Dyn.&nbsp;22),
+wo von dem „<i>Mḥn</i> in deiner Kapelle“ (<i>mḥn ỉmj kзj.k</i>) die Rede ist.
+
+<p><a class="note" id="note15.3" href="#ref15.3">15.3</a>)&nbsp;
+So nach Totb.&nbsp;168D (<span class="sc">Budge</span>, Book of the Dead Text p.&nbsp;434),
+und zwar in der zwölften <i>ḳrr.t</i>.
+
+<p><a class="note" id="note15.4" href="#ref15.4">15.4</a>)&nbsp;
+Sethosgrab IV,&nbsp;48.
+
+<p><a class="note" id="note16.1" href="#ref16.1">16.1</a>)&nbsp;
+<span class="pagenum">p16</span>
+<span title="Das heißt">D.&nbsp;h.</span> „der Unterwelt“, im Gegensatz
+zu dem aus den Regionen der
+Götter kommenden <i>Mḥn</i>, den Isis mitbringt? Vgl. S.&nbsp;17f.
+
+<p><a class="note" id="note16.2" href="#ref16.2">16.2</a>)&nbsp;
+Sethosgrab IV,&nbsp;47.
+
+<p><a class="note" id="note16.3" href="#ref16.3">16.3</a>)&nbsp;
+Der Vorderste von ihnen heißt <i>Mḥnj</i>!
+
+<p><a class="note" id="note16.4" href="#ref16.4">16.4</a>)&nbsp;
+Sethosgrab II, 23.&nbsp;25.
+
+<p><a class="note" id="note16.5" href="#ref16.5">16.5</a>)&nbsp;
+<span class="sc">Bonomi-Sharpe</span>, Alab. Sarcoph. pl.&nbsp;X.
+
+<p><a class="note" id="note16.6" href="#ref16.6">16.6</a>)&nbsp;
+<span class="sc">Piehl</span>, Inscr. II, CXXVI&nbsp;ζ.
+
+<p><a class="note" id="note16.7" href="#ref16.7">16.7</a>)&nbsp;
+<span class="sc">Piehl</span> (a.&nbsp;a.&nbsp;O. S.&nbsp;85,&nbsp;4) vergleicht
+den Gott <i>Mḥwn.w</i>. <span class="sc">Sharpe</span>, Inscr.
+I,&nbsp;78 <nobr>(<span class="long">=</span> Brit.</nobr> Mus. Hierogl.
+Texts II,&nbsp;5), 15f., der aber nicht in diesen Zusammenhang
+zu gehören scheint. — Eine Beschreibung der Darstellung des
+<i>mḥn</i> gibt <span class="sc">Piehl</span> nicht.
+
+<p><a class="note" id="note16.8" href="#ref16.8">16.8</a>)&nbsp;
+Der <i>Mḥn</i> des Nachtschiffes der Sonne wird auch in ptolemäisch-römischen
+Texten noch häufig erwähnt, so z.&nbsp;B. Mar. Dend. II,&nbsp;49. III,&nbsp;44.&nbsp;73a.
+IV,&nbsp;65 und öfters.
+
+<p><a class="note" id="note16.9" href="#ref16.9">16.9</a>)&nbsp;
+Die aus zwei ineinander gezeichneten Kreisen bestehende Hieroglyphe
+findet sich sonst als Zeichen für Worte, die einen Ring o.&nbsp;ä. bedeuten, z.&nbsp;B.
+für <i>ỉwꜥw</i> Ring, Erman Gr.<sup>3</sup> S.&nbsp;71. Wie mir <span class="sc">Sethe</span>
+mitteilt, begegnet er auch
+in einer Variante von <i>dbn</i> „umkreisen“.
+
+<p><a class="note" id="note16.10" href="#ref16.10">16.10</a>)&nbsp;
+<span class="sc">Lacau</span>, Sarcoph. I,&nbsp;175f. und pl.&nbsp;XXV
+(Kairo Nr.&nbsp;28&#x202F;083). Der Sarg stammt aus El-Bersche.
+
+<p><a class="note" id="note17.1" href="#ref17.1">17.1</a>)&nbsp;
+<span class="pagenum">p17</span>
+So werden die Zeichen doch wohl zusammengehören; da das <i>ꜥnḫ</i> in
+der Hand des Gottes den Raum verengt, sind die drei oberen Zeichen gegen
+die drei anderen etwas nach links verschoben worden.
+
+<p><a class="note" id="note17.2" href="#ref17.2">17.2</a>)&nbsp;
+Aus der Zeit vor dem n.&nbsp;R. kenne ich ägyptische en face Zeichnungen
+— außer den Hieroglyphen <i>ḥr</i> und <i>m</i>, den Köpfen der kuhohrigen Hathor und
+den Tierköpfen an den Enden der „Zauberstäbe“ — sonst nur auf den zuletzt
+erwähnten als Amulette verwendeten Elfenbeinstäben des m.&nbsp;R.
+(P.&nbsp;S. B.&nbsp;A. 27&nbsp;[1905], 130ff. 297ff.&emsp;28&nbsp;[1906], 159ff.),
+auf denen sowohl der schlangenhaltende
+„Bes“ (häufig) wie auch eine nackte weibliche Gottheit (P.&nbsp;S. B.&nbsp;A. 27, 152ff.
+pl.&nbsp;VII <span class="long">=</span>&nbsp;Berlin&nbsp;6709 und 28,&nbsp;164f. pl.&nbsp;VI,
+Nr.&nbsp;59; vgl. die Holzstatuette
+einer nackten Schlangen haltenden Göttin mit Löwenkopf <span class="sc">Quibell</span>, Ramess.
+pl.&nbsp;3 und <span class="sc">Hall</span>, Journ. of Eg. Arch.&nbsp;I, pl.&nbsp;34)
+von vorne gesehen dargestellt sind; vgl. auch P.&nbsp;S. B.&nbsp;A. 27,&nbsp;152ff.
+pl.&nbsp;IV <nobr>(<span class="long">=</span> Berlin 14207)</nobr> die zerstörte
+Figur neben dem „Bes.“-Beispiele von en face Zeichnungen des n.&nbsp;R. stellt
+v.&nbsp;<span class="sc">Bissing</span>, Denkmäler, Text zu Tafel&nbsp;79f., Anm.&nbsp;31,
+zusammen. Vgl. jetzt auch <span class="sc">Schäfer</span>, Von ägyptischer Kunst, S.&nbsp;144f.
+
+<p><a class="note" id="note17.3" href="#ref17.3">17.3</a>)&nbsp;
+So wird mit <span class="sc">Sethe</span> zu übersetzen sein; „Alleinherr“ oder „einziger
+Herr“ ist Beiname des Sonnengottes.
+
+<p><a class="note" id="note17.4" href="#ref17.4">17.4</a>)&nbsp;
+Von dem Dazwischenliegenden gibt <span class="sc">Lacau</span> leider keine hieroglyphische
+Umschrift, und auf der Photographie (pl.&nbsp;XXV) sind die winzigen Zeichen
+selbst durch ein gutes Vergrößerungsglas nicht mit völliger Sicherheit zu lesen.
+Es wäre recht wünschenswert, daß der interessante Text bald in extenso
+publiziert würde.
+
+<p><a class="note" id="note18.1" href="#ref18.1">18.1</a>)&nbsp;
+<span class="pagenum">p18</span>
+Offenbar der Besitzer des Sarges.
+
+<p><a class="note" id="note18.2" href="#ref18.2">18.2</a>)&nbsp;
+Fehlt ein <i>m</i>? Die folgenden Worte, die den Spruch abschließen,
+wurden sonst ohne jede Verbindung bleiben. — Ich vermute, daß dem Toten
+hier verheißen wurde, mit der Hilfe des <i>Mḥn</i>, den Sonnengott auf seiner
+Unterweltsfahrt ewig zu begleiten. Die „Stätte, die jene Tore bewacht“
+(<span title="das heißt">d.&nbsp;h.</span> die
+Tore der 12&nbsp;<i>ḳrr.t</i>), wäre das Sonnenschiff, genauer die Nachtbarke,
+<i>mśkt.t</i>.
+
+<p><a class="note" id="note18.3" href="#ref18.3">18.3</a>)&nbsp;
+Die „Stätte des Gottes des 9.&nbsp;Tages“?? — Sollte die „Stätte der
+Neunheit des Rêꜥ“ gemeint sein? Der gleiche merkwürdige Ausdruck wird
+<span class="sc">Lacau</span> S.&nbsp;175 noch zweimal in anderem Zusammenhange erwähnt.
+
+<p><a class="note" id="note18.4" href="#ref18.4">18.4</a>)&nbsp;
+Die Hieroglyphe „Jahr“ fehlt auf den Hieroglyphen für „Million“,
+muß aber natürlich ergänzt werden. Vgl. die Inschrift auf dem Thron des 
+Gottes und S.&nbsp;19. Oder sollte — wie <span class="sc">Sethe</span> mir vorschlägt —
+„in Unendlichkeit auf Unendlichkeit“ zu übersetzen und dies auf „die unendlich
+vielen Ringe, die um den <i>mḥn</i>-Gott gezogen sind“ zu beziehen sein?
+
+<p><a class="note" id="note18.5" href="#ref18.5">18.5</a>)&nbsp;
+Vgl. oben S.&nbsp;15, Anm.&nbsp;2. — Im Totenpapyrus der <i>Nsj-tз-nb.t-ỉšr.w</i>
+(Dyn.&nbsp;21) wird übrigens der <i>Mḥn</i> im 131.&nbsp;Spruch ebenfalls nicht mit dem
+Bild einer Schlange, sondern mit dem eines Kreises — allerdings ohne Innenkreis —
+determiniert. Vgl. <span class="sc">Budge</span>, Greenfield Pap. pl.&nbsp;26,&nbsp;8.
+(Statt <i>mḥn</i> hat
+der Kopist dort irrig <i>mḥ</i> „Elle“ geschrieben!) Ich möchte daraus schließen,
+daß diese Abschrift auf ein Exemplar des m.&nbsp;R. zurückgeht.
+
+<p><a class="note" id="note19.1" href="#ref19.1">19.1</a>)&nbsp;
+<span class="pagenum">p19</span>
+Sollte Horus in dem Texte des mittl. Reiches als Sonnengott gedacht
+sein, dem seine Mutter Isis, die Himmelsgöttin (daher das Schiff, in dem er
+fährt, als Schiff der Isis bezeichnet!?), zu Hilfe kommt? Dann wäre der <i>nb wꜥj</i>
+mit Horus identisch. — Daß die Vorstellungen des Amduat auf sehr viel ältere
+Zeit zurückgehen, hat man längst vermutet, vgl. <span class="sc">Jéquier</span>,
+Le livre de ce qu’il y a dans l’Hadès p.&nbsp;16.
+
+<p><a class="note" id="note19.2" href="#ref19.2">19.2</a>)&nbsp;
+Vgl. oben S.&nbsp;15, Anm.&nbsp;2. — Das Wort <i>ḥḥ</i> wird hier, wie der Dual
+zeigt, noch nicht in der abgeblaßten Bedeutung gebraucht, die es sonst seit
+dem n.&nbsp;R. gewöhnlich hat, vgl. <span class="sc">Sethe</span>, Zahlworte, S.&nbsp;11ff.
+
+<p><a class="note" id="note19.3" href="#ref19.3">19.3</a>)&nbsp;
+Z.&nbsp;B. Totb. 64,&nbsp;45 nach Ca. Sethosgrab IV,&nbsp;45. <span class="sc">Piehl</span>,
+Inscr. II,&nbsp;126ζ.
+Edfu, Rochem. I,&nbsp;69. Mar. Dend. III,&nbsp;44. — Die gewöhnliche „Uräusschlange“
+nur in dem späthieratischen Text Berlin 3056,&nbsp;7,&nbsp;11 (Dyn.&nbsp;22).
+
+<p><a class="note" id="note19.4" href="#ref19.4">19.4</a>)&nbsp;
+Sethosgrab IV,&nbsp;43 in der Beischrift neben der Schlange.
+
+<p><a class="note" id="note20.1" href="#ref20.1">20.1</a>)&nbsp;
+<span class="pagenum">p20</span>
+Der sich in den semitischen Sprachen in ähnlicher Bedeutung m.&nbsp;W.
+nicht findet. — <span class="sc">Littmann</span> macht mich auf arabisch
+&#x62D;&#x646;&#x627; und &#x62D;&#x646;&#x649; „biegen,
+krümmen“ aufmerksam, wovon <i>mḥn</i> <span title="eventuell">event.</span>
+eine denominative Bildung sein könnte. Vgl. S.&nbsp;23, Anm.&nbsp;9.
+
+<p><a class="note" id="note20.2" href="#ref20.2">20.2</a>)&nbsp;
+Unser „sich ringeln“ und das äg. <i>mḥn</i> decken sich allerdings nicht
+vollständig. Nach den Schreibungen mit dem Kreise und sogar mit dem
+<i>dbn</i>-Zeichen (Ann. du Serv. V,&nbsp;239; <span class="sc">Chassinat-Palanques</span>,
+Fouilles d’Assiout, S.&nbsp;93)
+scheint die Bedeutung von <i>mḥn</i> der des „umkreisens“, „im Kreise umgebens“
+näher zu stehen als das deutsche „sich ringeln“. Vgl. auch Darstellungen wie
+<span class="sc">Bonomi-Sharpe</span>, Alab. Sarc. pl.&nbsp;5, wo die <i>mḥn</i>-Schlange
+den als Skarabäus erscheinende Sonnengott von allen Seiten umgibt.
+
+<p><a class="note" id="note20.3" href="#ref20.3">20.3</a>)&nbsp;
+Das Zeichen hinter <i>mḥn</i> sieht (ob zufällig?) etwas anders aus als die
+Uräusschlangen.
+
+<p><a class="note" id="note20.4" href="#ref20.4">20.4</a>)&nbsp;
+Die Schreibung <i>nз</i> für dativisches <i>n</i> auch bei
+<span class="sc">Davies</span>, Amarna&nbsp;VI,
+XXX links unten: <i>ʾr.tw nhm nз nm</i> „für wen jubelt man?“ Antwort: „Man
+jubelt für (<i>n</i>) den „Gottesvater“ Eje und für Teje“.
+
+<p><a class="note" id="note20.5" href="#ref20.5">20.5</a>)&nbsp;
+Ähnlich <span class="sc">Dendera</span>, Osiriszimmer&nbsp;1, unveröffentlicht
+(nach Berlin WB.). — Ein abgeleitetes Verbum <i>mḥntj</i>, das
+<span class="sc">Junker</span> (Gramm. der Denderatexte
+S.&nbsp;87) mit Fragezeichen annimmt, hat wohl nicht existiert. Wenn Mar. Dend.
+I,&nbsp;11 wirklich ein Verbum vorliegt, wird (trotz der Schreibung <i>mḥn.t.</i>)
+<i>mḥn.n</i> „wir umwinden“ zu lesen sein.
+
+<p><a class="note" id="note20.6" href="#ref20.6">20.6</a>)&nbsp;
+Etwa eine partizipiale Bildung; über die Vokalisation des Wortes
+wissen wir nichts. — Wie ich nachträglich sehe, übersetzt <span class="sc">Gardiner</span>
+(P.&nbsp;S. B.&nbsp;A. 1915, 256) den Namen <i>Mḥn</i> durch „encircler“, vgl. Anm.&nbsp;2.
+
+<p><a class="note" id="note21.1" href="#ref21.1">21.1</a>)&nbsp;
+<span class="pagenum">p21</span>
+Ein später Text wie <span class="sc">Sharpe</span>, Inscr. II,&nbsp;10.&nbsp;16
+schreibt das <i>.t</i> allerdings
+auch ohne die Schlange, offenbar durch die aus dem Hieratischen geläufigen
+Schreibungen beeinflußt. — Berlin Pap. 3050, 3.&nbsp;1 (Dyn.&nbsp;22) wird <i>mḥn.t</i> als
+Femininum konstruiert (<i>ʾś.t.ś</i>), doch wird hier die Uräusschlange gemeint sein;
+vgl. das Folgende. — Eine Malerei auf einem mumienförmigen Sarge des
+späteren neuen Reiches zeigt uns allerdings eine Schlangen-<i>Göttin</i> <i>Mḥn.t</i>, die
+einmal den Toten an der Hand nimmt und ihn dem Osiris „diesem großen
+Gotte in der Dwз.t“ zuführt, ein anderesmal dem vor der Göttin Hathor
+Stehenden schützend die Hand auflegt, „um ihn sich vereinigen zu lassen mit
+den Göttern des Totenreiches“ (Bibl. égyptol. IV, pl.&nbsp;I u.&nbsp;II). Hier erscheint
+also eine Schlangengöttin <i>Mḥn.t</i> als Beschützerin im Totenreich — ganz
+parallel der männlichen Schlangengottheit <i>Mḥn</i>, die den Sonnengott auf seiner
+Fahrt durch das Totenreich beschützt.
+
+<p><a class="note" id="note21.2" href="#ref21.2">21.2</a>)&nbsp;
+<span class="sc">Düm.</span> Hist. Inschr. II,&nbsp;43,&nbsp;5f. (Zeit Sethos des Ersten).
+<span class="sc">Dümichen</span> gibt
+allerdings die männliche Form, das folgende <i>ḥr.t</i> zeigt aber, daß ein Femininum
+gemeint ist. Ähnlich im Grab des Zai (Dyn.&nbsp;19, unveröffentlicht): <i>mḥn wr.t</i>.
+Vgl. auch <span class="sc">Sethe</span>, Urk. IV, 951,&nbsp;10, wo, wenn die Ergänzung
+richtig ist, die
+Uräusschlange als Maskulinum behandelt wäre. Aber auch andere Ergänzungen
+sind möglich.
+
+<p><a class="note" id="note21.3" href="#ref21.3">21.3</a>)&nbsp;
+Z.&nbsp;B. <span class="sc">Brugsch</span>, Thes. 270.&nbsp;271.
+<span class="sc">Sethe</span>, Urk. II, 146,&nbsp;1.
+Edfu ed. Rochem. I, 312.&nbsp;574. II,&nbsp;15.
+<span class="sc">Düm.</span> Geogr. Inschr. III,&nbsp;70. IV,&nbsp;118.
+
+<p><a class="note" id="note22.1" href="#ref22.1">22.1</a>)&nbsp;
+<span class="pagenum">p22</span>
+„<i>Mḥn.t</i> .&nbsp;.&nbsp;., die Himmel und Erde mit [ihrer] Schönheit erfüllt (<i>mḥ</i>)."
+
+<p><a class="note" id="note22.2" href="#ref22.2">22.2</a>)&nbsp;
+Vgl. die zwei Uräen (<i>ỉꜥr.t</i>) Pyr.&nbsp;1287b. Darstellungen des Königs mit
+zwei Uräen scheinen allerdings erst aus der 18.&nbsp;Dyn. bekannt zu sein, vgl.
+<span class="sc">Schäfer</span>, ÄZ. 55,&nbsp;44f.
+
+<p><a class="note" id="note22.3" href="#ref22.3">22.3</a>)&nbsp;
+Sage vom Sonnenauge (Untersuchungen&nbsp;V), S.&nbsp;13 u. Anm.&nbsp;2.
+
+<p><a class="note" id="note22.4" href="#ref22.4">22.4</a>)&nbsp;
+So in dem alten Liede bei Erman, Hymnen an das Diadem 7,&nbsp;3 u.&nbsp;4 (S.&nbsp;34).
+
+<p><a class="note" id="note22.5" href="#ref22.5">22.5</a>)&nbsp;
+Z.&nbsp;B. Mar. Dend. III,&nbsp;77c.
+
+<p><a class="note" id="note22.6" href="#ref22.6">22.6</a>)&nbsp;
+<span class="sc">Brugsch</span>, Thes. III, 637.&nbsp;689. Dict. géogr.&nbsp;1366;
+vgl. <span class="sc">Sethe</span> ÄZ.&nbsp;44, 28f.
+und Anm.&nbsp;1 und Sage vom Sonnenauge S.&nbsp;13.
+<span class="sc">Erman</span> ÄZ. 46,&nbsp;106.
+
+<p><a class="note" id="note22.7" href="#ref22.7">22.7</a>)&nbsp;
+So nach <span class="sc">Sethe</span>.
+
+<p><a class="note" id="note22.8" href="#ref22.8">22.8</a>)&nbsp;
+Vgl. <span class="sc">Erman</span>, Gramm.<sup>3</sup> §&#x202F;236.
+
+<p><a class="note" id="note22.9" href="#ref22.9">22.9</a>)&nbsp;
+Der Vollständigkeit halber seien noch 3&nbsp;weitere Ableitungen vom
+Stamme <i>mḥn</i> angeführt: 1.&nbsp;<i>mḥn.j.t</i> <span class="sc">Erman</span>,
+Hymnen 8,&nbsp;4 (S.&nbsp;35) (als Bezeichnung
+der Uräusschlange); Totb.&nbsp;168 (Brit. Mus.&nbsp;10478),
+<span class="sc">Budge</span>, B. Dead Text,
+p.&nbsp;433 (als Name einer Schlange, die in der 11.&nbsp;<i>ḳrr-t</i> der Unterwelt haust;
+unmittelbar darauf werden die „in der <i>Mḥnj.t</i> befindlichen [Götter] erwähnt;
+es ist also auch hier an eine mehrfach geringelte Schlange gedacht, von deren
+Windungen die betreffenden Götter umschlossen werden). 2.&nbsp;<i>mḥn.w.t</i>
+<span class="sc">Brugsch</span>,
+Oase el Chargeh, Taf.&nbsp;XXVI,&nbsp;29f. (als Bezeichnung der Uräusschlange: „Die
+M. ist auf deinem Haupte in Buto“, Zeit Darius des Zweiten). 3.&nbsp;<i>mḥnj</i>
+Sethosgrab II,&nbsp;25 (der Erste von den Trägern der Schlange <i>mḥn-tз</i>, vgl. oben
+S.&nbsp;16 Anm.&nbsp;3); Edfu, ed. Rochem. I,&nbsp;74 (als Beiname des den Himmelsozean
+durchfahrenden Horus von Edfu). Diese letzte Bildung ist offenbar eine Nisbe zu
+dem Namen der <i>Mḥn</i>-Schlange und bezeichnet den Betreffenden als „zum
+<i>Mḥn</i> gehörig". <i>Mḥn.j.t</i> könnte das Femininum dazu sein; dann würde
+Erman, Hymnen 8,&nbsp;4 die Uräusschlange als „die zum <i>Mḥn</i> gehörige“ bezeichnet
+und die spätere Form <i>Mḥn.t</i> für den Uräus könnte eine defektive
+Schreibung dieses Namens sein. Sachlich freilich paßt diese Bezeichnung
+nicht gut. Sollte <i>Mḥnj.t</i> etwa einfach als Femininum zu <i>Mḥn</i> und dieses
+als defektive Schreibung für *<i>Mḥnj</i> anzusehen sein
+(vgl. dann S.&nbsp;20, Anm.&nbsp;1)?
+Dazu wäre dann auch die späte Form <i>Mḥnw.t</i> zu stellen, die andernfalls als
+schlechte Variante zu <i>Mḥn.t</i> aufgefaßt werden müßte.
+
+<p><a class="note" id="note23.1" href="#ref23.1">23.1</a>)&nbsp;
+<span class="pagenum">p23</span>
+Daß das Wort <i>mḥn</i> und seine Ableitungen — wo sie lautlich ausgeschrieben
+sind — seit dem m.&nbsp;R. fast immer [die einzigen Ausnahmen sind
+Ann. Serv. V,&nbsp;239 und <span class="sc">Chassinat-Palanques</span>, Fouilles d’Assiout
+p.&nbsp;93 aus dem m.&nbsp;R.] mit dem Zeichen <hiero>&#x13396;</hiero>
+geschrieben werden, darf man gegen die hier
+vollzogene Identifizierung nicht ins Feld führen. Derartige orthographische
+Neuerungen finden sich auch sonst. — Das alte Wortzeichen für <i>mḥn</i>, das
+Spielbrett mit der zusammengeringelten Schlange, scheint um dieselbe Zeit,
+in der das Spiel selbst außer Gebrauch kam, also um das Ende des a.&nbsp;R.,
+aus der ägyptischen Schrift verschwunden zu sein. Da aber das Wort <i>mḥn</i>
+samt seinen Ableitungen der Sprache verblieb, so mußte für sie ein anderes
+Zeichen gewählt werden. Das m.&nbsp;R. verwendet wechselnd die auch sonst
+gebräuchlichen Zeichen <hiero>&#x131F3;</hiero> und <hiero>&#x13133;</hiero>.
+Erst im n.&nbsp;R. finden wir, offenbar als
+eine Neuschöpfung, das der Inschriften der älteren Zeit fehlende Zeichen der
+mehrfach geringelten Schlange (vgl. S.&nbsp;19), das sich bis in die Ptolemäerzeit
+hinein (z.&nbsp;B. Edfu, ed. Rochem. I,&nbsp;574. Mar. Dend. III,&nbsp;47c.&nbsp;d.
+IV,&nbsp;65 oben Z.&nbsp;4 u.&nbsp;oft) als Wortzeichen für <i>mḥn</i> in Gebrauch
+findet. Es ist vielleicht
+nicht zufällig, daß dieses Zeichen, das nicht zum alten Bestande des
+Hieroglyphenschatzes gehört, in seinen Formen auffallend stark variiert.
+
+<p><a class="note" id="note23.2" href="#ref23.2">23.2</a>)&nbsp;
+Vgl. Pyr.&nbsp;442b die „Schlange (<i>ḥfзw</i>), die aus der Erde herauskommt
+(<i>prj</i>)“.
+
+<p><a class="note" id="note24.1" href="#ref24.1">24.1</a>)&nbsp;
+<span class="pagenum">p24</span>
+Der folgende Satz heißt: <i>pẖr.w ḥз.śn m šśr m rn.śn pw n šśr</i> „die
+umkreist werden durch einen Pfeil, in diesem ihrem Namen „Pfeil“&#x202F;(?)“.
+Da beide Sätze in keinem ersichtlichen Zusammenhang weder zu einander
+noch zum Vorhergehenden oder Nachfolgenden stehen, ist ihr Vertändnis
+außerordentlich erschwert. Ist Pyr.&nbsp;443a zu vergleichen? — Vgl. auch den
+Schluß von Totb.&nbsp;131.
+
+<p><a class="note" id="note24.2" href="#ref24.2">24.2</a>)&nbsp;
+Naville, Totb. 172,&nbsp;16f. (Nach Aa, also Dyn.&nbsp;18.) Der Spruch
+scheint sonst nirgends erhalten zu sein.
+
+<p><a class="note" id="note24.3" href="#ref24.3">24.3</a>)&nbsp;
+Das <i>.w</i> beweist, daß ein Plural vorliegt; eine Schreibung des Singulars
+von <i>ỉbḥ</i> „Zahn“ mit schließendem <i>.w</i> ist, wie mir
+<span class="sc">Grapow</span> mitteilt, nach Ausweis des
+Berl.&nbsp;Wörterbuchs nicht zu belegen.
+
+<p><a class="note" id="note24.4" href="#ref24.4">24.4</a>)&nbsp;
+Wörtlich: die beiden Horus.
+
+<p><a class="note" id="note24.5" href="#ref24.5">24.5</a>)&nbsp;
+Es ist die Frage, wie nach <i>tpj .&nbsp;.&nbsp;.</i> zu ergänzen ist.
+<span class="sc">H.&nbsp;Grapow</span>, der
+mich zuerst auf diese Totenbuchstelle hinwies, will die Pluralstiche ergänzen
+und vergleicht das so erhaltene <i>tpj.w</i> mit Pyr.&nbsp;443a, wo <i>tpj.w rз</i>
+(<i>tpj.w</i> mit
+dem dreimal gesetzten Zeichen des Dolches geschrieben!) — was auch immer
+dies heißen mag — als Bezeichnung für die Giftzähne einer Schlange vorkommt.
+Statt <i>tpj.w rз</i> wären die Zähne des <i>mḥn</i> hier (falls nicht die Auslassung von
+<i>rз</i> angenommen werden soll!), in abgekürzter Form, einfach <i>tpj.w</i> genannt. —
+Ich weiß diese mich nicht völlig befriedigende Erklärung durch keine bessere
+zu ersetzen. Das Entscheidende bleibt, daß mit den <i>tpj.w</i>&#x202F;(?) offenbar nur
+die Zähne des <i>mḥn</i> gemeint sein können.
+
+<p><a class="note" id="note25.1" href="#ref25.1">25.1</a>)&nbsp;
+<span class="pagenum">p25</span>
+Siehe oben S.&nbsp;24.
+
+<p><a class="note" id="note25.2" href="#ref25.2">25.2</a>)&nbsp;
+In der Zahl der Spieler werden wir keine Schwierigkeit sehen dürfen.
+Das „Schlangenspiel“ werden, je nach Bedarf, zwei (so hier), vier (vgl. S.&nbsp;11)
+oder 6&nbsp;Spieler (vgl. S.&nbsp;5) haben spielen können.
+
+<p><a class="note" id="note26.1" href="#ref26.1">26.1</a>)&nbsp;
+<span class="pagenum">p26</span>
+Ich kenne keine Stelle der älteren ägyptischen Literatur, in der vom
+Spielen „um etwas“ die Rede wäre. In der bekannten Setnestelle (Kh. IV,&nbsp;28),
+wo um das Zauberbuch gespielt wird, steht allerdings die Praeposition <i>r</i>,
+nicht <i>m</i> (vgl. <span class="sc">Griffith</span>, Stories p.&nbsp;117 und
+<span class="sc">Spiegelberg</span>, Petubastisroman,
+Glossar Nr.&nbsp;340), aber damit braucht die Frage für die ältere Zeit noch nicht
+entschieden zu sein. Auch bleibt die Möglichkeit, daß zwei verschiedene Konstruktionen
+gleichzeitig in Gebrauch waren. Wir wissen über diese Dinge
+doch noch zu wenig, um ein abschließendes Urteil fällen zu können. „Er
+machte mich <em>zum</em> Vorsteher“ wird in einer Inschrift der 18.&nbsp;Dyn. (Urk.&nbsp;IV
+150f.) fast in einem Atemzuge dreimal verschieden ausgedrückt: erst durch
+den Akkusativ (150,&nbsp;13), dann durch <i>m</i> (150,&nbsp;16), dann durch <i>r</i>
+(151,&nbsp;1)!
+
+<p><a class="note" id="note26.2" href="#ref26.2">26.2</a>)&nbsp;
+Von dem Ausbrechen von Schlangenzähnen, mit deren Gift Pfeilspitzen
+getränkt werden sollen, scheint Pyr.&nbsp;443a die Rede zu sein.
+
+<p><a class="note" id="note26.3" href="#ref26.3">26.3</a>)&nbsp;
+Theoretisch wäre es ja möglich, daß Horus und Seth nicht gegen
+einander, sondern gemeinsam gegen den <i>Mḥn</i> gespielt hätten — aber viel
+Wahrscheinliches scheint mir diese Möglichkeit nicht zu haben.
+
+<p><a class="note" id="note26.4" href="#ref26.4">26.4</a>)&nbsp;
+Hierogl. Umschrift: Rec. de trav. 16,&nbsp;129. Ich konnte dazu eine mir
+freundlicherweise zur Verfügung gestellte Abschrift von Prof.
+<span class="sc">Spiegelberg</span>
+vorgleichen. Ein fast gleichlautender Text befindet sich in Turin, vgl.
+<span class="sc">Seyffarth</span>, Beiträge zur Kenntnis der Literatur .&nbsp;.&nbsp;.
+des alten Ägypten (Leipzig 1833), Heft&nbsp;2–5, Tafel&nbsp;III.
+
+<p><a class="note" id="note27.1" href="#ref27.1">27.1</a>)&nbsp;
+<span class="pagenum">p27</span>
+LD Text III,&nbsp;294 (Grab des <i>ʾn-ḥr.t ḫꜥwj</i>).
+
+<p><a class="note" id="note27.2" href="#ref27.2">27.2</a>)&nbsp;
+Das „Zelt der Dreißig“ ist offenbar der „Baldachin“, unter dem im
+n.&nbsp;R. der Tote beim Spiel mit dem 30&nbsp;Felder-Brette dargestellt zu werden pflegt.
+
+<p><a class="note" id="note27.3" href="#ref27.3">27.3</a>)&nbsp;
+Zeile 2–3 im Papyrus.
+
+<p><a class="note" id="note27.4" href="#ref27.4">27.4</a>)&nbsp;
+So nach dem Hieroglyphentext; der Papyrus hat <hiero>
+&#x131A3;&#x13430;&#x1308B;
+&#x13000;
+&#x1308B;
+&#x13390;&#x13430;&#x133E4;
+</hiero>
+<i>ḫpr.j&nbsp;r XXXI</i> „ich werde zu&#x202F;(?) 31“. Der Sinn dieses Satzes entgeht mir.
+
+<p><a class="note" id="note27.5" href="#ref27.5">27.5</a>)&nbsp;
+So nach dem Hieroglyphentext; die Form des hieratischen Schlangenzeichens
+konnte ich nicht feststellen.
+
+<p><a class="note" id="note27.6" href="#ref27.6">27.6</a>)&nbsp;
+Vgl. dazu <span class="sc">Pieper</span> a.&nbsp;a.&nbsp;O. S.&nbsp;6ff.
+
+<p><a class="note" id="note27.7" href="#ref27.7">27.7</a>)&nbsp;
+Zu <i>mtr</i> mit <span title="Akkusativ">Akkus.</span>
+vgl. <span class="sc">Sinuhe</span> R&nbsp;33.
+Urk. IV, 132,&nbsp;14. Man erwartet
+hier etwas wie „er erkennt mich als Sieger an“.
+
+<p><a class="note" id="note27.8" href="#ref27.8">27.8</a>)&nbsp;
+„Brothaus“, „Haus des Spendens“, „gutes Haus“ sind sämtlich Namen
+von Feldern im Spielbrett. Eine eingehende Bearbeitung dieser merkwürdigen
+Texte ist dringend geboten. — Der spendende <i>Mḥn</i> erinnert — ob zufällig? —
+an den Speisen bringenden Gott <i>Mḥn</i> im Tempel von Edfu, vgl. S.&nbsp;16.
+
+<p><a class="note" id="note28.1" href="#ref28.1">28.1</a>)&nbsp;
+<span class="pagenum">p28</span>
+Daß freilich der <i>Mḥn</i> gerade durch Ertränken getötet wird, ist auffallend
+— eine Schlange ertrinkt ja nicht, wenn man sie ins Wasser wirft!
+Hier liegt also offenbar die Vorstellung einer menschenähnlichen Gottheit,
+nicht die einer Schlange, zugrunde. — Übrigens scheinen auch die mit dem
+<i>Mḥn</i> zusammen ertrinkenden Spielsteine als lebendige Wesen gedacht zu sein.
+
+<p><a class="note" id="note28.2" href="#ref28.2">28.2</a>)&nbsp;
+Wann dies geschehen ist, läßt sich mit unserem heutigen Material
+nicht näher angeben.
+
+<p><a class="note" id="note28.3" href="#ref28.3">28.3</a>)&nbsp;
+Nach den <span class="sc">Hay</span>schen Abschriften (<span class="sc">Hay</span> 29,
+844&nbsp;A).
+
+<p><a class="note" id="note28.4" href="#ref28.4">28.4</a>)&nbsp;
+Hier erscheint die <i>mḥn</i>-Schlange allerdings nicht als Feind sondern
+eher als Schutzgott des Brettspielbesitzers!
+
+
+</div><!-- footnotes -->
+</div><!-- spacious -->
+</body>
+</html>
+
+
+

@@ -1,0 +1,407 @@
+<html>
+<head>
+<title>Hermann Junker • Das mḥn-Spiel</title>
+
+<link rel="stylesheet" type="text/css" href="../Ranke1920-Mehen/hierojax.css" />
+<script type="text/javascript" src="../Ranke1920-Mehen/hierojax.js"></script>
+<script type="text/javascript">
+  window.addEventListener("DOMContentLoaded", () => { hierojax.processFragments(); });
+</script>
+
+<!-- TODO:
+  "ỉ" should really be &#xA7BD; LATIN SMALL LETTER GLOTTAL I, but it isn't in any of my fonts
+  "з" should really be "ꜣ", but it looks ugly in my font
+-->
+
+<style>
+div.spacious {
+  width: 65vw;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 10em;
+  color: #000066 ! important;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  line-height: 1.5;
+}
+sup {
+  line-height: 0; // Prevent <sup> from bumping its line downward
+}
+blockquote {
+  font-size: 200%;
+}
+figure.left {
+  float: left;
+  margin: 0 1.5em 1em -5vw;
+}
+figure.right {
+  float: right;
+  margin: 0 -5vw 1em 1.5em;
+}
+figure {
+  width: 40%;
+  max-width: 400px;
+  text-align: center;
+}
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+figure figcaption {
+  font-size: 0.9em;
+  margin-top: 0.4em;
+}
+p {
+  display: block;
+  margin-block-start: 0.5em;
+  margin-block-end: 0.5em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  text-indent: 3em;
+}
+p.blank {
+  margin-block-start: 1.5em;
+}
+.pagenum {
+  position: absolute;
+  top: auto;
+  right: +1.5em;
+  width: 70px;
+  text-align: right;
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-style: normal;
+  font-weight: normal;
+  text-transform: none;
+  font-variant: normal;
+  letter-spacing: normal;
+  font-size: small;
+  color: #ff3300 ! important;
+}
+a {
+  color: inherit;
+  text-decoration:underline;
+  text-decoration-style: dotted;
+}
+a.ref {
+  text-decoration: none;
+  font-family: Verdana, sans-serif;
+  font-style: normal;
+  font-size: 58%;
+  font-weight: bold;
+  font-variant: normal;
+  padding: .2em;
+  text-transform: none;
+  color: #0000ff ! important;
+  vertical-align: super;
+}
+a.note {
+  text-decoration: none;
+  font-family: Verdana, sans-serif;
+  font-style: normal;
+  font-size: 58%;
+  font-weight: bold;
+  text-transform: none;
+  color: #0000ff ! important;
+  vertical-align: super;
+}
+span.sc {
+  font-variant-caps: small-caps;
+}
+span.unclear {
+  background-color: #eeeeff;
+}
+span.sic {
+  background-color: #ffeeee;
+}
+.long {
+  display: inline-block;
+  text-indent: 0px;
+  font-size: 250%;
+  transform: scaleY(0.4);
+  transform-origin: 0 0;
+  margin-bottom: -60%;
+  vertical-align: top;
+}
+em {
+  font-style: inherit;
+  letter-spacing: 0.10em;
+}
+nobr {
+  white-space: nowrap;
+}
+p hiero svg {
+  transform: translate(0,0.2em); // HieroJax positions them too high for some reason
+}
+p img.hiero {
+  transform: translate(0,0.1em);
+}
+</style>
+
+</head>
+<body>
+<div class="spacious">
+
+<center>
+<p>This is an excerpt from Hermann Junker’s “Die Maṣṭaba des <i>Kзjmꜥnḫ</i> (Kai-em-anch)”
+<a href="https://mc.dlib.nyu.edu/files/books/ifa_egypt000181/ifa_egypt000181_lo.pdf">as published</a>
+by the Akademie der Wissenschaften in Wien, 1940.
+<p>Hieroglyphs in the running text were originally typeset;
+in this transcription they are rendered using Unicode and
+<a href="https://nederhof.github.io/hierojax/">HieroJax</a>,
+which is a lossy process.
+In particular, the “upside-down-keyhole”-shaped Mehen-board hieroglyph
+is not encoded in Unicode except in the <nobr>form <hiero>&#x143D8;</hiero>;</nobr>
+therefore it is represented here by an <nobr>image
+<img height=16 alt="[mehen board]" src="../Ranke1920-Mehen/glyph-mehen.png"></img>.</nobr>
+Junker seems to use <nobr>W24 <hiero>&#x133CC;</hiero></nobr> to represent it
+in most cases.
+Some other glyphs may be mistranscribed or misinterpreted.
+I am not an Egyptologist.
+<p>Also note that throughout this page, I deliberately
+encoded glottal I (<i>&#xA7BD;</i>) as <i>ỉ</i>
+and double-alef (<i>ꜣ</i>) as <i>з</i>,
+simply because in this font the latter glyphs look better.
+</center>
+<br><br><hr><br>
+
+<center>
+Akademie der Wissenschaften in Wien<br>
+Philosophisch-historische Klasse<br>
+Denkschriften, 71.&nbsp;Band, 1.&nbsp;Abhandlung
+
+<h2>Gîza IV.</h2>
+Bericht<br>
+<small>über die von der <em>Akademie der Wissenschaften</em> in Wien<br>
+auf gemeinsame Kosten mir Dr. Wilhelm <em>Pelizaeus</em>† unternommenen</small><br>
+Grabungen auf dem Friedhof des Alten Reiches<br>
+<small>bei den Pyramiden von Gîza</small><br>
+<br>
+Band IV<br>
+Die Maṣṭaba des <i>Kзjmꜥnḫ</i> (Kai-em-anch)<br>
+<small>herausgegeben von</small><br>
+<em>Hermann Junker</em><br>
+<br>
+<small>Mit 17 Tafeln und 12 Textabbildungen<br>
+Vorgelegt in der Sitzung am 21. Juni 1939</small><br><br>
+
+<hr width=10%"/><br>
+<small>1940<br>
+Hölder-Pichler-Tempsky A.&nbsp;G.<br>
+Wien und Leipzig<br>
+Kommissions-Verleger der Akademie der Wissenschaften in Wien</small>
+</center>
+
+<hr width="20%"/><br>
+
+<p>[...]
+
+<h2>Das <i>mḥn</i>-Spiel.</h2>
+
+<p>Anschließend ist in dem gleichen Streifen
+<a id="p36"><span class="pagenum">p36</span></a>
+ein anderes Spiel dargestellt, an dem sich zwei
+Hausgenossen des Grabherrn beteiligen; es ist
+das ‚Schlangenspiel‘. Gut erhaltene Zeichnungen
+und Originale zeigen, wie auf einer runden Scheibe
+eine geringelte Schlange in Relief ausgearbeitet
+ist; ihr Kopf liegt an der Seite eines kleinen
+freien Raumes in der Mitte. Ihr Körper wird
+durch vertiefte, nach der Mitte gerichtete schmale
+Streifen geteilt, in die man wohl die Spielsteine
+einsetzte. Die Scheibe hat einen ziemlich breiten,
+trapezförmigen Ansatz; <em>Quibell</em>, Tomb of Ḥesj,
+S.&nbsp;19 deutet ihn als ‚stand‘ und diese Deutung
+wird von Montet, Scènes, S.&nbsp;374 übernommen,
+der glaubt, daß die Scheibe in Aufsicht, der Fuß
+in Seitenansicht gezeichnet sei. Doch ist zu
+beachten, daß Füße sonst bei Gegenständen, wie
+Stühlen, Tischen, Schränken, unten gezeichnet
+werden. <em>Ranke</em> (siehe unten) macht mit Recht
+darauf aufmerksam, daß dieser Ansatz im Zusammenhang
+stehe mit den kurzen durchlochten
+Zapfen, die bei Originalen aus der Frühzeit aus
+der Kreisfläche herausspringen, und vermutet,
+daß er zur Befestigung des ‚griffartigen Ansatzes‘
+diente, wie ihn die Darstellungen des Alten
+Reiches zeigten. — In seiner Abhandlung ‚Das
+altägyptische Schlangenspiel‘ (Sitzungsberichte der
+Heidelberger Akademie der Wissenschaften 1920)
+hat <em>Ranke</em> alle einschlägigen Fragen ausführlich
+behandelt. Einige Bemerkungen seien hauptsächlich
+auf Grund neuer Funde und unserer Darstellung
+hinzugefügt.
+<a id="p37"><span class="pagenum">p37</span></a>
+
+<p>1.&emsp;<em>Ranke</em>, S.&nbsp;29 wird gezeigt, wie das
+Spiel hauptsächlich in der Vorzeit beliebt war,
+seine Darstellung im Alten Reich selten ist und
+später verschwindet. Die leider noch nicht
+veröffentlichten Grabungen von Abu-Roâš haben
+nach <em>Montet</em>, ebenda, S.&nbsp;372&#x202F;f. eine große Menge
+von Spielfiguren zutage gebracht, darunter solche,
+die mit König, Turm und Bauer unseres Schachspieles
+ganz auffallende Ähnlichkeit hätten. In
+einem kleinen Privatgrabe fand man die Steine
+eines <i>mḥn</i>-Spieles zusammen: drei Löwen und
+drei Löwinnen aus Elfenbein und mehrfarbige
+Kugeln, also ganz wie auf der Zeichnung im
+Grabe des <i>Ḥsj</i>. Damit sind die <em>Ranke</em>, S.&nbsp;4,
+Anm.&nbsp;3 geäußerten Bedenken gegen die Löwinnen
+hinfällig geworden.
+
+<p>2.&emsp;In seinem Kommentar zu den Pyramidentexten
+bespricht <em>Sethe</em>, Bd.&nbsp;III, S.&nbsp;13&#x202F;f. den Spruch&nbsp;332,
+in dem unser Spiel erwähnt wird. Man darf
+aber nach <em>Rankes</em> Darlegungen wohl nicht mehr
+von einem ‚Schlangentopf-Brettspiel‘ sprechen. Das
+Wortzeichen ist von der <nobr><hiero>&#x133CC;</hiero>-Vase</nobr> immer deutlich
+unterschieden und stellt die Scheibe mit dem
+Griff dar. An der Lesung <i>mḥn</i> kann schon allein
+auf Grund von Medûm&nbsp;13 kein Zweifel sein. Zu
+der wenig folgerichtigen Schreibung bei <i>ḥꜥb-m</i>,
+<i>prj-m</i>, <i>ỉṯj·t-m + mḥn</i> sei bemerkt, daß einer der
+Fälle vorliegt, in denen bei dem Zusammentreffen
+von zwei <i>m</i> nur eines geschrieben wird; wir begegnen
+der gleichen Auslassung eines <i>m</i> auch bei
+dem <i>śbз m mзt</i>; bei <i>ḥꜥb</i> ist zudem neben der
+Verbindung mit <i>m</i> auch der Akkusativ belegt.
+Wir worden demnach das <nobr><hiero>
+&#x13381;
+&#x133CF;
+&#x13153;
+&#x1339B;
+</hiero><img class="hiero" height="16" src="../Ranke1920-Mehen/glyph-mehen.png"></img></nobr> unserer
+Beischrift mit <i>ỉṯj·t m mḥn</i> umschreiben müssen,
+entsprechend dem <hiero>
+&#x13381;
+&#x133CF;
+&#x13153;
+&#x13283;&#x13430;&#x13216;&#x13430;&#x133CF;
+&#x133E0;
+</hiero> <em>Quibell</em>,
+Excav. Saqq. III, Taf.&nbsp;64. In der von <em>Ranke</em>, S.&nbsp;8
+herangezogenen Stelle Pyr.&nbsp;1866 ist <i>ỉbḥw mḥnj-w</i>
+zu lesen.
+
+<p>3.&emsp;Zu dem <i>mḥn</i>-Spiel gehören Tierfiguren
+und verschiedenfarbige Kugeln. <em>Quibell</em>, ebenda,
+S.&nbsp;20 nimmt an, der Spieler habe raten müssen,
+wieviel Kugeln und wieviel von jeder Farbe der
+Gegner in der Hand berge, und nach den gewonnenen
+Punkten seine Figuren vorwärtsrücken
+dürfen. Wenn aber die Darstellung L.&nbsp;D.&nbsp;II,&nbsp;61a
+mit den Kugeln auf der Scheibe richtig ist,<sup>1</sup> so
+kann das nicht der Vorgang sein, denn die Kugeln
+dürften nur in der Hand der Spieler erscheinen.
+<em>Klebs</em>, Reliefs, S.&nbsp;113 nimmt an, daß die Spieler
+‚ihre Kugeln zwischen der Schlangenspirale laufen‘
+lassen; der Gedanke ist in der Tat nicht von der
+Hand zu weisen. Aber von selbst laufen die
+Kugeln nicht, und so könnte der trapezförmige
+Ansatz der Scheibe, der als Griff unnötig und
+ungeeignet war, dazu gedient haben, das Brett
+zu rütteln und die Kugeln ins Rollen zu bringen;
+von einer bestimmten Endlage wäre dann Vorteil
+oder Nachteil beim Setzen der Tierfiguren abhängig
+gewesen.
+
+ 
+<p>4.&emsp;Wenn auch die Vermutung <em>Rankes</em>, daß
+in <i>Ḥsj</i> Löwen und Hunde als Spielfiguren wiedergegeben
+seien, sich nicht bestätigt, so sind doch
+in Abu-Roâš wieder Hundefiguren zutage gekommen,
+und sein Gedanke (S.&nbsp;6, Anm.), daß es
+sich um eine Jagd handle, erhält eine unerwartete
+Bestätigung durch den Spruch Pyr.&nbsp;Sethe §&#x202F;541:
+<nobr>N. <hiero>
+&#x132AA;
+&#x13171;
+&#x13348;&#x13430;&#x133CC;
+&#x13171;
+&#x13250;&#x13430;&#x1308B;
+&#x13153;
+&#x13153;
+&#x1339B;
+&#x13216;
+</hiero><img class="hiero" height="16" src="../Ranke1920-Mehen/glyph-mehen.png"></img>.</nobr> 
+<em>Sethe</em>,
+Komm. III, S.&nbsp;13 übersetzt ‚T.&nbsp;ist das, was aus
+dem Schlangentopf-Brettspiel hervorgegangen ist‘.
+Das ergibt keinen rechten Sinn, und es ist hart,
+den König mit einem unpersönlichen <i>nw</i> <span class="longeq">=</span>
+‚Jäger‘ ist in <i>Mṯn</i> der Mann mit dem Bumerang
+und dem Hund an der Leine; eine gute Photographie
+siehe <em>Capart</em>, Memphis, Abb.&nbsp;257. Daß
+gerade auch bei der Löwenjagd die Hunde benützt
+wurden, zeigt das bekannte Bild <em>Davies</em>,
+Ptaḥḥetep&nbsp;I, Taf.&nbsp;22, auf dem der Jäger die
+Koppel an der Leine hält. Pyr.&nbsp;541 wird <hiero>
+&#x13348;&#x13430;&#x133CC; 
+&#x13171;
+</hiero> ohne Wortzeichen geschrieben; vielleicht weil
+Jäger und Hund für den Grabraum in gleicher
+Weise gefährlich waren. Aber auch später finden
+sich solche Schreibungen, wie <hiero>
+&#x13394;
+&#x13216;&#x13430;&#x13348;
+&#x133CC;
+&#x13171;
+&#x133EA;
+</hiero> ‚Vorsteher
+der Jäger‘, L.&nbsp;D. II,&nbsp;133 <span class="longeq">=</span>
+Benihassan I,&nbsp;30, <hiero>
+&#x13216;&#x13430;&#x13348;
+&#x133CC;&#x13430;&#x133F2;
+&#x1307B;&#x13430;&#x13216;
+&#x133CF;
+&#x1313F;
+&#x13209;&#x13430;&#x133CF;&#x13431;&#x133E4;
+</hiero>
+‚Jäger der Wüste‘,
+<em>Koller</em> 2,&nbsp;4; siehe Wb.&nbsp;II,&nbsp;218 und die
+Stellennachweise. — Zu <i>prj</i> vergleicht <em>Sethe</em> ebenda
+das ‚Hervorkommen‘ beim Gericht <span class="longeq">=</span> den Prozeß
+gewinnen. In unserem Falle ist es das siegreiche
+Hervorgehen aus dem Wettkampf <span class="longeq">=</span> das Spiel
+gewinnen.
+
+<p>5.&emsp;Ob man bei dem <i>mḥn</i> die Spieler ‚knobeln‘
+oder die Kugeln rollen ließ, immer dachte man
+an ein Glücksspiel, da ja das Gewinnen von
+diesen Zufälligkeiten abhängig gemacht wurde.
+Aber die Beischrift zu unserer Szene widerspricht 
+<a id="p38"><span class="pagenum">p38</span></a>
+dieser Auffassung: <hiero>
+&#x13284;
+&#x1308B;&#x13430;&#x133A1;
+&#x1339B;
+&#x1309D;
+&#x130C0;
+&#x133E1;
+&#x1308B;&#x13430;&#x133A1;
+</hiero>
+‚Beeile dich doch! Spiel doch!‘ ruft der eine Spieler
+dem anderen zu. Bei Spielen, bei denen der Erfolg
+vom Zufall abhängt, wie beim Würfeln und
+‚Knobeln‘, gibt es kein Überlegen und Zögern.
+Anders aber, wenn zwar durch Raten oder Rollen
+eine bestimmte Anzahl von Punkten vorgeschrieben
+war, es dem Spieler aber freistand, diese Punkte
+in dieser oder jener Weise auszunützen; wenn er
+nachdenken mußte, auf welches der ihm erlaubten
+Felder er die Figur sotzen, oder welche Figur
+er vorziehen solle. Das sind Augenblicke, in denen
+gewagt und darum überlegt wird, ähnlich wie bei
+Dambrett, Halma oder Mühlspiel. Und jeder weiß,
+wie hier ein allzu bedächtiger Spieler den Partner
+zur Verzweiflung bringen kann und ihm ähnliche
+Ausrufe entlockt: ‚Beeile dich doch! So spiel
+doch!‘ Das Kartenspiel verfügt über einen eigenen
+Wortschatz für solche Mahnungen.
+
+<p>[...]
+
+</div><!-- footnotes -->
+</div><!-- spacious -->
+</body>
+</html>

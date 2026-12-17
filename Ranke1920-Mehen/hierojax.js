@@ -4559,6 +4559,8 @@ Shapes.ligatures = {
 	vertical: [ { ch: '\u{1341D}', x: 0, y: 0.75, w: 1, h: 0.2 } ] },
 }
  
+const hierojaxScriptURL = document.currentScript.src;
+
 class HieroJax {
 	constructor() {
 		this.startLoadingFonts();
@@ -4566,7 +4568,8 @@ class HieroJax {
 
 	startLoadingFonts() {
 		const hierojax = this;
-		this.fonts = [ new FontFace('Hieroglyphic', 'url(NewGardiner.otf)') ];
+		const fontURL = new URL('NewGardiner.otf', hierojaxScriptURL).href;
+		this.fonts = [ new FontFace('Hieroglyphic', `url("${fontURL}")`) ];
 		this.nFonts = this.fonts.length;
 		this.nFontsLoaded = 0;
 		this.fonts.forEach(f => { f.load().then((font) => {
